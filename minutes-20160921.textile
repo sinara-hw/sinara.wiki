@@ -92,11 +92,7 @@ Discussion
 		○ Robert will define structure and populate git with some example tasks, timelines and dependencies. Joe will help translate google spreadsheets.
 		○ Joe and Robert will meet on Friday
 		○ Greg agrees with this approach
- 
-	#### Contracting
-		○ Both Sayma and Metlino contracts are awaiting approval by the WUT chancellor. It is expected that this will be finalized very soon.
-		○ Joe, Robert and Sebastien have written contract terms for 2-tone waveform, Sayma and Metlino design support and project organization. On path to UMD procurement as of 9/26. 
-	 
+
 		 
 Next meeting will take place Monday Sept 26 at
 * 0900 in Washington DC (UTC-4h)
