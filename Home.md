@@ -7,3 +7,6 @@
 * [20161007](Minutes20161007)
 * [20161014](Minutes20161014)
 * [20161021](Minutes20161021)
+
+## Design Review
+* [Schematics Review Checklist](SchematicsReviewChecklist)
