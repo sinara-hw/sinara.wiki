@@ -9,4 +9,5 @@
 * [20161021](Minutes20161021)
 
 ## Design Review
+* [Sayma RTM](ReviewSaymaRTM)
 * [Schematics Review Checklist](SchematicsReviewChecklist)
