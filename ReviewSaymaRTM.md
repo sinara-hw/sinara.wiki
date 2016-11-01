@@ -21,7 +21,7 @@
 ```
   * ! Add a 150 V power supply [#44](../issues/44) (jordens)
     * But that conflicts with µTCA/µRTM standard (gkasprow)
-      * Ok (jordens)
+      * Ok then not. (jordens)
 ````
 
 ***
@@ -42,7 +42,7 @@
 ## Reviewers
 
 * [gkasprow](https://github.com/gkasprow)
-* [jordens](https://github.com/gkasprow) (not done)
+* [jordens](https://github.com/gkasprow) (work in progress)
 
 ## Schematics
 
@@ -58,6 +58,10 @@
 #### ADC inputs (pages 2 and 23)
 
   * ! Add input filters and clipping [#38](../issues/38). (jordens)
+
+#### Analog mezzanine power supplies (
+
+  * ! Power decoupling caps [#37](../issues/37) (jordens)
 
 ### BOM
 
