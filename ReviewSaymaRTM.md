@@ -51,15 +51,15 @@
 #### ALL
   * ! Basic metadata missing from schematics, make href boxes invisible [#44](../issues/44) (jordens)
 
-#### Clocking (page 5)
-  * ! Driving the HMC7044: implement [#40](../issues/40) regarding OSCIN. CLKIN0/RFSYNCIN can stay that way. CLKIN1/FIN needs to be the GHz clock output from the clock mezzanine, not 100 MHz. (jordens)
-  * ! Make sure that SYSREF is matched to **its** CLK (a.k.a. DEVICECLK) to better than 100 ps. (jordens)
-
 #### ADC inputs (pages 2 and 23)
 
   * ! Add input filters and clipping [#38](../issues/38). (jordens)
 
-#### Analog mezzanine power supplies (
+#### Clocking (page 5)
+  * ! Driving the HMC7044: implement [#40](../issues/40) regarding OSCIN. CLKIN0/RFSYNCIN can stay that way. CLKIN1/FIN needs to be the GHz clock output from the clock mezzanine, not 100 MHz. (jordens)
+  * ! Make sure that SYSREF is matched to **its** CLK (a.k.a. DEVICECLK) to better than 100 ps. (jordens)
+
+#### Analog mezzanine power supplies (page 11)
 
   * ! Power decoupling caps [#37](../issues/37) (jordens)
 
