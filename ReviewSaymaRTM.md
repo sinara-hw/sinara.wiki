@@ -38,7 +38,7 @@
 ## Reviewers
 
 * [gkasprow](https://github.com/gkasprow)
-* [jordens](https://github.com/gkasprow) (work in progress)
+* [jordens](https://github.com/gkasprow) [work in progress](ReviewSaymaRTM-jordens)
 
 ## Schematics
 
