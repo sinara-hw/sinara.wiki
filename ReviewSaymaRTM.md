@@ -39,7 +39,7 @@
 ## Reviewers
 
 * [gkasprow](https://github.com/gkasprow)
-* [jordens](https://github.com/gkasprow)
+* [jordens](https://github.com/gkasprow) (not done)
 
 ## Schematics
 
@@ -47,6 +47,9 @@
 
 #### ALL
   * ! Basic metadata missing from schematics, make href boxes invisible [#44](../issues/44) (jordens)
+#### Clocking (page 5)
+  * ! Driving the HMC7044: implement [#40](../issues/40) regarding OSCIN. CLKIN0/RFSYNCIN, CLKIN1/FIN can stay that way.
+  * ! Make sure that each CLK (a.k.a. DEVICECLK) and SYSREF pair is trace length matched to better than 100 ps.
 
 ### BOM
 
