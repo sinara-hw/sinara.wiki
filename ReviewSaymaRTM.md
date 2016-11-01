@@ -1,7 +1,5 @@
 <!--
-
 # Usage instructions
-
 * Use this wiki page to perform the review so we can track changes (not possible for a single issue comment).
 * Add yourself to the reviewers list below.
 * Add your review items to the list below.
@@ -17,15 +15,12 @@
   * ~: note
 * The schematics editor/author may reply to items here indenting his reply one level.
 
-
 ```
   * ! Add a 150 V power supply [#44](../issues/44) (jordens)
     * But that conflicts with µTCA/µRTM standard (gkasprow)
       * Ok then not. (jordens)
-````
-
-***
--->
+```
+*** -->
 
 
 # Design Review: Sayma RTM
@@ -79,4 +74,3 @@
 ### IOs
 
 ### Rest of layout
-***
