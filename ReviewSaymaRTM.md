@@ -30,6 +30,7 @@
 
 # Design Review: Sayma RTM
 
+* Tracking issue: [#45](../issues/45)
 * Commit ID: [fabc55eb](https://github.com/m-labs/artiq-hardware/tree/fabc55ebf321e2c9af1e2351ea5713ab1f1bd08f)
 * Schematics PDF:
   * [Sayma_RTM.pdf](https://github.com/m-labs/artiq-hardware/raw/fabc55ebf321e2c9af1e2351ea5713ab1f1bd08f/ARTIQ_EE/Sayma_RTM.pdf)
