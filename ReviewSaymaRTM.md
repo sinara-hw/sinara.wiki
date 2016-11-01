@@ -55,6 +55,10 @@
   * ! Driving the HMC7044: implement [#40](../issues/40) regarding OSCIN. CLKIN0/RFSYNCIN can stay that way. CLKIN1/FIN needs to be the GHz clock output from the clock mezzanine, not 100 MHz. (jordens)
   * ! Make sure that SYSREF is matched to **its** CLK (a.k.a. DEVICECLK) to better than 100 ps. (jordens)
 
+#### ADC inputs (pages 2 and 23)
+
+  * ! Add input filters and clipping [#38](../issues/38). (jordens)
+
 ### BOM
 
 ## Layout
