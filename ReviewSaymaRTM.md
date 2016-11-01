@@ -1,4 +1,29 @@
-<!-- See this for how to use it: http://www.ohwr.org/projects/svec/wiki/Review01022012comments -->
+# Usage instructions
+
+* Use this wiki page to perform the review so we can track changes (not possible for a single issue comment).
+* Add yourself to the reviewers list below.
+* Add your review items to the list below.
+* Do the review. Use [SchematicsReviewChecklist](SchematicsReviewChecklist) as a guide
+* Create issues for larger problems or when you foresee a longer discussion or when you would like to be notified of changes. Reference them here.
+* Keep each item here **really** short.
+* You may mark items by priority/severity. Use these like like the issue priority lalbels.
+  * !: critical
+  * +: important
+  * =: normal
+  * -: low
+  * ?: question
+  * ~: note
+* The schematics editor/author may reply to items here indenting his reply one level.
+
+
+```
+  * ! Add a 150 V power supply [#44](../issues/44) (jordens)
+    * But that conflicts with µTCA/µRTM standard (gkasprow)
+      * Ok (jordens)
+````
+
+***
+
 
 # Design Review: Sayma RTM
 
@@ -15,17 +40,27 @@
 
 * [gkasprow](https://github.com/gkasprow)
 * [jordens](https://github.com/gkasprow)
-* ...
 
 ## Schematics
+
 ### Schematics pages
+
 #### ALL
-  - [ ] Basic metadata missing from schematics, make href boxes invisible [#44](../issues/44) (jordens)
+  * ! Basic metadata missing from schematics, make href boxes invisible [#44](../issues/44) (jordens)
+
 ### BOM
+
 ## Layout
+
 ### Power planes
+
 ### Clocks
+
 ### High speed lines
+
 ### FPGAs
+
 ### IOs
-### rest of layout
+
+### Rest of layout
+***
