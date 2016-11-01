@@ -26,10 +26,10 @@
 # Design Review: Sayma RTM
 
 * Tracking issue: [#45](../issues/45)
-* Commit ID: [fabc55eb](../tree/fabc55ebf321e2c9af1e2351ea5713ab1f1bd08f)
+* Commit ID: [fabc55eb](../tree/fabc55eb)
 * Schematics PDF:
-  * [Sayma_RTM.pdf](../raw/fabc55ebf321e2c9af1e2351ea5713ab1f1bd08f/ARTIQ_EE/Sayma_RTM.pdf)
-  * [Sayma_AMC.pdf](../raw/fabc55ebf321e2c9af1e2351ea5713ab1f1bd08f/ARTIQ_EE/Sayma_AMC.pdf)
+  * [Sayma_RTM.pdf](../raw/fabc55eb/ARTIQ_EE/Sayma_RTM.pdf)
+  * [Sayma_AMC.pdf](../raw/fabc55eb/ARTIQ_EE/Sayma_AMC.pdf)
 <!-- * Layout PDF: []() -->
 <!-- * BOM PDF: []() -->
 * Date started: 2016-11-01
@@ -37,8 +37,8 @@
 
 ## Reviewers
 
-* [gkasprow](https://github.com/gkasprow)
-* [jordens](https://github.com/gkasprow) ([work in progress](ReviewSaymaRTM-jordens))
+* [gkasprow](/gkasprow)
+* [jordens](/gkasprow) ([work in progress](ReviewSaymaRTM-jordens))
 
 ## Schematics
 
