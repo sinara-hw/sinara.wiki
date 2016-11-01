@@ -52,7 +52,7 @@
   * ! Basic metadata missing from schematics, make href boxes invisible [#44](../issues/44) (jordens)
 #### Clocking (page 5)
   * ! Driving the HMC7044: implement [#40](../issues/40) regarding OSCIN. CLKIN0/RFSYNCIN can stay that way. CLKIN1/FIN needs to be the GHz clock output from the clock mezzanine, not 100 MHz. (jordens)
-  * ! Make sure that each CLK (a.k.a. DEVICECLK) and SYSREF pair is trace length matched to better than 100 ps. (jordens)
+  * ! Make sure that SYSREF is matched to **its** CLK (a.k.a. DEVICECLK) to better than 100 ps. (jordens)
 
 ### BOM
 
