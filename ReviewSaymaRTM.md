@@ -3,7 +3,7 @@
 * Use this wiki page to perform the review so we can track changes (not possible for a single issue comment).
 * Add yourself to the reviewers list below.
 * Add your review items to the list below.
-* Do the review. Use [SchematicsReviewChecklist](SchematicsReviewChecklist) as a guide
+* Do the review. Use [[SchematicsReviewChecklist]] as a guide
 * Create issues for larger problems or when you foresee a longer discussion or when you would like to be notified of changes. Reference them here.
 * Keep each item here **really** short.
 * You may mark items by priority/severity. Use these like like the issue priority labels.
@@ -38,7 +38,7 @@
 ## Reviewers
 
 * [gkasprow](/gkasprow)
-* [jordens](/gkasprow) ([work in progress](ReviewSaymaRTM-jordens))
+* [jordens](/gkasprow) ([[work in progress|ReviewSaymaRTM-jordens]])
 
 ## Schematics
 
