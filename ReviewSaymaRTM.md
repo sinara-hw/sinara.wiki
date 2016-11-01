@@ -6,7 +6,7 @@
 * Do the review. Use [SchematicsReviewChecklist](SchematicsReviewChecklist) as a guide
 * Create issues for larger problems or when you foresee a longer discussion or when you would like to be notified of changes. Reference them here.
 * Keep each item here **really** short.
-* You may mark items by priority/severity. Use these like like the issue priority lalbels.
+* You may mark items by priority/severity. Use these like like the issue priority labels.
   * !: critical
   * +: important
   * =: normal
