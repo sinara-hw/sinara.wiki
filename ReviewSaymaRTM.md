@@ -18,7 +18,7 @@
 ## Schematics
 ### Schematics pages
 #### ALL
-  - [ ] The href boxes (links) in the PDF should be invisible. They are massively cluttering the PDF in all my PDF readers. (jordens)
+  - [ ] The href boxes (links) in the PDF should be invisible. They are massively cluttering the PDF in all my PDF readers. [#44](../issues/44) (jordens)
 
 ### BOM
 ## Layout
