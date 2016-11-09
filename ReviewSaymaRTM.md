@@ -26,6 +26,7 @@
 # Design Review: Sayma RTM
 
 * Tracking issue: [#45](../issues/45)
+* [Milestone](../milestone/6)
 * Commit ID: [06928c87](../tree/06928c87)
 * Schematics PDF:
   * [Sayma_RTM.pdf](../raw/06928c87/ARTIQ_EE/Sayma_RTM.pdf)
