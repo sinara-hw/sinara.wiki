@@ -53,9 +53,13 @@
 
   * ! Add input filters and clipping [#38](../issues/38). (jordens)
 
-#### Clocking (page 5)
+#### Clocking (page 6)
   * ! Driving the HMC7044: implement [#40](../issues/40) regarding OSCIN. CLKIN0/RFSYNCIN can stay that way. CLKIN1/FIN needs to be the GHz clock output from the clock mezzanine, not 100 MHz. (jordens)
   * ! Make sure that SYSREF is matched to **its** CLK (a.k.a. DEVICECLK) to better than 100 ps. (jordens)
+  * ! RFB reference clock connections [#53]
+  * ! EXT_100M_REF_IN connections  [#54]
+  * ! 100MHz clock mux [#55]
+  * ! Clock network RF test points for debugging [#56]
 
 #### Analog mezzanine power supplies (page 11)
 
