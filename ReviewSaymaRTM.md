@@ -26,13 +26,14 @@
 # Design Review: Sayma RTM
 
 * Tracking issue: [#45](../issues/45)
-* Commit ID: [fabc55eb](../tree/fabc55eb)
+* Commit ID: [06928c87](../tree/06928c87)
 * Schematics PDF:
-  * [Sayma_RTM.pdf](../raw/fabc55eb/ARTIQ_EE/Sayma_RTM.pdf)
-  * [Sayma_AMC.pdf](../raw/fabc55eb/ARTIQ_EE/Sayma_AMC.pdf)
+  * [Sayma_RTM.pdf](../raw/06928c87/ARTIQ_EE/Sayma_RTM.pdf)
+  * [Sayma_AMC.pdf](../raw/06928c87/ARTIQ_EE/Sayma_AMC.pdf)
 <!-- * Layout PDF: []() -->
 <!-- * BOM PDF: []() -->
 * Date started: 2016-11-01
+* Retargetted: (fabc55eb->06928c87): 2016-11-07
 * Date finished:
 
 ## Reviewers
