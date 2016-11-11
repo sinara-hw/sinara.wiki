@@ -14,9 +14,8 @@ In a multi-crate system, all crates need to receive the same 100MHz clock to sup
 
 ## RTIO
 
-The FPGA's built-in transceiver PLLs are not very flexible, so if easy changing of the RTIO clock frequency is desired, we should consider replacing the XOs with PLL synthesizer chips.
-
-Sayma and Metlino shall include a general purpose XO of e.g. 125MHz, connected to a general purpose FPGA clock input pin. Transceiver clock inputs can be routed to the fabric (with degraded timing), so this is not absolutely necessary, but this is a simple addition that make the boards a bit friendlier to developers. This XO becomes necessary if we use a transceiver PLL chip that needs to be configured before it outputs a clock.
+Sayma and Metlino shall include a general purpose XO of e.g. 125MHz, connected to a general purpose FPGA clock input pin. This is a simple addition that make the boards a bit friendlier to developers. 
+It also allows for debugging and bootstrapping of the clocks during development: This XO becomes necessary if we use a transceiver PLL chip that needs to be configured before it outputs a clock.
 
 ### Metlino
 
