@@ -30,7 +30,7 @@ The following clock resources should be available on Metlino to support this ope
 
 The Si5324 shall have its two clock outputs connected to a transceiver clock input (so that we can transmit back synchronously and at fixed latency) and to a general purpose clock input on the FPGA. Transceiver-fabric clock routing inside the FPGA is of poor quality, so we want to mitigate that.
 
-The Metlino will be double-width and connected to its RTM to connecting the 100MHz RTM clock to the Metlino (required in root mode).
+The Metlino will be double-width and connected to its RTM to receive the 100MHz RTM clock (required in root mode).
 
 ### Sayma
 
