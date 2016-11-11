@@ -35,7 +35,7 @@ The Metlino will be double-width and connected to its RTM to connecting the 100M
 ### Sayma
 
 Sayma cards recover their RTIO clock from the backplane's transceiver link or - if they are stand-alone -- from their SFP/SATA DRTIO transciever link.
-This requires the same hardware as the Metlino in root mode: XO + Si5324, connected in the same way.
+This requires the same hardware as the Metlino in root mode: Si5324 connected in the same way.
 
 ## DRTIO
 
