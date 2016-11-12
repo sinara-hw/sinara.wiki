@@ -81,7 +81,7 @@ This measures the SYSREF phase with a high precision.
 The delay scan mechanism is limited by the resolution and stability of the scan element. The resolution must be significantly smaller than a DAC clock period.
 There are three delay elements available to perform the scan:
   
-  * IDELAYE3 in the FPGA. Limited range, uncertainty about PVT effects.
+  * IDELAYE3 in the FPGA. Uncertainty about PVT effects.
   * Digital delay in the clock distribution chip. Infinite delay, low noise.
   * Analog delay in the clock distribution chip (HMC704X only, not AD9516-1).
     Very fine and well calibrated, but too noisy to be used on a sample clock.
