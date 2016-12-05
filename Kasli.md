@@ -1,4 +1,4 @@
-# Kasli
+# System design
 
 * Kasli should be small enough that you could place it on the optical table right at the trap and connect 40-100 few-kHz DAC channels or SPI for in-vacuum DACs or miscellaneous front-end electronics to the apparatus.
 * It should be (intended to be) used with just some random wall wart with barrel connector to the back.
@@ -14,3 +14,17 @@
 * Don't use VHDCI connectors since that high density stuff needs to be broken out in different hardware again. Just do SMA, BNC, or D-sub.
 * Really make this simple and cheap, not a monster. Requiring extensions to extensions to extensions seems unwise. Make it so simple and cheap that it is immediately preferable to use two Kaslis instead of one Kasli with an "extended" mixture of functionalities.
 * Make this a simple platform. I.e. Kasli would be a carrier (FPGA, SFP, power supply, DRAM, SI5324, oscilltors, USB/JTAG) plus one or two stacked mezzanines (16 TTL drivers *or* 40 DAC channels *or* CameraLink connector).
+
+
+# Details
+
+* Same clocking/clock recovery/jitter cleaning as Sayma metlino (SI5324 + oscillator + bootstrap oscillator)
+* SPI flash
+* USB FTDI JTAG
+* Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 35T or 50T in FGG484
+* DDR3
+* generate the usual physicist voltages with good quality from a single flexible input
+* two SFP cages to the front, maybe two SATA to the front or inside
+* DIN 41612 C, 96 position to the back full with digital signals from/to FPGA and the power supplies generated
+* barrel connector for power supply to the back
+* 100 mil header for mezzanines full with digital signals from/to FPGA and power supplies generated
