@@ -7,6 +7,7 @@ Post results of tests here when completed (eventually, we'll move this into a do
 ## Analog
 
 * Phase noise of the various clocks/parts of the clock distribution network
+   * related to #118 
 * DAC + ADC SFDR & phase noise
 * Temp dependence of output power/phase
 * Return loss of all RF (inc. clock) inputs/outputs
