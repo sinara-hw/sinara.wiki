@@ -1,4 +1,4 @@
-Very rough, feel free to edit/tidy up!
+Very rough, feel free to edit/tidy up! Discuss testing ideas in Issue  #117. 
 
 Post results of tests here when completed (eventually, we'll move this into a documentation page)
 
