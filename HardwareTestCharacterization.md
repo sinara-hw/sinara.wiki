@@ -1,4 +1,4 @@
-Very rough, feel free to edit/tidy up! Discuss testing ideas in [Issue #117](https://github.com/m-labs/sinara/issues/117). Create new Issues as needed and apply Label area:testing. 
+Very rough, feel free to edit/tidy up! Discuss testing ideas in [Issue #117](https://github.com/m-labs/sinara/issues/117). Create new Issues as needed and apply Label [area:testing](https://github.com/m-labs/sinara/labels/area%3Atesting). 
 
 Post results of tests here when completed (eventually, we'll move this into a documentation page)
 
