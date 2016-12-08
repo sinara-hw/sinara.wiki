@@ -8,6 +8,9 @@
 * [20161014](Minutes20161014)
 * [20161021](Minutes20161021)
 
+## Design
+* [Kasli](Kasli)
+
 ## Design Review
 * [Sayma RTM](ReviewSaymaRTM)
 * [Schematics Review Checklist](SchematicsReviewChecklist)
