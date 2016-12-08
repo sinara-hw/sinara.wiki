@@ -11,6 +11,8 @@ Post results of tests here when completed (eventually, we'll move this into a do
 * Temp dependence of output power/phase
 * Return loss of all RF (inc. clock) inputs/outputs
 * Do unterminated clock outputs from eRTM15 cause problems (see #78)?
+* Crosstalk (intra DAC, inter DAC, intra ADC, inter ADC, ADC-DAC)
+* DAC/ADC offset and its stability
 
 ## Digital bootstrap/testing
 
