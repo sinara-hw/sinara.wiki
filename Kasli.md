@@ -33,7 +33,7 @@
 * I2C from each VHDI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
 * Backplane connection with DIO and power
 * Barrel connector for power supply to the back - provides +12V to extensions only
-* +3.3V 100mA supply via each VHDI interface for management (20mA for carrier and 20mA to 4x extensions)
+* +3.3V 100mA supply via each VHDI interface for management
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard>
 
@@ -45,26 +45,32 @@ Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_V
 * 8x LVDS differential pairs (bidir, 1.8V)
 * I2C (LVCMOS, 3.3V)
 * GND (9 conductors)
-* +3.3V (20mA management power)
-* +12V (2 conductors)
+* 3 conductors for power
 
 ## Backplane
 
 * DIN 41612 C, 96 position connector
-
+* VME compatibility?
 
 # Proposed Extensions
 
-Each extension has an EEPROM on the I2C bus for identification.
+Each extension has an EEPROM on its I2C bus for identification.
 
 ## Isolated BNC TTL DIO
 
+* 8x TTL on BNC
+* Two banks of 4.  Each bank is electrically isolated and has a direction setting switch.
+
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_BNC>
+
+Mockup:
+![obraz](https://cloud.githubusercontent.com/assets/4325054/21063812/e2b76c28-be57-11e6-9c69-7113a3785e6c.png)
 
 ## Isolated SMA TTL DIO
 
-As above but with SMAs.  Mockup suggests will fit on a 4HP panel:
+As above but with SMAs and smaller panel (4HP).  
 
+Mockup:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21063845/ffdacf98-be57-11e6-94d8-67db70c74e24.png)
 
 ## RJ45 LVDS DIO
@@ -75,11 +81,23 @@ As above but with SMAs.  Mockup suggests will fit on a 4HP panel:
 
 Design here: https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_RJ45
 
+Mockup:
+![obraz](https://cloud.githubusercontent.com/assets/4325054/21064550/ae72ab90-be5b-11e6-8713-9faafc6f8b40.png)
+
 ## DAC
+
+40ch
 
 ## Camera Link
 
 ## AOM Driver
+
+A low cost synthesiser for driving non-critical AOMs/EOMs.
+
+* No requirement for deterministic phase control or <kHz resolution
+* Would have pre-amp/switch/attenuators/filters
+* To be used with external power amp if required
+* Could be based on the [ADF4351](http://www.analog.com/en/products/rf-microwave/pll-synth/fractional-n-plls/adf4351.html#product-overview) (an $8 synth-on-a-chip) like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/) is.
 
 
 # Mounting
@@ -92,6 +110,5 @@ Frame enclosures [like this one](http://schroff.pentair.com/en/schroff/plug-in-u
 
 Larger numbers of extensions can go into a subrack which can be [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510) or 
 [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
-
 
 
