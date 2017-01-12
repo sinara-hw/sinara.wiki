@@ -35,7 +35,7 @@ Mockup:
 * I2C from each VHDI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
 * Backplane connection for DIO and power
 * Barrel connector for power supply to the back
-* +3.3V power supply via each VHDI connector
+* +3.3V 100mA management power supply via each VHDI connector - 20mA for Carrier and 20mA for each extension
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard>
 
@@ -50,7 +50,8 @@ Mockup:
 * 8x LVDS differential pairs (bidir, 1.8V)
 * I2C (LVCMOS, 3.3V)
 * GND (9 conductors)
-* 3 conductors for power
+* +12V power (2 conductors)
+* +3.3V 20mA management power - for EEPROM and other I2C management devices
 
 ## Backplane
 
@@ -64,7 +65,7 @@ Each extension has an EEPROM on its I2C bus for identification.
 ## Isolated BNC TTL DIO
 
 * 8x TTL on BNCs
-* Two banks of 4.  Each bank is electrically isolated and has a direction setting switch.
+* Two banks of 4.  Each bank is electrically isolated and has a manual direction setting switch.
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_BNC>
 
@@ -82,7 +83,8 @@ Mockup:
 
 * 4x4 LVDS diff pairs on 4x RJ45 connectors
 * Can use one or two IDC connections (two RJ45s run off each)
-* Direction of each LVDS pair set with PCF8574 I2C IO extender or jumpers
+* Direction of each LVDS pair set with PCF8574 I2C IO extender or manual jumpers
+* LEDs indicate set direction
 
 Design here: https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_RJ45
 
