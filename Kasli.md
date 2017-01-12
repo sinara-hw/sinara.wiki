@@ -95,6 +95,8 @@ Slow 40ch
 
 ## Camera Link
 
+Specification, color space, FPS, buffer length all TBC
+
 ## AOM Driver
 
 A low cost synthesiser for driving non-critical AOMs/EOMs.
@@ -123,4 +125,3 @@ Other examples:
 
 Larger numbers of extensions can go into a subrack which can be [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510) or 
 [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
-
