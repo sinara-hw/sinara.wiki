@@ -20,7 +20,7 @@
 * DDR3
 * Two SFP cages to the front - provides DTRIO uplink
 * Maybe two SATA to the front or inside
-* Backplane connection with DIO and power
+* Backplane connection for DIO and power
 * Barrel connector for power supply to the back
 
 Mockup:
@@ -29,13 +29,13 @@ Mockup:
 # VHDI Carrier
 
 * Can be used instead of Kasli Carrier
-* Connects to one or both VHDIs on Metlino to allow it to use Kasli extensions
+* Connects to one or both VHDIs on Metlino to allow use of Kasli extensions
 * Can also be connected to one or two Sayma AMCs using an FMC-VHDCI board that already exists - [FMC DIO 32ch LVDS a](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki)
 * Two VHDI connectors, each routed to 4 extension headers
 * I2C from each VHDI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
-* Backplane connection with DIO and power
-* Barrel connector for power supply to the back - provides +12V to extensions only
-* +3.3V 100mA supply via each VHDI interface for management
+* Backplane connection for DIO and power
+* Barrel connector for power supply to the back
+* +3.3V power supply via each VHDI connector
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard>
 
@@ -55,7 +55,7 @@ Mockup:
 ## Backplane
 
 * DIN 41612 C, 96 position connector
-* VME compatibility?
+* Compatibility with existing backplane?
 
 # Proposed Extensions
 
@@ -63,7 +63,7 @@ Each extension has an EEPROM on its I2C bus for identification.
 
 ## Isolated BNC TTL DIO
 
-* 8x TTL on BNC
+* 8x TTL on BNCs
 * Two banks of 4.  Each bank is electrically isolated and has a direction setting switch.
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_BNC>
@@ -73,7 +73,7 @@ Mockup:
 
 ## Isolated SMA TTL DIO
 
-As above but with SMAs and smaller panel (4HP).  
+As above but with SMAs and smaller panel.  
 
 Mockup:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21063845/ffdacf98-be57-11e6-94d8-67db70c74e24.png)
@@ -110,6 +110,14 @@ A low cost synthesiser for driving non-critical AOMs/EOMs.
 ## Enclosures
 
 Frame enclosures [like this one](http://schroff.pentair.com/en/schroff/plug-in-units---frame-type---kits/3074457345616861429) can be used for standalone operation.
+
+Other examples:
+<https://www.amazon.com/1455N-Silver-Aluminum-Sized-Guide/dp/B004RIKZ6A>
+<http://pixustechnologies.com/products/custom-chassis-solutions-4/instrumentation-cases/versatile-series/>
+<http://uk.farnell.com/vero/114-52008l/case-eurocard-3u-6hp/dp/1277439>
+<http://www.srs-products.co.uk/netcase.htm>
+<http://uk.rs-online.com/web/p/rack-panels/1866766/>
+
 
 ## Subrack
 
