@@ -23,6 +23,8 @@
 * Backplane connection with DIO and power
 * Barrel connector for power supply to the back
 
+Mockup:
+![obraz](https://cloud.githubusercontent.com/assets/4325054/21063771/b011c2aa-be57-11e6-86c1-e225ac9ae2b8.png)
 
 # VHDI Carrier
 
@@ -36,6 +38,9 @@
 * +3.3V 100mA supply via each VHDI interface for management
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard>
+
+Mockup:
+![obraz](https://cloud.githubusercontent.com/assets/4325054/21063737/7fe97eba-be57-11e6-9f20-85538f8e58cf.png)
 
 # Extension Interfaces
 
@@ -110,5 +115,4 @@ Frame enclosures [like this one](http://schroff.pentair.com/en/schroff/plug-in-u
 
 Larger numbers of extensions can go into a subrack which can be [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510) or 
 [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
-
 
