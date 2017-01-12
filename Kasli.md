@@ -35,7 +35,7 @@ Mockup:
 * I2C from each VHDI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
 * Backplane connection for DIO and power
 * Barrel connector for power supply to the back
-* +3.3V 100mA management power supply via each VHDI connector - 20mA for Carrier and 20mA for each extension
+* +3.3V, 100mA management power supply via each VHDI connector - 20mA for Carrier and 20mA for each extension
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard>
 
@@ -51,7 +51,7 @@ Mockup:
 * I2C (LVCMOS, 3.3V)
 * GND (9 conductors)
 * +12V power (2 conductors)
-* +3.3V 20mA management power - for EEPROM and other I2C management devices
+* +3.3V, 20mA management power - for EEPROM and other I2C management devices
 
 ## Backplane
 
