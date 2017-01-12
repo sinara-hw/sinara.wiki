@@ -3,7 +3,6 @@
 * Kasli should be small enough that you could place it on the optical table right at the trap and connect 40-100 few-kHz DAC channels or SPI for in-vacuum DACs or miscellaneous front-end electronics to the apparatus.
 * It should be (intended to be) used with just some random wall wart with barrel connector to the back.
 * That wall wart power supply provides galvanic isolation.
-* It should be inside one of [these frame enclosures](http://schroff.pentair.com/en/schroff/plug-in-units---frame-type---kits/3074457345616861429)
 * 3U, vertical PCBs, preferrably 100x160mm eurocards.
 * No fans moving parts inside.
 * Don't shoot for ridiculously high density. Neither on the front panel nor on the PCB.
@@ -21,27 +20,42 @@
 * DDR3
 * Two SFP cages to the front, provides DTRIO uplink
 * Maybe two SATA to the front or inside
-* DIN 41612 C, 96 position to the back full with digital signals from/to FPGA and the power supplies generated
+* Backplane connection with DIO and power
 * Barrel connector for power supply to the back
 
 
 # VHDI Carrier
 
 * Can be used instead of Kasli Carrier
-* Connects to VHDIs on Metlino to allow it to use Kasli extensions
-* Can also be connected to one or two Sayma FMCs using an FMC-VHDCI board that already exists [FMC DIO 32ch LVDS a](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki)
+* Connects to one or both VHDIs on Metlino to allow it to use Kasli extensions
+* Can also be connected to one or two Sayma AMCs using an FMC-VHDCI board that already exists - [FMC DIO 32ch LVDS a](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki)
+* Two VHDI connectors, each routed to 4 extension headers
+* I2C from each VHDI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
+* Backplane connection with DIO and power
+* Barrel connector for power supply to the back - provides +12V to extensions only
+* +3.3V 100mA supply via each VHDI interface for management (20mA for carrier and 20mA to 4x extensions)
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard>
 
-# Extension Interface
+# Extension Interfaces
 
 ## IDC Ribbon Cables
 
+15x2 polarized box headers, 2.54mm pitch 
+* 8x LVDS differential pairs (bidir, 1.8V)
+* I2C (LVCMOS, 3.3V)
+* GND (9 conductors)
+* +3.3V (20mA management power)
+* +12V (2 conductors)
+
 ## Backplane
 
+* DIN 41612 C, 96 position connector
 
 
 # Proposed Extensions
+
+Each extension has an EEPROM on the I2C bus for identification.
 
 ## Isolated BNC TTL DIO
 
@@ -55,6 +69,12 @@ As above but with SMAs.  Mockup suggests will fit on a 4HP panel:
 
 ## RJ45 LVDS DIO
 
+* 4x4 LVDS diff pairs on 4x RJ45 connectors
+* Can use one or two IDC connections (two RJ45s run off each)
+* Direction of each LVDS pair set with PCF8574 I2C IO extender or jumpers
+
+Design here: https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_RJ45
+
 ## DAC
 
 ## Camera Link
@@ -66,13 +86,12 @@ As above but with SMAs.  Mockup suggests will fit on a 4HP panel:
 
 ## Enclosures
 
-* 
+Frame enclosures [like this one](http://schroff.pentair.com/en/schroff/plug-in-units---frame-type---kits/3074457345616861429) can be used for standalone operation.
 
 ## Subrack
 
-* If one wants to pack multiple of them, those can still go into a subrack be it [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510) or 
+Larger numbers of extensions can go into a subrack which can be [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510) or 
 [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
-
 
 
 
