@@ -91,7 +91,7 @@ Mockup:
 
 ## DAC
 
-40ch
+Slow 40ch
 
 ## Camera Link
 
@@ -112,11 +112,11 @@ A low cost synthesiser for driving non-critical AOMs/EOMs.
 Frame enclosures [like this one](http://schroff.pentair.com/en/schroff/plug-in-units---frame-type---kits/3074457345616861429) can be used for standalone operation.
 
 Other examples:
-<https://www.amazon.com/1455N-Silver-Aluminum-Sized-Guide/dp/B004RIKZ6A>
-<http://pixustechnologies.com/products/custom-chassis-solutions-4/instrumentation-cases/versatile-series/>
-<http://uk.farnell.com/vero/114-52008l/case-eurocard-3u-6hp/dp/1277439>
-<http://www.srs-products.co.uk/netcase.htm>
-<http://uk.rs-online.com/web/p/rack-panels/1866766/>
+* <https://www.amazon.com/1455N-Silver-Aluminum-Sized-Guide/dp/B004RIKZ6A>
+* <http://pixustechnologies.com/products/custom-chassis-solutions-4/instrumentation-cases/versatile-series/>
+* <http://uk.farnell.com/vero/114-52008l/case-eurocard-3u-6hp/dp/1277439>
+* <http://www.srs-products.co.uk/netcase.htm>
+* <http://uk.rs-online.com/web/p/rack-panels/1866766/>
 
 
 ## Subrack
