@@ -65,7 +65,9 @@ Each extension has an EEPROM on its I2C bus for identification.
 ## Isolated BNC TTL DIO
 
 * 8x TTL on BNCs
-* Two banks of 4.  Each bank is electrically isolated and has a manual direction setting switch.
+* Two electrically isolated banks of 4
+* Direction of each bank set with PCF8574 I2C IO extender or manual switch
+* LEDs indicate set direction
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_BNC>
 
