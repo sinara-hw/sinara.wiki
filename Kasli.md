@@ -99,6 +99,8 @@ Slow 40ch
 
 ## Camera Link
 
+https://github.com/m-labs/artiq/issues/595
+
 Specification, color space, FPS, buffer length all TBC
 
 ## AOM Driver
