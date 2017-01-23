@@ -68,6 +68,8 @@ Each extension has an EEPROM on its I2C bus for identification.
 * Two electrically isolated banks of 4
 * Direction of each bank set with PCF8574 I2C IO extender or manual switch
 * LEDs indicate set direction
+* 5 V into 50 Ohm
+* short circuit proof
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_BNC>
 
@@ -95,7 +97,10 @@ Mockup:
 
 ## DAC
 
-Slow 40ch
+* Slow, 32/40 channel, 16 bit. E.g. [AD5370](http://www.analog.com/media/en/technical-documentation/data-sheets/AD5370.pdf)
+* Interface to Kasli/Metlino-breakout is SPI plus miscellaneous sync lines.
+* +- 10 V outputs, <1 kOhm impedance
+* 2x D-sub 25 or/and 2x 20 pin IDC
 
 ## Camera Link
 
@@ -107,11 +112,16 @@ Specification, color space, FPS, buffer length all TBC
 
 A low cost synthesiser for driving non-critical AOMs/EOMs.
 
-* No requirement for deterministic phase control or <kHz resolution
-* Would have pre-amp/switch/attenuators/filters
-* To be used with external power amp if required
-* Could be based on the [ADF4351](http://www.analog.com/en/products/rf-microwave/pll-synth/fractional-n-plls/adf4351.html#product-overview) (an $8 synth-on-a-chip) like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/) is.
-
+* No requirement for deterministic phase control or <kHz resolution.
+* Pack four outputs onto a Kasli extension card.
+* To be used with external power amp if required.
+* Include the usual chain of (see Sayma AFE):
+  * Synthesizer: e.g. [ADF4351](http://www.analog.com/en/products/rf-microwave/pll-synth/fractional-n-plls/adf4351.html#product-overview) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)).
+  * user-mountable frequency doubler/tripler
+  * user-mountable filters
+  * rf switch
+  * attenuators
+  * pre-amp
 
 # Mounting
 
@@ -125,7 +135,6 @@ Other examples:
 * <http://uk.farnell.com/vero/114-52008l/case-eurocard-3u-6hp/dp/1277439>
 * <http://www.srs-products.co.uk/netcase.htm>
 * <http://uk.rs-online.com/web/p/rack-panels/1866766/>
-
 
 ## Subrack
 
