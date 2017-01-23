@@ -108,7 +108,7 @@ https://github.com/m-labs/artiq/issues/595
 
 Specification, color space, FPS, buffer length all TBC
 
-## AOM Driver
+## Synthesizer (AOM/EOM Driver) VCO/PLL-based
 
 A low cost synthesiser for driving non-critical AOMs/EOMs.
 
@@ -122,6 +122,12 @@ A low cost synthesiser for driving non-critical AOMs/EOMs.
   * rf switch
   * attenuators
   * pre-amp
+
+## Synthesizer (AOM/EOM Driver) DDS-based
+
+* Like the VCO/PLL-based Synthesizer but with a DDS as the synthesizer
+* For sub-Hz frequency resolution and controlled phase steps (no absolute phase control)
+* DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
 
 # Mounting
 
