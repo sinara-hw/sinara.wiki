@@ -13,7 +13,7 @@
 
 # Kasli Carrier
 
-* Same clocking/clock recovery/jitter cleaning as Sayma metlino (SI5324 + oscillator + bootstrap oscillator)
+* Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
 * SPI flash
 * USB FTDI JTAG
 * Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 35T or 50T in FGG484
