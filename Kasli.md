@@ -4,11 +4,11 @@
 * It should be (intended to be) used with just some random wall wart with barrel connector to the back.
 * That wall wart power supply provides galvanic isolation.
 * 3U, vertical PCBs, preferrably 100x160mm eurocards.
-* No fans moving parts inside.
+* No fans or moving parts inside if possible.
 * Don't shoot for ridiculously high density. Neither on the front panel nor on the PCB.
-* Don't use VHDCI connectors since that high density stuff needs to be broken out in different hardware again. Just do SMA, BNC, or D-sub.
+* Don't use VHDCI connectors for the user-facing signals since that high density stuff needs to be broken out in different hardware again. Just do SMA, BNC, or D-sub.
 * Really make this simple and cheap, not a monster. Requiring extensions to extensions to extensions seems unwise. Make it so simple and cheap that it is immediately preferable to use two Kaslis instead of one Kasli with an "extended" mixture of functionalities.
-* Make this a simple platform. I.e. Kasli would be a carrier (FPGA, SFP, power supply, DRAM, SI5324, oscilltors, USB/JTAG) plus one or two stacked mezzanines (16 TTL drivers *or* 40 DAC channels *or* CameraLink connector).
+* Make this a simple platform. I.e. Kasli would be a carrier (FPGA, SFP, power supply, DRAM, SI5324, oscilltors, USB/JTAG) plus one or two extensions (16 TTL drivers *or* 40 DAC channels *or* CameraLink connector).
 
 
 # Kasli Carrier
@@ -26,13 +26,13 @@
 Mockup:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21063771/b011c2aa-be57-11e6-86c1-e225ac9ae2b8.png)
 
-# VHDI Carrier
+# VHDCI Carrier
 
 * Can be used instead of Kasli Carrier
-* Connects to one or both VHDIs on Metlino to allow use of Kasli extensions
+* Connects to one or both VHDCIs on Metlino to allow use of Kasli extensions
 * Can also be connected to one or two Sayma AMCs using an FMC-VHDCI board that already exists - [FMC DIO 32ch LVDS a](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki)
-* Two VHDI connectors, each routed to 4 extension headers
-* I2C from each VHDI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
+* Two VHDCI connectors, each routed to 4 extension headers
+* I2C from each VHDCI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
 * Backplane connection for DIO and power
 * Barrel connector for power supply to the back
 * +3.3V, 100mA management power supply via each VHDI connector - 20mA for Carrier and 20mA for each extension
@@ -69,7 +69,7 @@ Each extension has an EEPROM on its I2C bus for identification.
 * Direction of each bank set with PCF8574 I2C IO extender or manual switch
 * LEDs indicate set direction
 * 5 V into 50 Ohm
-* short circuit proof
+* Short circuit proof
 
 Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_BNC>
 
@@ -116,7 +116,7 @@ A low cost synthesiser for driving non-critical AOMs/EOMs.
 * Pack four outputs onto a Kasli extension card.
 * To be used with external power amp if required.
 * Include the usual chain of (see Sayma AFE):
-  * Synthesizer: e.g. [ADF4351](http://www.analog.com/en/products/rf-microwave/pll-synth/fractional-n-plls/adf4351.html#product-overview) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)).
+  * Synthesizer: e.g. [ADF4351](http://www.analog.com/media/en/technical-documentation/data-sheets/ADF4351.pdf) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)).
   * user-mountable frequency doubler/tripler
   * user-mountable filters
   * rf switch
