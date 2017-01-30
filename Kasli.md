@@ -112,16 +112,17 @@ Specification, color space, FPS, buffer length all TBC
 
 A low cost synthesiser for driving non-critical AOMs/EOMs.
 
+* four channels per board if possible, two otherwise.
 * No requirement for deterministic phase control or <kHz resolution.
 * Pack four outputs onto a Kasli extension card.
 * To be used with external power amp if required.
-* Include the usual chain of (see Sayma AFE):
-  * Synthesizer: e.g. [ADF4351](http://www.analog.com/media/en/technical-documentation/data-sheets/ADF4351.pdf) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)).
-  * user-mountable frequency doubler/tripler
+* Synthesizer ~40 MHz to ~4 GHz: e.g. [ADF4351](http://www.analog.com/media/en/technical-documentation/data-sheets/ADF4351.pdf) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)).
+* Include the usual chain of (similar to Sayma AFE Allaki digital output):
   * user-mountable filters
-  * rf switch
-  * attenuators
   * pre-amp
+  * attenuators
+  * rf switch
+  * user-mountable frequency doubler (to 8 GHz) or quadrupler (to 16 GHz)
 
 ## Synthesizer (AOM/EOM Driver) DDS-based
 
