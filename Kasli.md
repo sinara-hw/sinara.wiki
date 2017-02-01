@@ -1,5 +1,5 @@
 # System design
-
+Discussion of Kasli specification is [Issue #129](https://github.com/m-labs/sinara/issues/129).
 * Kasli should be small enough that you could place it on the optical table right at the trap and connect 40-100 few-kHz DAC channels or SPI for in-vacuum DACs or miscellaneous front-end electronics to the apparatus.
 * It should be (intended to be) used with just some random wall wart with barrel connector to the back.
 * That wall wart power supply provides galvanic isolation.
