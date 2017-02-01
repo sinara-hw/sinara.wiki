@@ -138,7 +138,7 @@ A low cost synthesiser for driving non-critical AOMs/EOMs.
 * No requirement for deterministic phase control or <kHz resolution.
 * Pack four outputs onto a Kasli extension card.
 * To be used with external power amp if required.
-* Synthesizer ~40 MHz to ~4 GHz: e.g. [ADF4351](http://www.analog.com/media/en/technical-documentation/data-sheets/ADF4351.pdf) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)) or [HMC833](http://www.analog.com/media/en/technical-documentation/data-sheets/hmc833.pdf) (up to 6 GHz).
+* Synthesizer ~40 MHz to ~4 GHz: e.g. [ADF4351](http://www.analog.com/media/en/technical-documentation/data-sheets/ADF4351.pdf) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)) or [HMC833](http://www.analog.com/media/en/technical-documentation/data-sheets/hmc833.pdf) (apparently a convenient superset of the ADF4351).
 * Frequency reference from internal Quartz.
 * Include the usual chain of (similar to Sayma AFE Allaki digital output):
   * user-mountable filters
@@ -149,10 +149,10 @@ A low cost synthesiser for driving non-critical AOMs/EOMs.
 
 ## Synthesizer (AOM/EOM Driver) DDS-based
 
-* Like the VCO/PLL-based Synthesizer but with a DDS as the synthesizer
+* Like the VCO/PLL-based Synthesizer but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
 * For sub-Hz frequency resolution and controlled phase steps (no absolute phase control)
 * External SMA reference frequency input.
-* As many channels as reasonably possible on a 100x160mm Eurocard
+* As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
 
 # Mounting
