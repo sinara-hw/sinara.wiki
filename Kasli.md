@@ -102,10 +102,27 @@ Mockup:
 
 ## DAC
 
-* Slow, 32/40 channel, 16 bit. E.g. [AD5370](http://www.analog.com/media/en/technical-documentation/data-sheets/AD5370.pdf)
+* Slow, 16/32/40 channel, 16 bit. E.g. [AD5370](http://www.analog.com/media/en/technical-documentation/data-sheets/AD5370.pdf)
 * Interface to Kasli/Metlino-breakout is SPI plus miscellaneous sync lines.
-* +- 10 V outputs, <1 kOhm impedance
-* 2x D-sub 25 or/and 2x 20 pin IDC
+
+- **Channel count**: 32 channels per board
+- **DAC count**: 2 x 16 channel DACs (or, 1 x 32 if 2 x 16 turns out to be too inconvenient)
+- **update rate**: 10 channels simultaneously  at >~100kSPS (assume SPI running at 50MHz?)
+- **Outputs**: +-12V (will require appropriate supply rails to be generated on-board)
+- **Resolution**: 16 bits
+- **Filters/bandwidth**: 
+  - differential: 2-pole active filter, followed by 1-pole RC. Butterworth response with 100kHz cut-off (?)
+  - common-mode: suitable chokes and common-mode filter to keep wort-case channel-channel cross-talk <-60dB when driving 1MHz sine into a high-impedance load using a 5m cable
+- **Output impedance**: <<1kOhm (?) The outputs should be a able to drive ~5m of cabling (~100pF/m?) with a 100kHz full-scale sinusoid without significant degradation of INL etc.
+- **Low-frequency noise**: 0.1Hz - 1kHz noise < 10ppm RMS
+- **Integrated noise** - 10Hz to 20MHz integrated noise < 30ppm RMS. 
+- **Noise density** -  above 100kHz <?nVrtHz (includes output spurs due to SMPSs, DAC clocks, etc.) (to do: provide a number here based on heating rate calc)
+- **Drift**: <10ppm over 24 hours in a +-1K "lab" environment
+- **Connectors**: 1xHD68 (SCSI III), 32 twisted pairs used for the DACs (1 conductor of each pair is GND), 2 pairs used for +-15V, GND. 
+- **DIO**: "Standard" Kasli extension board connections (I2C, 8xLVDS, power, etc) either from pin header or backplane. Will require switching/jumpers to select BP & header. 8xLVDS lines used for DAC SPI busses: 2xCLK, 2xMOSI, 1xMISO, 2xSYNC, 1xLDAC
+- **Thermal**: ideally, this board should be designed to operate without forced air cooling (e.g. suitable heat-sinks and choice of low-ish power OpAmps). If not possible, add suitable fans/etc.
+- **Screening**: as required to ensure noise specifications are met in a realistic EMI environment (e.g. adjacent Kasli etc).
+- **Misc**: EEPROM etc per Kasli extension standard
 
 ## Camera Link
 
