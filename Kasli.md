@@ -102,6 +102,7 @@ Mockup:
 
 ## DAC
 
+* Discussion at [#142](../issues/142)
 * Slow, 16/32/40 channel, 16 bit. E.g. [AD5370](http://www.analog.com/media/en/technical-documentation/data-sheets/AD5370.pdf)
 * Interface to Kasli/Metlino-breakout is SPI plus miscellaneous sync lines.
 
