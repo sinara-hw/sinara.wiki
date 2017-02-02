@@ -3,11 +3,11 @@ See that Wiki page for details on the design and currently planned specification
 Please feel free to edit this wiki page and indicate your "likely" number of devices to be purchased.
 
 
-Group     | VHDCI | Kasli | DDS | VCO | DAC | BNC | SMA | RJ45 | I2C | SPI
-----------|-------|-------|-----|-----|-----|-----|-----|------|-----|----
-OptIClock |       | 2     | 2   |     |     | 2   |     |      | 4   |
-Freiburg  |       | 1     | 1-2 |     | 1   |     | 1   |      |     |
-Oxford    | 2     |       |     |     | 4   | 8   |     | 4    |
+Group     | VHDCI | Kasli | DDS | ADC |VCO | DAC | BNC | SMA | RJ45 | I2C | SPI
+----------|-------|-------|-----|-----|-----|-----|-----|-----|------|-----|----
+OptIClock |       | 2     | 2   |     |     |     | 2   |     |      | 4   |
+Freiburg  |       | 1     | 1-2 |     |     | 1   |     | 1   |      |     |
+Oxford    | 2     |       |     |     |     | 4   | 8   |     | 4    |     |     
 
 <!-- Template:
           |       |       |     |     |     |     |      |     |
