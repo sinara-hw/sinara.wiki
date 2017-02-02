@@ -23,7 +23,7 @@ The modules can be combined in standard 3U crates or stand-alone boxes like this
 * USB FTDI JTAG
 * Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 35T or 50T in FGG484
 * DDR3
-* Two SFP cages to the front - provides DTRIO uplink
+* Two SFP cages to the front - provides DRTIO uplink
 * Maybe two SATA to the front or inside
 * Backplane connection for DIO and power
 * Barrel connector for power supply to the back
