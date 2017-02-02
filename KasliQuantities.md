@@ -1,5 +1,5 @@
 This page collects "likely" quantities for the first batch of devices from the [Kasli](Kasli) design.
-See [wiki](https://github.com/m-labs/sinara/wiki/Kasli) page for details on the design and currently planned specifications.
+See [Kasli](https://github.com/m-labs/sinara/wiki/Kasli) page for details on the design and currently planned specifications.
 Please feel free to edit this wiki page and indicate your "likely" number of devices to be purchased.
 
 
