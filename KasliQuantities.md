@@ -7,7 +7,7 @@ Group     | VHDCI | Kasli | DDS | VCO | DAC | BNC | SMA | RJ45 | I2C | SPI
 ----------|-------|-------|-----|-----|-----|-----|-----|------|-----|----
 OptIClock |       | 2     | 2   |     |     | 2   |     |      | 4   |
 Freiburg  |       | 1     | 1-2 |     | 1   |     | 1   |      |     |
-Oxford    | 2     |       |     |     | 1   | 8   |     | 4    |
+Oxford    | 2     |       |     |     | 4   | 8   |     | 4    |
 
 <!-- Template:
           |       |       |     |     |     |     |      |     |
