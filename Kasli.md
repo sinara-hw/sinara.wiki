@@ -1,7 +1,7 @@
 # System design
 Discussion of Kasli specification is [Issue #129](https://github.com/m-labs/sinara/issues/129).
 * Kasli should be small enough that you could place it on the optical table right at the trap and connect 40-100 few-kHz DAC channels or SPI for in-vacuum DACs or miscellaneous front-end electronics to the apparatus.
-* It should be (intended to be) used with just some random wall wart with barrel connector to the back.
+* It should usable with just some random wall wart power supply (that is not excessively noisy) with barrel connector to the back.
 * That wall wart power supply provides galvanic isolation.
 * 3U, vertical PCBs, preferrably 100x160mm eurocards.
 * No fans or moving parts inside if possible.
@@ -16,17 +16,20 @@ The modules can be combined in standard 3U crates or stand-alone boxes like this
 
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064680/738a649a-be5c-11e6-8420-a9e5e48165e5.png)
 
-# Kasli Carrier
+# Kasli carrier
 
+* Codename: *Kasli*
+* Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in FGG484
+* DDR3, SPI flash, a few LEDs, USB FTDI JTAG + UART
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
-* SPI flash
-* USB FTDI JTAG
-* Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 35T or 50T in FGG484
-* DDR3
-* Two SFP cages to the front - provides DRTIO uplink
+* One SMA connector in the front panel for RTIO reference clock. Input to the SI5324 clock cleaner in stand alone mode or RTIO reference clock output in satellite mode.
+* One SMA connector in the front panel to supply the reference clock to the backplane (DDS/VCO reference clock)
+* Two SFP cages to the front - provides DRTIO uplink and downling
 * Maybe two SATA to the front or inside
-* Backplane connection for DIO and power
-* Barrel connector for power supply to the back
+* Backplane connection for four extension modules and power
+* 8 IDC connectors for extension modules
+* Barrel connector for power supply to the back, preferrably up to 24 V input.
+* Locking barrel connectors (e.g. [connector](http://www.digikey.com/products/en?keywords=sc1472-nd) and [plug](http://www.digikey.com/product-detail/en/switchcraft-inc/761K/SC1148-ND/241919))
 
 Mockup:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21063771/b011c2aa-be57-11e6-86c1-e225ac9ae2b8.png)
@@ -60,8 +63,10 @@ Mockup:
 
 ## Backplane
 
+* Codename: *Bolshaya*
 * DIN 41612 C, 96 position connector
-* Compatibility with existing backplane?
+* Compatibility with existing backplane: no
+* Star topology for four extension modules.
 
 # Proposed Extensions
 
@@ -102,6 +107,7 @@ Mockup:
 
 ## DAC
 
+* Codename: *Zotino*
 * Discussion at [#142](../issues/142)
 * Slow, 16/32/40 channel, 16 bit. E.g. [AD5370](http://www.analog.com/media/en/technical-documentation/data-sheets/AD5370.pdf)
 * Interface to Kasli/Metlino-breakout is SPI plus miscellaneous sync lines.
@@ -125,20 +131,28 @@ Mockup:
 - **Screening**: as required to ensure noise specifications are met in a realistic EMI environment (e.g. adjacent Kasli etc).
 - **Misc**: EEPROM etc per Kasli extension standard
 
+## ADC multichannel
+
+* Codename: *Novogorny*
+
 ## Camera Link
 
-https://github.com/m-labs/artiq/issues/595
+* Codename: *Koster*
 
-Specification, color space, FPS, buffer length all TBC
+https://github.com/m-labs/artiq/issues/595
+The extension module should be dumb adapters.
+Will probably consume two extension connectors and needs IOSERDES.
 
 ## Synthesizer (AOM/EOM Driver) VCO/PLL-based
 
 A low cost synthesiser for driving non-critical AOMs/EOMs.
 
+* Codename: *Mirny*
 * four channels per board if possible, two otherwise.
 * No requirement for deterministic phase control or <kHz resolution.
 * Pack four outputs onto a Kasli extension card.
 * To be used with external power amp if required.
+* SPI plus a couple TTL/CS for attenuators/RF switches.
 * Synthesizer ~40 MHz to ~4 GHz: e.g. [ADF4351](http://www.analog.com/media/en/technical-documentation/data-sheets/ADF4351.pdf) (like the [SynthNV](https://windfreaktech.com/product/rf-signal-generator-and-power-detector/)) or [HMC833](http://www.analog.com/media/en/technical-documentation/data-sheets/hmc833.pdf) (apparently a convenient superset of the ADF4351).
 * Frequency reference from internal Quartz.
 * Include the usual chain of (similar to Sayma AFE Allaki digital output):
@@ -146,15 +160,31 @@ A low cost synthesiser for driving non-critical AOMs/EOMs.
   * pre-amp
   * attenuators
   * rf switch
-  * user-mountable frequency doubler (to 8 GHz) or quadrupler (to 16 GHz)
+  * maybe: user-mountable frequency doubler (to 8/12 GHz) or tripler/quadrupler (to 16/18 GHz)
 
 ## Synthesizer (AOM/EOM Driver) DDS-based
 
+* Codename: *Urukul*
 * Like the VCO/PLL-based Synthesizer but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
 * For sub-Hz frequency resolution and controlled phase steps (no absolute phase control)
 * External SMA reference frequency input.
 * As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
+
+## SPI bus "Hub"
+
+* Codename: *Sary*
+* Drive several SPI buses/devices
+* Either with an actual SPI multiplexer/driver/extender (like they exist for I2C) or with a SPI-based CS decoder plus drivers.
+* Four-wire SPI only (no half-duplex)
+* Connectors should be reliable, reasonably small, commercially available
+* Connectors should power the frontend device
+
+## I2C bus "Hub"
+
+* Codename: *Berdenish*
+* Like the Sary but for I2C.
+* [TCA9548A](http://www.ti.com/lit/ds/symlink/tca9548a.pdf) or similar
 
 # Mounting
 
