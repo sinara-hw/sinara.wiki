@@ -1,8 +1,10 @@
+```
 f_DAC/f_SAWG: {1, 2, 4, 8}
 f_SAWG/f_RTIO: {1, 2, 4, 8}
 f_RTIO/f_DRTIO: {10, 20, 40}
 f_JESD_P/f_RTIO: {1, 2}
 f_JESD/f_JESD_P: {40}
+```
 
 | (GHz) | f_DAC | f_SAWG | f_JESD_P | f_JESD | f_RTIO | f_DRTIO |
 |-------|-------|--------|----------|--------|--------|---------|
