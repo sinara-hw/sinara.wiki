@@ -15,5 +15,8 @@
 * [Sayma RTM](ReviewSaymaRTM)
 * [Schematics Review Checklist](SchematicsReviewChecklist)
 
+## Manufacturing
+* [Status](Status)
+
 ## Testing/Characterization
 * [HardwareTestCharacterization](HardwareTestCharacterization)
