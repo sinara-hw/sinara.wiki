@@ -1,7 +1,7 @@
 |No | Board name | Board status/activity |  Execution date  | Next activity |
 | ---| ------------- | ------------ | -------------- | -------------- |
 | 1. | Sayma AMC | PI&SI verification |   Feb 2017 | proto production |
-| 2. | Sayma RTM | layout 98% done, PI verification |  Feb 2017 | proto production |
+| 2. | Sayma RTM | layout %routing done, PI&SI verification |  Feb 2017 | proto production |
 | 3. | Metlino | Schematics done, placement done, routing started |  March 2017 | review |
 | 4. | Kasli | funding in preparation |   | review |
 | 5. | PCB_3U_BNC | proto production | Feb 2017 | delivery |
