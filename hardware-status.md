@@ -1,3 +1,5 @@
+Discussion about hardware status is tracked in Issue [#131](https://github.com/m-labs/sinara/issues/131). 
+
 |No | Board name | Board status/activity |  Execution date  | Next activity |
 | ---| ------------- | ------------ | -------------- | -------------- |
 | 1. | Sayma AMC | PI&SI verification |   Feb 2017 | proto production |
