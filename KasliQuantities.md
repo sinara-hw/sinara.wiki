@@ -8,7 +8,7 @@ Group     | VHDCI | Kasli | DDS | VCO | ADC | DAC | BNC | SMA | RJ45 | I2C | SPI
 OptIClock |       | 2     | 2   |     |     |     | 2   |     |      | 4   |
 Freiburg  |       | 1     | 1-2 |     |     | 1   |     | 1   |      |     |
 Oxford    | 2     |       |     |     | 2   | 8   | 8   |     | 4    |     |     
-jbqubit   | 2     | 2     |     |     |     | 8   | 8   |     | 2    |     |
+jbqubit   | 2     | 2     |     |     | 2   | 8   | 8   |     | 2    |     | 
 NIST      | 1     |       |     |     |     | 1   |     | 3   | 2    |     |
 
 <!-- Template:
