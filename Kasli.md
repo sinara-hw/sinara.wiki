@@ -24,7 +24,7 @@ The modules can be combined in standard 3U crates or stand-alone boxes like this
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
 * One SMA connector in the front panel for RTIO reference clock. Input to the SI5324 clock cleaner in stand alone mode or RTIO reference clock output in satellite mode.
 * One SMA connector in the front panel to supply the reference clock to the backplane (DDS/VCO reference clock)
-* Two SFP cages to the front - provides DRTIO uplink and downling
+* Two SFP cages to the front - provides DRTIO uplink and downlink
 * Maybe two SATA to the front or inside
 * Backplane connection for four extension modules and power
 * 8 IDC connectors for extension modules
