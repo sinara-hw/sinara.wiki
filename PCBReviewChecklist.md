@@ -103,6 +103,7 @@ Originally from [VolerSystems](http://volersystems.com/v-2010/91-pcb-layout-chec
 
 - [ ] Create board outline on a mechanical layer
 - [ ] Add fiducial marks for the pick and place machine on both sides, at least 2 different marks on each side
+- [ ] Add stackup information, Layer 1 or drill layer is the best place.
 
 ## Other
 
