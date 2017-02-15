@@ -60,6 +60,8 @@
 - [ ] if there are any slots or gaps in the Gnd / Power planes ensure no high speed signals run over them (to avoid the return path having to loop round, creating EMI problems).
 - [ ] differential pair tracks are as close together as possible, or spaced based on impedance calculation?
 - [ ] is copper balancing used?
+- [ ] verify that all pads are unmasked on solde rmask layer
+- [ ] verify that all vias are masked/unmasked on solder mask layer
 
 ## Dimensions 
 
