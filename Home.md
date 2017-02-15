@@ -14,6 +14,7 @@
 ## Design Review
 * [Sayma RTM](ReviewSaymaRTM)
 * [Schematics Review Checklist](SchematicsReviewChecklist)
+* [PCB Review Checklist](PCBReviewChecklist)
 
 ## Manufacturing
 * [Status](Status)
