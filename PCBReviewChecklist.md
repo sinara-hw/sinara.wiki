@@ -1,4 +1,4 @@
-[Originally from VolerSystems](http://volersystems.com/v-2010/91-pcb-layout-checklist/) compiled with [EPD](http://www.electronic-products-design.com/geek-area/electronics/pcb-design/general-pcb-design/a-good-pcb-design-checklist)
+Originally from [VolerSystems](http://volersystems.com/v-2010/91-pcb-layout-checklist/) compiled with [EPD](http://www.electronic-products-design.com/geek-area/electronics/pcb-design/general-pcb-design/a-good-pcb-design-checklist)
 
 # Usage
 * use this as _your personal_ checklist for a specific review
