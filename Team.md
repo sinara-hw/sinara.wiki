@@ -1,18 +1,19 @@
-__m-labs__
-- Robert Jordens, jordens
-- Sebastien Bourdeauducq, sbourdeauducq
-email addresses: (rj, sb) at m-labs.hk 
+## [m-labs](/m-labs)
 
-__NIST Boulder__
-- physicist, Daniel Slichter, dslichter ((at)) gmail.com, dhslichter
-- physicist, David Allcock, ,dtcallcock
+- Robert Jordens, [jordens](/jordens)
+- Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
+email addresses: (rj, sb) at m-labs.hk
+
+## [NIST Boulder](/nist-ionstorage)
+- physicist, Daniel Slichter, dslichter ((at)) gmail.com, [dhslichter](/dhslichter)
+- physicist, David Allcock, ,[dtcallcock](/dtcallcock)
 
 __UMD__
-- physicist, Jason Amini, amini ((at)) umd.edu, jasonamini
-- physicist, Johnathan Mizrahi, jmizrahi
+- physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)
+- physicist, Johnathan Mizrahi, [jmizrahi](/jmizrahi)
 
 __ARL/UMD__
-- physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, jbqubit
+- physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
 
 __Warsaw WUT__
 - team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  gkasprow
