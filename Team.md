@@ -1,10 +1,10 @@
-## [m-labs](/m-labs)
+__[m-labs](/m-labs)__
 
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
 email addresses: (rj, sb) at m-labs.hk
 
-## [NIST Boulder](/nist-ionstorage)
+__[NIST Boulder](/nist-ionstorage)__
 - physicist, Daniel Slichter, dslichter ((at)) gmail.com, [dhslichter](/dhslichter)
 - physicist, David Allcock, ,[dtcallcock](/dtcallcock)
 
