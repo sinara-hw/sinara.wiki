@@ -10,7 +10,6 @@ email addresses: (rj, sb) at m-labs.hk
 
 __UMD__
 - physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)
-- physicist, Johnathan Mizrahi, [jmizrahi](/jmizrahi)
 
 __ARL/UMD__
 - physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
