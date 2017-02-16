@@ -1,0 +1,35 @@
+__m-labs__
+- Robert Jordens, jordens
+- Sebastien Bourdeauducq, sbourdeauducq
+email addresses: (rj, sb) at m-labs.hk 
+
+__NIST Boulder__
+- physicist, Daniel Slichter, dslichter ((at)) gmail.com, dhslichter
+- physicist, David Allcock, ,dtcallcock
+
+__UMD__
+- physicist, Jason Amini, amini ((at)) umd.edu, jasonamini
+- physicist, Johnathan Mizrahi, jmizrahi
+
+__ARL/UMD__
+- physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, jbqubit
+
+__Warsaw WUT__
+- team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  gkasprow
+- analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, sbouhabib 
+- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab
+- project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, michallgaska 
+- documentation and schematic review, Filip Świtakowski, switakowski.filip ((at)) gmail.com, filipswit
+- Kasli schematic+layout, Pawel Kulik, P.P.Kulik((at))stud.elka.pw.edu.pl , marmeladapk 
+
+__Warsaw Creotech__
+- Team leader, Marcin Kiepiela, Marcin.Kiepiela ((at)) creotech.pl, mkiepiela
+- FPGA specialist, Marek Gumiński, Marek.Guminski ((at)) creotech.pl, mguminski
+- Procurement leader, Mariusz Mróz, Mariusz.Mroz ((at)) creotech.pl, mmroz88
+- FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk ((at)) creotech.pl, abyszuk
+- Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias ((at)) creotech.pl, km-cti
+
+__Oxford__
+- physicist, Tom Harty, hartytp
+- physicist, Chris Ballance, cjbe
+- electrical engineer, Weida Zhang, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
