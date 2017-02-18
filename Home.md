@@ -6,11 +6,13 @@ Following the ARTIQ model, an experiment consists of an ARTIQ core-device (maste
 
 Sinara hardware currently uses two main form-factors: MicroTCA.4 (uTCA), and Eurocard-sized extension modules. 
 
-MicroTCA.4 is the preferred form-factor for high-speed data converters requiring deterministic latency/phase control. [_Metlino_](Metlino uTCA MCH) is the MicroTCA Carrier Hub (MCH) -- the controller for the rack. It can either be the ARTIQ master or a slave, connected to the master via DRTIO.
-
-Eurocard extension modules provide a platform for cheaply integrating hardware that does not require the performance allowed by uTCA into an experiment. They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
+MicroTCA.4 is the preferred form-factor for high-speed data converters requiring deterministic latency/phase control. Eurocard extension modules provide a platform for cheaply integrating hardware that does not require the performance allowed by uTCA into an experiment. They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
 
 ## MicroTCA hardware
+
+[_Metlino_](Metlino uTCA MCH) is the MicroTCA Carrier Hub (MCH) -- the controller for the rack. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
+
+uTCA hardware can interface with the extension modules either by connecting to a Kasli DRTIO slave, or by using the [VHDCI carrier](VHDCI carrier).
 
 * [_Metlino_: uTCA MCH](Metlino uTCA MCH)
 * [_Sayma_: Smart Arbitrary Waveform Generator](Sayma Smart Arbitrary Waveform Generator)
@@ -20,7 +22,7 @@ Eurocard extension modules provide a platform for cheaply integrating hardware t
 * [Sinara Clocking](SinaraClocking)
 
 ## Kasli and extensions
- 
+
 * [Kasli](Kasli)
 * [VHDCI carrier](VHDCI carrier)
 * [BNC DIO breakout](BNC DIO breakout)
