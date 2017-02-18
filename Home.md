@@ -9,6 +9,7 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 * [_Baikal_: clock distribution](Baikal Clock distribution module)
 * [_?_: clock mezzanine](? Clock Mezzanine)
 * [Planned uTCA hardware](planned uTCA hardware)
+* [Sinara Clocking](SinaraClocking)
 
 ## Kasli and extensions
  
