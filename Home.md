@@ -25,7 +25,7 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 
 ## Support hardware
 
-* Multi-channel RF PA
+* [10-channel RF PA](10-channel RF PA)
 
 # Administration and Logistics
 
