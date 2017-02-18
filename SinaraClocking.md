@@ -73,7 +73,7 @@ The FPGA shall align SYSREF with designated RTIO clock edges. The alignment shou
 
 The FPGA first roughly aligns SYSREF within one cycle before a desired RTIO clock edge by asserting the synchronization signal of the clock chip, which resets its dividers.
 This alignment is optional and may have an uncertainty of several DAC clock cycles.
-It is only used to decrease the required scan range of the delay elemtns used in the next steps.
+It is only used to decrease the required scan range of the delay elements used in the next steps.
 
 The FPGA then analyzes SYSREF by repeatedly sampling it with the RTIO clock while scanning a calibrated I/O input delay.
 This measures the SYSREF phase with a high precision.
@@ -109,3 +109,34 @@ The HMC7044 has 14 outputs. We should use them for:
   * FPGA MGT reference clock for DAC
   * FPGA MGT reference clock for ADC
   * additional outputs to FPGA, usable e.g. if we have problems with the recovered RTIO clock.
+
+## Clock constraints
+
+### Constraints
+
+  * t_RTIO = n * 1ns
+    * period of the coarse RTIO clock
+    * n integer to avoid rounding errors and beating between RTIO clock and user habit
+    * n not necessarily a power of two
+    * the same throughout the ARTIQ tree to avoid beating of channels
+  * t_DRTIO_link = n * 10 * t_RTIO with n being 1, 2, 4, 8
+    * line period of the DRTIO link
+    * due to 8b10b and parallel bus width
+    * n not a power of two could work but looks impractical.
+    * does not need to be the same n for each link
+    * AMC backplane links can probably not to 10 GHz line rate but 5 GHz, fibers (SFP+) can
+  * t_SAWG_DATA = t_RTIO/
+
+```
+f_DAC/f_SAWG: {1, 2, 4, 8}
+f_SAWG/f_RTIO: {1, 2, 4, 8}
+f_RTIO/f_DRTIO: {10, 20, 40}
+f_JESD_P/f_RTIO: {1, 2}
+f_JESD/f_JESD_P: {40}
+```
+
+| (GHz) | f_DAC | f_SAWG | f_JESD_P | f_JESD | f_RTIO | f_DRTIO |
+| ----- | ----- | ------ | -------- | ------ | ------ | ------- |
+| A     | 2.4   | 0.6    | 0.15     | 6      | 0.15   | 3       |
+| B     | 2     | 1      | 0.25     | 10     | 0.125  | 5       |
+| C     | 0.3   | 0.3    | 0.15     | 6      | 0.15   | 3       |
