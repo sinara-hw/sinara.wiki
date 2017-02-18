@@ -4,8 +4,10 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 
 ## MicroTCA hardware
 
-* [Metlino](Metlino)
-* [Sayma](Sayma)
+* [_Metlino_: uTCA MCH](Metlino uTCA MCH)
+* [_Sayma_: Smart Arbitrary Waveform Generator](Sayma Smart Arbitrary Waveform Generator)
+* [_Baikal_: clock distribution](Baikal Clock distribution module)
+* [_?_: clock mezzanine](? Clock Mezzanine)
 * [Planned uTCA hardware](planned uTCA hardware)
 
 ## Kasli and extensions
