@@ -6,9 +6,11 @@ Following the ARTIQ model, an experiment consists of an ARTIQ core-device (maste
 
 Sinara hardware currently uses two main form-factors: MicroTCA.4 (uTCA), and Eurocard-sized extension modules. 
 
-MicroTCA.4 is the preferred form-factor for high-speed data converters requiring deterministic latency/phase control. Eurocard extension modules provide a platform for cheaply integrating hardware that does not require the performance allowed by uTCA into an experiment. They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
+MicroTCA.4 is the preferred form-factor for high-speed data converters requiring deterministic latency/phase control. Eurocard extension modules provide a platform for simpler hardware that requires real-time control, but does not need the performance provided by uTCA. They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
 
 Currently, this hardware is all at the design or seeking funding stage. More detailed information about the current status of the various elements can be found [here](Status).
+
+**To do: add diagram to explain this better, and improve wording! Need to make it clear how everything fits together (what connects to what etc) and which bits have deterministic latency (and why/how this is achieved)!**
 
 ## MicroTCA hardware
 
