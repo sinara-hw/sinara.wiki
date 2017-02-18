@@ -14,7 +14,7 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 * [VHDCI carrier](VHDCI carrier)
 * [BNC DIO breakout](BNC DIO breakout)
 * [SMA DIO breakout](SMA DIO breakout)
-* [LVDS RJ45 breakout]()
+* [RJ45 LVDS breakout](RJ45 LVDS breakout)
 * [Mutli-channel DAC]()
 * [Multi-channel ADC]()
 * [SPI hub]()
