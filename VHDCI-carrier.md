@@ -1,4 +1,4 @@
-Breaks out 2 VHDCI connectors into a [Kasli](Kasli)-style carrier, capable of driving 8 extension modules. This is designed to be the primary breakout board for [Metlino](Metlino), but can also be used with [Sayma](Sayma) AMC and hardware with FMCs using the [AMC-FMC carrier](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki)
+Breaks out 2 VHDCI connectors into a [Kasli](Kasli)-style carrier, capable of driving 8 extension modules. This is designed to be the primary breakout board for [Metlino](Metlino), but can also be used with [Sayma](Sayma) AMC and hardware with FMCs via the [AMC-FMC carrier](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki)
 
 The design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard).
 
