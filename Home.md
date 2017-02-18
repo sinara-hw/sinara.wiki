@@ -1,5 +1,30 @@
 # Welcome to the Sinara wiki!
 
+Sinara is a hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software. 
+
+## MicroTCA hardware
+
+* Metlino
+* Sayma
+
+## Kasli and extensions
+
+* [Kasli](Kasli)
+* VHDCI carrier
+* Isolated BNC TTL
+* (Isolated?) SMA TTL
+* LVDS RJ45 breakout
+* Mutli-channel DAC
+* Multi-channel ADC
+* SPI hub
+* I2C hub
+
+## Support hardware
+
+* Multi-channel RF PA
+
+# Administration and Logistics
+
 ## Meeting Minutes
 * [20160914](Minutes20160914)
 * [20160921](Minutes20160921)
@@ -7,9 +32,6 @@
 * [20161007](Minutes20161007)
 * [20161014](Minutes20161014)
 * [20161021](Minutes20161021)
-
-## Design
-* [Kasli](Kasli)
 
 ## Design Review
 * [Sayma RTM](ReviewSaymaRTM)
