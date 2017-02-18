@@ -34,7 +34,7 @@ uTCA hardware can interface with the extension modules either by connecting to a
 * [_Koster_](Koster Camera Link): Camera Link
 * [_Mirny_](Mirny Microwave Synthesiser): microwave synthesiser
 * [_Urukul_](Urukul DDS): DDS
-* [_Sary_(Sary SPI Hub): SPI hub
+* [_Sary_](Sary SPI Hub): SPI hub
 * [_Berdenish_](Berdenish I2C hub): I2C hub
 
 ## Support hardware
