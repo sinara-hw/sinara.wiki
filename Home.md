@@ -15,7 +15,7 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 * [BNC DIO breakout](BNC DIO breakout)
 * [SMA DIO breakout](SMA DIO breakout)
 * [RJ45 LVDS breakout](RJ45 LVDS breakout)
-* [_Zotino_: 32-channel DAC](Zotino 32-channel DAC)
+* [_Zotino_: 32-channel DAC](Zotino: 32-channel DAC)
 * [_Novogorny_: 8-channel ADC](Novogorny: 8-channel ADC)
 * [SPI hub]()
 * [I2C hub]()
