@@ -2,7 +2,6 @@ Urukul is a DDS-based frequency synthesiser.
 
 ## Specification
 
-* Codename: *Urukul*
 * Like the VCO/PLL-based Synthesizer but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
 * For sub-Hz frequency resolution and controlled phase steps (no absolute phase control)
 * External SMA reference frequency input.
