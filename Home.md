@@ -1,6 +1,14 @@
 # Welcome to the Sinara wiki!
 
-Sinara is a hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software. 
+Sinara is a hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software.
+
+Following the ARTIQ model, an experiment consists of an ARTIQ core-device (master) -- typically either a [Metlino](Metlino uTCA MCH) or [Kasli](Kasli) -- connected to multiple slave devices via optical fibre or copper links using ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) infrastructure. DRTIO provides both gigabit communication links and time distribution, allowing all devices to be synchronised with nano-second resolution.
+
+Sinara hardware currently uses two main form-factors: MicroTCA.4 (uTCA), and Eurocard-sized extension modules. 
+
+MicroTCA.4 is the preferred form-factor for high-speed data converters requiring deterministic latency/phase control. [_Metlino_](Metlino uTCA MCH) is the MicroTCA Carrier Hub (MCH) -- the controller for the rack. It can either be the ARTIQ master or a slave, connected to the master via DRTIO.
+
+Eurocard extension modules provide a platform for cheaply integrating hardware that does not require the performance allowed by uTCA into an experiment. They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
 
 ## MicroTCA hardware
 
