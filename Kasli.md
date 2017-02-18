@@ -56,12 +56,6 @@ Mockup:
 # Proposed Extensions
 
 Each extension has an EEPROM on its I2C bus for identification.
-## Isolated SMA TTL DIO
-
-As above but with SMAs and smaller panel.  
-
-Mockup:
-![obraz](https://cloud.githubusercontent.com/assets/4325054/21063845/ffdacf98-be57-11e6-94d8-67db70c74e24.png)
 
 ## RJ45 LVDS DIO
 
