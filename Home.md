@@ -19,9 +19,9 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 * [_Novogorny_: 8-channel ADC](Novogorny 8-channel ADC)
 * [_Koster_: Camera Link](Koster Camera Link)
 * [_Mirny_: microwave synthesiser](Mirny Microwave Synthesiser)
-* [_ Urukul_: DDS](Urukul DDS)
+* [_Urukul_: DDS](Urukul DDS)
 * [_Sary_ SPI hub](Sary SPI Hub)
-* [_ Berdenish_: I2C hub](Berdenish I2C hub)
+* [_Berdenish_: I2C hub](Berdenish I2C hub)
 
 ## Support hardware
 
