@@ -6,7 +6,7 @@ uTCA
 
 [Metlino](Metlino)  
 [Sayma](Sayma)  
-[Planned hardware](Planned hardware)
+[Planned hardware](Planned uTCA hardware)
 
 ***
 
