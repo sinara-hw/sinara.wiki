@@ -11,14 +11,14 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 ## Kasli and extensions
 
 * [Kasli](Kasli)
-* VHDCI carrier
-* Isolated BNC TTL
-* (Isolated?) SMA TTL
-* LVDS RJ45 breakout
-* Mutli-channel DAC
-* Multi-channel ADC
-* SPI hub
-* I2C hub
+* [VHDCI carrier](VHDCI breakout)
+* [Isolated BNC TTL breakout]()
+* [(Isolated?) SMA TTL breakout]()
+* [LVDS RJ45 breakout]()
+* [Mutli-channel DAC]()
+* [Multi-channel ADC]()
+* [SPI hub]()
+* [I2C hub]()
 
 ## Support hardware
 
