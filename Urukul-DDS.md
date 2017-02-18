@@ -2,8 +2,10 @@ Urukul is a DDS-based frequency synthesiser.
 
 ## Specification
 
-* Like the VCO/PLL-based Synthesizer but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
+* Like [Mirny](Mirny Microwave Synthesiser) (the VCO/PLL-based Synthesizer) but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
 * For sub-Hz frequency resolution and controlled phase steps (no absolute phase control)
 * External SMA reference frequency input.
 * As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
+
+This will definitely have deterministic phase control in the sense that phase jumps are well defined and deterministic. There may be two non-deterministic features if we can't get something like [this](https://ez.analog.com/docs/DOC-14472) to work: The absolute phase and the absolute timing of phase/frequency jumps (both w.r.t. to the reference clock/RTIO time/other DDS channels) will non-deterministic (one of four vlues) accross power cycles.
