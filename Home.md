@@ -4,8 +4,9 @@ Sinara is a hardware ecosystem originally designed for use in quantum physics ex
 
 ## MicroTCA hardware
 
-* Metlino
-* Sayma
+* [Metlino](Metlino)
+* [Sayma](Sayma)
+* [Planned uTCA hardware](planned uTCA hardware)
 
 ## Kasli and extensions
 
