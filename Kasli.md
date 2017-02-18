@@ -1,5 +1,5 @@
-# System design
-Discussion of Kasli specification is [Issue #129](https://github.com/m-labs/sinara/issues/129).
+# Design philosophy
+
 * Kasli should be small enough that you could place it on the optical table right at the trap and connect 40-100 few-kHz DAC channels or SPI for in-vacuum DACs or miscellaneous front-end electronics to the apparatus.
 * It should usable with just some random wall wart power supply (that is not excessively noisy) with barrel connector to the back.
 * That wall wart power supply provides galvanic isolation.
@@ -16,9 +16,10 @@ The modules can be combined in standard 3U crates or stand-alone boxes like this
 
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064680/738a649a-be5c-11e6-8420-a9e5e48165e5.png)
 
-# Kasli carrier
+# Specification/initial design
 
-* Codename: *Kasli*
+Discussion of Kasli specification is [Issue #129](https://github.com/m-labs/sinara/issues/129).
+
 * Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in FGG484
 * DDR3, SPI flash, a few LEDs, USB FTDI JTAG + UART
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
@@ -33,22 +34,6 @@ The modules can be combined in standard 3U crates or stand-alone boxes like this
 
 Mockup:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21063771/b011c2aa-be57-11e6-86c1-e225ac9ae2b8.png)
-
-# VHDCI Carrier
-
-* Can be used instead of Kasli Carrier
-* Connects to one or both VHDCIs on Metlino to allow use of Kasli extensions
-* Can also be connected to one or two Sayma AMCs using an FMC-VHDCI board that already exists - [FMC DIO 32ch LVDS a](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki)
-* Two VHDCI connectors, each routed to 4 extension headers
-* I2C from each VHDCI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
-* Backplane connection for DIO and power
-* Barrel connector for power supply to the back
-* +3.3V, 100mA management power supply via each VHDI connector - 20mA for Carrier and 20mA for each extension
-
-Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard>
-
-Mockup:
-![obraz](https://cloud.githubusercontent.com/assets/4325054/21063737/7fe97eba-be57-11e6-9f20-85538f8e58cf.png)
 
 # Extension Interfaces
 
