@@ -1,4 +1,4 @@
-# Design philosophy
+# Overview and design philosophy
 
 * Kasli should be small enough that you could place it on the optical table right at the trap and connect 40-100 few-kHz DAC channels or SPI for in-vacuum DACs or miscellaneous front-end electronics to the apparatus.
 * It should usable with just some random wall wart power supply (that is not excessively noisy) with barrel connector to the back.
@@ -56,21 +56,6 @@ Mockup:
 # Proposed Extensions
 
 Each extension has an EEPROM on its I2C bus for identification.
-
-## Isolated BNC TTL DIO
-
-* 8x TTL on BNCs
-* Two electrically isolated banks of 4
-* Direction of each bank set with PCF8574 I2C IO extender or manual switch
-* LEDs indicate set direction
-* 5 V into 50 Ohm
-* Short circuit proof
-
-Design here: <https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_BNC>
-
-Mockup:
-![obraz](https://cloud.githubusercontent.com/assets/4325054/21063812/e2b76c28-be57-11e6-9c69-7113a3785e6c.png)
-
 ## Isolated SMA TTL DIO
 
 As above but with SMAs and smaller panel.  
