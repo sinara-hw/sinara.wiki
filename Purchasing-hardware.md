@@ -1,0 +1,1 @@
+As Sinara is open hardware, anyone is free to order the boards. Once we have finished prototyping, we will arrange some joint purchasing rounds and, ideally, find a commercial partner to make buying the hardware easier.
