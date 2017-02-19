@@ -19,3 +19,5 @@ To do:
 * Any more useful information?
 
 # uTCA parts and suppliers
+
+Add parts and suppliers from the issues list...
