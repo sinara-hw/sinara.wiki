@@ -7,23 +7,29 @@ Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI car
 System mockups:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064648/48c72d9c-be5c-11e6-8f8c-6f8e0ff250f1.png)
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064680/738a649a-be5c-11e6-8420-a9e5e48165e5.png)
+
 # Electrical interface
 
-Extension modules can connect to the carrier in two ways: ribbon cable connected to a 100 mil pin-header, or via a suitable backplane.
-
-## Headers
-
-* 15x2 polarized box headers, 2.54mm pitch 
+The carrier supplies:
+* +12V, GND (?mA)
+* +3.3V, 20mA management power - for EEPROM and other I2C management devices
 * 8x LVDS differential pairs (bidir, 1.8V)
 * I2C (LVCMOS, 3.3V)
+
+Extension modules can connect to the carrier in two ways: ribbon cable connected to a 15x2 100 mil pin-header, or via a suitable backplane, such as [_Bolshaya_](Bolshaya backplane), using a DIN 41612 C, 96 position connector.
+
+Pin header specification:
+* Header part number  
+* Pin out
 * GND (9 conductors)
 * +12V power (2 conductors)
-* +3.3V, 20mA management power - for EEPROM and other I2C management devices
+
 * Each extension has an EEPROM on its I2C bus for identification.
+* Anything else??
 
 ## Backplane
 
-See [_Bolshaya_](Bolshaya backplane) for information about extension module backplane connectivity.
+See 
 
 # Mechanical
 
