@@ -27,10 +27,6 @@ Pin header specification:
 * Each extension has an EEPROM on its I2C bus for identification.
 * Anything else??
 
-## Backplane
-
-See 
-
 # Mechanical
 
 Extension boards are designed to mount either in a stand-alone enclosure, or in a 19'' rack.
