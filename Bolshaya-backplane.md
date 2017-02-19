@@ -1,4 +1,4 @@
-Bolysha is a backplane for ? racks. It allows up to 4 extension modules to a carrier.
+Bolysha is a backplane for ? racks. It allows up to 4 extension modules to a connect to a carrier without requiring ribbon cables.
 
 Potential rack targets [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510) or 
 [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
