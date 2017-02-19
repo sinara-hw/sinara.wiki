@@ -24,8 +24,9 @@ Pin header specification:
 * GND (9 conductors)
 * +12V power (2 conductors)
 
-* Each extension has an EEPROM on its I2C bus for identification.
-* Anything else??
+Each extension has an EEPROM on its I2C bus for identification.
+
+Anything else??
 
 # Mechanical
 
