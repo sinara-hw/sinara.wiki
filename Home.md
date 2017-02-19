@@ -47,9 +47,10 @@ They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI c
 
 ## Support hardware
 
-Supporting hardware, generally not requiring real-time control from with the ARTIQ master:
+Other supporting hardware, often not requiring real-time control from the ARTIQ master:
 
 * [10-channel RF PA](10-channel RF PA)
+* [Digital photodiode receivers](Digital photodiode receivers)
 
 # Administration and Logistics
 
