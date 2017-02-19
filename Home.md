@@ -6,20 +6,13 @@ Following the ARTIQ model, an experiment consists of a core-device (master) -- t
 
 Sinara has been developed by a collaboration including (please complete this list!) NIST, ARL, The University of Oxford (UO), M-Labs and Warsaw University of Technology (WUT). The majority of the hardware was designed by WUT. The work was funded by .
 
-_Currently, much of this hardware is at the design or seeking funding stage._ Information about the current status of the various hardware projects making up Sinara can be found [here](Status). Information on how to buy Sinara can be found [here](Purchasing hardware).
-
+_Currently, much of this hardware is at the design or seeking funding stage._ Information about the status of the various hardware projects making up Sinara can be found [here](Status). Details about purchasing Sinara hardware can be found [here](Purchasing hardware).
 
 # The hardware
 
 ## MicroTCA hardware
 
-MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) 2.4GSPS smart arbitrary waveform generator (SAWG). 
-
-uTCA is a modular, open standard originally developed by the telecommunications industry. It allows a single master board -- the Micro TCA Carrier Hub (MCH) -- to control multiple slave boards, known as Advanced Mezzanine Cards (AMCs). uTCA chassis and backplanes are available commercially of the shelf (COTS). [_Metlino_](Metlino uTCA MCH) is Sinara's MCH. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
-
-We make use of the most recent extension to the uTCA standard, uTCA.4. Originating from the high-energy and particle physics (HEPP) community, uTCA.4 introduces rear-transition modules (RTMs) along with a second backplane for low-noise RF signals (RFBP). Each RTM connects to an AMC (one RTM per AMC). Typically, the AMCs hold FPGAs and other high-speed digital hardware, communicating with the MCH via gigabit serial links over the AMC backplane. The RTMs hold data converters and other low-noise analog components, controlled by the corresponding AMC. The RFBP provides low-noise clocks and local oscillators (LOs). The RTMs and RFBP are screened from the AMCs to minimise interference from the high-speed digital logic.
-
-More information about uTCA.4, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA).
+MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) 2.4GSPS smart arbitrary waveform generator (SAWG). Information about uTCA hardware, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
 
 uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCI carrier), or indirectly, using a Kasli DRTIO slave.
 
