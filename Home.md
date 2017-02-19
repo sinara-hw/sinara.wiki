@@ -32,7 +32,7 @@ Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI car
 
 * [Kasli](Kasli)
 * [VHDCI carrier](VHDCI carrier)
-* [_Bolshaya_]:(Bolshaya backplane) backplane
+* [_Bolshaya_](Bolshaya backplane): backplane
 
 ### Extension modules
 
