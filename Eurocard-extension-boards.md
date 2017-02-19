@@ -4,6 +4,10 @@ Eurocard extension modules provide a lower-cost, simpler platform than uTCA for 
 
 Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, extension modules can optionally connect to a backplane. More details about the extension module standard can be found [here](Extension modules).
 
+System mockups:
+![obraz](https://cloud.githubusercontent.com/assets/4325054/21063771/b011c2aa-be57-11e6-86c1-e225ac9ae2b8.png)
+![obraz](https://cloud.githubusercontent.com/assets/4325054/21064648/48c72d9c-be5c-11e6-8f8c-6f8e0ff250f1.png)
+![obraz](https://cloud.githubusercontent.com/assets/4325054/21064680/738a649a-be5c-11e6-8420-a9e5e48165e5.png)
 # Electrical interface
 
 Extension modules can connect to the carrier in two ways: ribbon cable connected to a 100 mil pin-header, or via a suitable backplane.
