@@ -1,7 +1,7 @@
 [Home](Home)  
 [Time distribution](SinaraClocking)  
+[Project status](Status)  
 [Purchasing hardware](Purchasing hardware)  
-[Project status](Status)
 
 ## MicroTCA hardware
 
