@@ -2,7 +2,7 @@
 
 Sinara is an open-source hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software.
 
-Following the ARTIQ model, an experiment consists of a core-device (master) -- typically either a [Metlino](Metlino uTCA MCH) or [Kasli](Kasli) -- controlling multiple slave devices in real time via ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) protocol. DRTIO provides both gigabit communication links and time distribution over copper cable or optical fibres. It synchronises all device clocks, ensuring they have deterministic phase relationships, and enables nanosecond timing resolution for input and output events. More detailed information about time distribution inside Sinara can be found [here](SinaraClocking).
+Following the ARTIQ model, an experiment consists of a core-device (master) -- typically either a [Metlino](Metlino uTCA MCH) or [Kasli](Kasli) -- controlling multiple slave devices in real time using ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) protocol. DRTIO provides both gigabit communication links and time distribution over copper cable or optical fibres. It synchronises all device clocks, ensuring they have deterministic phase relationships, and enables nanosecond timing resolution for input and output events across all devices in the experiment. More detailed information about time distribution inside Sinara can be found [here](SinaraClocking).
 
 Sinara has been developed by a collaboration including (please complete this list!) NIST, ARL, The University of Oxford, M-Labs and Warsaw University of Technology. The work was funded by ..
 
