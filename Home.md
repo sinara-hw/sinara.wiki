@@ -12,10 +12,9 @@ _Currently, much of this hardware is at the design or seeking funding stage. Mor
 
 MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) 2.4GSPS smart arbitrary waveform generator (SAWG). 
 
-uTCA is a modular, open standard originally developed by the telecommunications industry. It allows multiple Advanced Mezzanine Cards (AMCs) to be mounted in a "commercial off the shelf" (COTS) rack. The rack is operated by the 
-We make use of the most recent version, uTCA.4, originating from the high-energy and particle physics (HEPP) community. 
+uTCA is a modular, open standard originally developed by the telecommunications industry. It allows a single master board -- the Micro TCA Carrier Hub (MCH) -- to control multiple slave cards, known as Advanced Mezzanine Cards (AMCs). [_Metlino_](Metlino uTCA MCH) is Sinara's MCH. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. uTCA chassis and backplanes are available commercially of the shelf (COTS).  
 
-[_Metlino_](Metlino uTCA MCH) is the MicroTCA Carrier Hub (MCH) -- the controller for the rack. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
+We make use of the most recent version of the uTCA standard, uTCA.4, originating from the high-energy and particle physics (HEPP) community. This extends the uTCA standard by the addition of rear-transition modules (RTMs). Each RTM connects to an AMC (one RTM per AMC), and to a second RF backplane (RFBP). Typically, the AMCs hold FPGAs and other high-speed digital hardware, communicating with the MCH via gigabit serial links over the AMC backplane, while the RTMs are used for low-noise analog components. The RFBP is used to provide low-noise clocks and local oscillators (LOs). The RTMs and RFBP are screened from the AMCs to minimise interference from the high-speed digital logic.
 
 uTCA hardware can interface with the extension modules either by connecting to a Kasli DRTIO slave, or by using the [VHDCI carrier](VHDCI carrier).
 
