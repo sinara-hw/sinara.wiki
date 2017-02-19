@@ -12,14 +12,16 @@ _Currently, much of this hardware is at the design or seeking funding stage. Mor
 
 MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) 2.4GSPS smart arbitrary waveform generator (SAWG). 
 
-uTCA is a modular, open standard originally developed by the telecommunications industry. It allows a single master board -- the Micro TCA Carrier Hub (MCH) -- to control multiple slave cards, known as Advanced Mezzanine Cards (AMCs). [_Metlino_](Metlino uTCA MCH) is Sinara's MCH. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. uTCA chassis and backplanes are available commercially of the shelf (COTS).  
+uTCA is a modular, open standard originally developed by the telecommunications industry. It allows a single master board -- the Micro TCA Carrier Hub (MCH) -- to control multiple slave boards, known as Advanced Mezzanine Cards (AMCs). uTCA chassis and backplanes are available commercially of the shelf (COTS). [_Metlino_](Metlino uTCA MCH) is Sinara's MCH. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
 
-We make use of the most recent version of the uTCA standard, uTCA.4, originating from the high-energy and particle physics (HEPP) community. This extends the uTCA standard by the addition of rear-transition modules (RTMs). Each RTM connects to an AMC (one RTM per AMC), and to a second RF backplane (RFBP). Typically, the AMCs hold FPGAs and other high-speed digital hardware, communicating with the MCH via gigabit serial links over the AMC backplane, while the RTMs are used for low-noise analog components. The RFBP is used to provide low-noise clocks and local oscillators (LOs). The RTMs and RFBP are screened from the AMCs to minimise interference from the high-speed digital logic.
+We make use of the most recent extension to the uTCA standard, uTCA.4. Originating from the high-energy and particle physics (HEPP) community, uTCA.4 introduces rear-transition modules (RTMs) along with a second backplane for low-noise RF signals (RFBP). Each RTM connects to an AMC (one RTM per AMC). Typically, the AMCs hold FPGAs and other high-speed digital hardware, communicating with the MCH via gigabit serial links over the AMC backplane. The RTMs hold data converters and other low-noise analog components, controlled by the corresponding AMC. The RFBP provides low-noise clocks and local oscillators (LOs). The RTMs and RFBP are screened from the AMCs to minimise interference from the high-speed digital logic.
 
-uTCA hardware can interface with the extension modules either by connecting to a Kasli DRTIO slave, or by using the [VHDCI carrier](VHDCI carrier).
+More information about uTCA.4, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA).
+
+uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCI carrier), or indirectly, using a Kasli DRTIO slave.
 
 * [_Metlino_](Metlino uTCA MCH): uTCA MCH
-* [_Sayma_](Sayma Smart Arbitrary Waveform Generator): Smart Arbitrary Waveform Generator
+* [_Sayma_](Sayma Smart Arbitrary Waveform Generator): 2.4GSPS Smart Arbitrary Waveform Generator
 * [_Baikal_](Baikal Clock distribution module): clock distribution module
 * [_?_](? Clock Mezzanine): clock mezzanine
 * [Planned uTCA hardware](planned uTCA hardware)
