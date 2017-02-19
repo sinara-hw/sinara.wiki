@@ -30,3 +30,4 @@
 ## Support hardware
 
 [10-channel RF PA](10-channel RF PA)  
+[Digital photodiode receivers](Digital photodiode receivers)  
