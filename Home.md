@@ -1,18 +1,19 @@
-# Welcome to the Sinara wiki!
+# Overview
 
 Sinara is a hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software.
 
-Following the ARTIQ model, an experiment consists of an ARTIQ core-device (master) -- typically either a [Metlino](Metlino uTCA MCH) or [Kasli](Kasli) -- connected to multiple slave devices via optical fibre or copper links using ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) infrastructure. DRTIO provides both gigabit communication links and time distribution, allowing all devices to be synchronised deterministically and providing nano-second timing resolution. More information about time distribution inside Sinara can be found [here](SinaraClocking).
+Following the ARTIQ model, an experiment consists of a core-device (master) -- typically either a [Metlino](Metlino uTCA MCH) or [Kasli](Kasli) -- controlling multiple slave devices in real time via ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) protocol. DRTIO provides both gigabit communication links and time distribution over copper cable or optical fibres. It synchronises all device clocks, ensuring they have deterministic phase relationships, and enables nanosecond timing resolution for input and output events. More detailed information about time distribution inside Sinara can be found [here](SinaraClocking).
 
-Sinara hardware currently uses two main form-factors: MicroTCA.4 (uTCA), and Eurocard-sized extension modules. 
+_Currently, much of this hardware is at the design or seeking funding stage. More detailed information about the current status of the various hardware projects making up Sinara can be found [here](Status)._
 
-MicroTCA.4 is the preferred form-factor for high-speed data converters requiring deterministic latency/phase control. Eurocard extension modules provide a platform for simpler hardware that requires real-time control, but does not need the performance provided by uTCA. They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
-
-Currently, this hardware is all at the design or seeking funding stage. More detailed information about the current status of the various elements can be found [here](Status).
-
-**To do: add diagram to explain this better, and improve wording! Need to make it clear how everything fits together (what connects to what etc) and which bits have deterministic latency (and why/how this is achieved)!**
+# The hardware
 
 ## MicroTCA hardware
+
+MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) 2.4GSPS smart arbitrary waveform generator (SAWG). 
+
+uTCA is a modular, open standard originally developed by the telecommunications industry. It allows multiple Advanced Mezzanine Cards (AMCs) to be mounted in a "commercial off the shelf" (COTS) rack. The rack is operated by the 
+We make use of the most recent version, uTCA.4, originating from the high-energy and particle physics (HEPP) community. 
 
 [_Metlino_](Metlino uTCA MCH) is the MicroTCA Carrier Hub (MCH) -- the controller for the rack. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
 
@@ -25,6 +26,10 @@ uTCA hardware can interface with the extension modules either by connecting to a
 * [Planned uTCA hardware](planned uTCA hardware)
 
 ## Kasli and extensions
+
+Eurocard extension modules provide a lower-cost, simpler platform than uTCA for hardware that requires real-time control, but does not need the performance provided by uTCA. 
+
+They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
 
 * [Kasli](Kasli)
 * [VHDCI carrier](VHDCI carrier)
@@ -40,6 +45,8 @@ uTCA hardware can interface with the extension modules either by connecting to a
 * [_Berdenish_](Berdenish I2C hub): I2C hub
 
 ## Support hardware
+
+Supporting hardware, generally not requiring real-time communication with the ARTIQ master:
 
 * [10-channel RF PA](10-channel RF PA)
 
