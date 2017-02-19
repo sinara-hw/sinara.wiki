@@ -28,9 +28,9 @@ uTCA hardware interfaces with the extension modules either directly, using a [VH
 
 ## Kasli and extensions
 
-Eurocard extension modules provide a lower-cost, simpler platform than uTCA for hardware that requires real-time control, but does not need the performance provided by uTCA. 
+Eurocard extension modules provide a lower-cost, simpler platform than uTCA for hardware that requires real-time control, but does not need the performance provided by uTCA. In particular, DDSs and other data converters on extension modules generally _do not_ offer deterministic phase control due to the complexity of the hardware required (TTLs are real-time though!).
 
-They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. While extension boards connect to the ARTIQ master with deterministic latency and nano-second timing resolution using DRTIO, they are generally not used for RF/microwave hardware requiring deterministic latency/phase control due to the complexity of the required hardware.
+They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. 
 
 * [Kasli](Kasli)
 * [VHDCI carrier](VHDCI carrier)
@@ -47,7 +47,7 @@ They connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI c
 
 ## Support hardware
 
-Supporting hardware, generally not requiring real-time communication with the ARTIQ master:
+Supporting hardware, generally not requiring real-time control from with the ARTIQ master:
 
 * [10-channel RF PA](10-channel RF PA)
 
