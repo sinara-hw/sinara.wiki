@@ -6,7 +6,7 @@ Following the ARTIQ model, an experiment consists of a core-device (master) -- t
 
 Sinara has been developed by a collaboration including (please complete this list!) NIST, ARL, The University of Oxford, M-Labs and Warsaw University of Technology. The work was funded by ..
 
-_Currently, much of this hardware is at the design or seeking funding stage. More detailed information about the current status of the various hardware projects making up Sinara can be found [here](Status)._ Information on how to buy Sinara can be found [here](Purchasing hardware).
+_Currently, much of this hardware is at the design or seeking funding stage._ Information about the current status of the various hardware projects making up Sinara can be found [here](Status). Information on how to buy Sinara can be found [here](Purchasing hardware).
 
 
 # The hardware
