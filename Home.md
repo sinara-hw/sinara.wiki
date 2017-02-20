@@ -24,7 +24,7 @@ uTCA hardware interfaces with the extension modules either directly, using a [VH
 
 ## Kasli and extensions
 
-Eurocard extension modules provide a lower-cost, simpler platform than uTCA for hardware that requires real-time control, but does not need the performance provided by uTCA. In particular, DDSs and other data converters on extension modules generally _do not_ offer deterministic phase control due to the complexity of the required hardware (TTLs are real-time though!).
+Eurocard extension modules provide a lower-cost, simpler platform than uTCA for hardware that requires real-time control, but does not need the performance provided by uTCA.
 
 Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, extension modules can optionally connect to a backplane. More details about the extension module standard can be found [here](Extension modules).
 
