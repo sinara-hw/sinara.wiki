@@ -13,7 +13,7 @@
 [_Baikal_](Baikal Clock distribution module): clock distribution module  
 [Clock generation mezzanine](Clock mezzanine)  
 [_Allaki_](Allaki RF mezzanine): RF mezzanine  
-[uTCA misc](Misc uTCA hardware)  
+[Misc uTCA hardware](Misc uTCA hardware)  
 [Planned uTCA hardware](planned uTCA hardware)  
 
 ## Kasli and extensions
