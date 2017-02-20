@@ -56,7 +56,7 @@ Other supporting hardware, often not requiring real-time control from the ARTIQ 
 * [10-channel RF PA](10-channel RF PA)
 * [Digital photodiode receivers](Digital photodiode receivers)
 
-## Project structure and development
+# Project structure and development
 
 Development discussions take place on two forums: the GitHub issue tracker for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth.
 
