@@ -28,7 +28,6 @@ The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock](https://githu
 
 Specification:
 
-* Frequency determined by component choice
 * PLL: HMC440
 * VCOs: Crystek CVCO55CC family of narrow-band VCOs
 * Output range for 100MHz input: 400MHz to 3.2GHz, limited by available VCOs and HMC440 multiplication factor
