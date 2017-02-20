@@ -1,6 +1,6 @@
 # Overview
 
-Clock mezzanines generate high-quality RF/microwave signals for use as data converter clocks and local oscillators (LOs) by phase-locking low-noise VCOs to a supplied reference source. They mount on a suitable carrier, such as [Baikal](), which supplies global signals to all RTMs in a uTCA.4 rack, or to an individual RTM, such as [Sayma](), for local frequency generation.
+Clock mezzanines generate high-quality RF/microwave signals for use as data converter clocks and local oscillators (LOs) by phase-locking low-noise VCOs to a supplied reference source. They mount on a suitable carrier, such as [Baikal](Baikal Clock distribution module), which supplies global signals to all RTMs in a uTCA.4 rack, or to an individual RTM, such as [Sayma](Sayma Smart Arbitrary Waveform Generator), for local frequency generation.
 
 Features:
 
