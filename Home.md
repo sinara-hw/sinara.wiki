@@ -19,6 +19,7 @@ uTCA hardware interfaces with the extension modules either directly, using a [VH
 * [_Metlino_](Metlino uTCA MCH): uTCA MCH
 * [_Sayma_](Sayma Smart Arbitrary Waveform Generator): 2.4GSPS Smart Arbitrary Waveform Generator
 * [_Baikal_](Baikal Clock distribution module): clock distribution module
+* [_Allaki_](Allaki RF output mezzanine): RF output mezzanine
 * [_?_](? Clock Mezzanine): clock mezzanine
 * [Planned uTCA hardware](planned uTCA hardware)
 
