@@ -22,8 +22,12 @@ The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock_template](http
 
 ## Low phase noise clock mezzanine
 
+An ultra-low noise, dual-output fixed-frequency signal generator.
+
 Specification:
 
+* Frequency determined by component choice
+* PLL: HMC440
 * VCOs: Crystek CVCO55CC family of narrow-band VCOs
 * PLL multiplication factors (output frequencies) readable via I2C
 
