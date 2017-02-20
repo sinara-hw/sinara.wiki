@@ -33,6 +33,7 @@ Specification:
 * VCOs: Crystek CVCO55CC family of narrow-band VCOs
 * Output range for 100MHz input: 400MHz to 3.2GHz, limited by available VCOs and HMC440 multiplication factor
 * PLL multiplication factors (output frequencies) fixed by component section, but readable from carrier via I2C
+* To do: measure long-term phase stability
 
 ### Loop filters
 
@@ -46,4 +47,8 @@ To do: add component choices and noise models (+ measurements where available) f
 
 Comments about this design:
 
-* ...
+* At very low frequencies we are probably limited by the phase noise meter (R&S FSWP8 - Opt. B60)
+* This design is really overkill for use as a DAC clock, since the phase noise is far below the AD9154's noise floor at all frequencies. However, this low noise may be important for generating LOs
+* The phase noise of this device is comparable to the noise from a state-of-the-art commercially available synth
+* At low frequencies, the noise is dominated by the reference source, even for an extremely good reference.
+* Ignoring the reference noise: at most frequencies, the noise floor is limited (or close to limited) by the clock distribution network, so no significant improvement is possible without re-designing the clock distribution chain
