@@ -16,11 +16,11 @@ MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed d
 
 uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCI carrier), or indirectly, using a Kasli DRTIO slave.
 
-* [_Metlino_](Metlino uTCA MCH): uTCA MCH
-* [_Sayma_](Sayma Smart Arbitrary Waveform Generator): 2.4GSPS Smart Arbitrary Waveform Generator
-* [_Baikal_](Baikal Clock distribution module): clock distribution module
-* [Clock generation mezzanine](Clock mezzanine)
-* [RF front-end mezzanines](RF front-end mezzanines)
+* [_Metlino_](Metlino uTCA MCH): uTCA MCH (rack master device)
+* [_Sayma_](Sayma Smart Arbitrary Waveform Generator): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
+* [_Baikal_](Baikal Clock distribution module): rack clock distribution module
+* [Clock generation mezzanine](Clock generation mezzanine)
+* [RF front-end mezzanines](RF front-end mezzanines for Sayma)
 * [uTCA misc](Misc uTCA hardware): mainly adapters and test harnesses
 * [Planned uTCA hardware](planned uTCA hardware)
 
