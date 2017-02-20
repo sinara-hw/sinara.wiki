@@ -1,4 +1,4 @@
-Urukul is a DDS-based frequency synthesiser.
+Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 
 ## Specification
 
@@ -7,5 +7,7 @@ Urukul is a DDS-based frequency synthesiser.
 * External SMA reference frequency input.
 * As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
+
+## Phase control
 
 This will definitely have deterministic phase control in the sense that phase jumps are well defined and deterministic. There may be two non-deterministic features if we can't get something like [this](https://ez.analog.com/docs/DOC-14472) to work: The absolute phase and the absolute timing of phase/frequency jumps (both w.r.t. to the reference clock/RTIO time/other DDS channels) will non-deterministic (one of four vlues) accross power cycles.
