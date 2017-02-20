@@ -20,7 +20,7 @@ uTCA hardware interfaces with the extension modules either directly, using a [VH
 * [_Sayma_](Sayma Smart Arbitrary Waveform Generator): 2.4GSPS Smart Arbitrary Waveform Generator
 * [_Baikal_](Baikal Clock distribution module): clock distribution module
 * [Clock generation mezzanine](Clock mezzanine)
-* [_Allaki_](Allaki RF mezzanine): RF mezzanine
+* [RF front-end mezzanines](RF front-end mezzanines)
 * [uTCA misc](Misc uTCA hardware): mainly adapters and test harnesses
 * [Planned uTCA hardware](planned uTCA hardware)
 
