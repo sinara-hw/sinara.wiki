@@ -1,5 +1,10 @@
 Mezzanines providing analog input/output front-ends for Sayma.
 
+## Specification
+
+* Connectors
+* Signal levels etc
+
 ## Test/Template
 
 Simple mezzanine designed for thermal and connectivity testing, and to serve as a template for other mezzanine designs.
