@@ -1,1 +1,18 @@
-As Sinara is open hardware, anyone is free to order the boards. Once we have finished prototyping, we will arrange some joint purchasing rounds and, ideally, find a commercial partner to make buying the hardware easier.
+As Sinara is open hardware, anyone is free to order the boards. We are currently arranging a joint hardware purchasing round (see below). In the long run, we intent do find a commercial partner to make buying the hardware easier.
+
+## Purchasing round 1
+
+"Likely" quantities for the first batch of hardware. Please feel free to edit this wiki page and indicate your "likely" number of devices to be purchased.
+
+
+Group     | VHDCI | Kasli | DDS | VCO | ADC | DAC | BNC | SMA | RJ45 | I2C | SPI
+----------|-------|-------|-----|-----|-----|-----|-----|-----|------|-----|----
+OptIClock |       | 2     | 2   |     |     |     | 2   |     |      | 4   |
+Freiburg  |       | 1     | 1-2 |     |     | 1   |     | 1   |      |     |
+Oxford    | 2     |       |     |     | 2   | 8   | 8   |     | 4    |     |     
+jbqubit   | 2     | 2     |     |     | 2   | 8   | 8   |     | 2    |     | 
+NIST      | 1     |       |     |     |     | 1   |     | 3   | 2    |     |
+
+<!-- Template:
+          |       |       |     |     |     |     |      |     |     |     |
+-->
