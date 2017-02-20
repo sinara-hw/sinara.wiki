@@ -4,7 +4,7 @@ Clock mezzanines generate high-quality RF/microwave signals for use as data conv
 
 Features:
 
-* Input for reference (typically 100MHz) from carrier PCB via 2xSMP connectors
+* Reference input, typically at 100MHz, from carrier PCB via 2xSMP connectors
 * Two independent phase-locked loops generate outputs up to 5GHz: converter clock and high-frequency reference/LO.
 * Auxiliary converter clock input via 1xMMCX input on the top of the PCB. Switching between the on-board PLL and auxiliary input via TTLs using an integrated mux
 * PLL multiplication factors (output frequencies) readable via I2C
@@ -18,6 +18,8 @@ Used for thermal and electrical testing of carriers, such as Sayma and Baikal, a
 
 ## Low phase noise clock mezzanine
 
+Specification:
+* Reference input: 100MHz, 3V3 PECL square-wave
 To do:
 * Up to 5GHz, limited by clock distribution network
 * Not adjustable
