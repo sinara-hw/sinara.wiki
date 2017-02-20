@@ -7,7 +7,7 @@ Clock mezzanines generate high-quality RF/microwave signals for use as data conv
 * Reference input from carrier PCB via 2xSMPs. Typical reference is 100MHz, AC-coupled 3V3 PECL square-wave.
 * Two independent phase-locked loops (PLLs) generate outputs up to 5GHz (limited by clock-distribution network), for use as a data converter clock (CLK) and high-frequency reference/local oscillator (REF_LO). Outputs are AC coupled 3V3 PECL square-waves.
 * PLL lock indicators accessible via TTLs
-* PLL multiplication factors (output frequencies) readable/settable via I2C
+* PLL multiplication factors (output frequencies) accessible from carrier via I2C
 * Auxiliary converter clock input via 1xMMCX 50Ohm input (+10dBm typ.) on the top of the PCB. Switching between on-board PLLs and auxiliary input via TTLs using an integrated mux
 
 * Digital/power: copy from AFE specification, and specify pins for PLL locked indicators (high-locked)
