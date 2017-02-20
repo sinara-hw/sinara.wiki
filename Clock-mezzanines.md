@@ -24,6 +24,8 @@ The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock_template](http
 
 An ultra-low noise, dual-output fixed-frequency signal generator.
 
+The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_clock), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_clock_template/mezzanine_clock.PDF).
+
 Specification:
 
 * Frequency determined by component choice
@@ -36,4 +38,8 @@ Specification:
 
 To do: add component choices and noise models (+ measurements where available) for important output frequencies.
 
-The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_clock), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_clock_template/mezzanine_clock.PDF).
+Noise model and measurements for our prototype version, running at 2/4GHz:
+
+Comments about this design:
+
+* ...
