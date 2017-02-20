@@ -18,6 +18,8 @@ Clock mezzanines generate high-quality RF/microwave signals for use as data conv
 
 Used for thermal and electrical testing of carriers, such as Sayma and Baikal, and as a template for designing clock mezzanines.
 
+The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock_template](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_clock_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_clock_template/mezzanine_clock_template.PDF).
+
 ## Low phase noise clock mezzanine
 
 Specification:
@@ -31,4 +33,4 @@ Comments/to do:
 * upload schematics
 * Loop filter components for various output frequencies
 
-
+The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_clock), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_clock_template/mezzanine_clock.PDF).
