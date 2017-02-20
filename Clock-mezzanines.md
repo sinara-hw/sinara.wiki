@@ -42,7 +42,8 @@ To do: add component choices and noise models (+ measurements where available) f
 
 ### Prototype
 
-Noise model and measurements for our prototype version, running at 2.4GHz:
+![Noise model and measurements for our prototype version, running at 2.4GHz](images/clock_mezzanine_proto_phase_noise.png)
+
 Comments about this design:
 
 * ...
