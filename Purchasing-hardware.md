@@ -1,6 +1,6 @@
 As Sinara is open hardware, anyone is free to order the boards. We are currently arranging a joint hardware manufacturing/purchasing round for sometime soon (see below). In the long run, we intent to find a commercial partner to manufacture and supply the hardware more conveniently.
 
-## Purchasing round 1
+## Kasli + extension module purchasing round 1
 
 "Likely" quantities for the first batch of hardware. Please feel free to edit this wiki page and indicate your "likely" number of devices to be purchased.
 
