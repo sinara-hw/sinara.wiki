@@ -29,12 +29,11 @@ Specification:
 * Frequency determined by component choice
 * PLL: HMC440
 * VCOs: Crystek CVCO55CC family of narrow-band VCOs
-* PLL multiplication factors (output frequencies) readable via I2C
+* Output range for 100MHz input: 400MHz to 3.2GHz, limited by available VCOs and HMC440 multiplication factor
+* PLL multiplication factors (output frequencies) fixed by component section, but readable from carrier via I2C
 
-Comments/to do:
-* Up to 5GHz, limited by clock distribution network
-* Not adjustable
-* upload schematics
-* Loop filter components for various output frequencies
+### Loop filters
+
+To do: add component choices and noise models (+ measurements where available) for important output frequencies.
 
 The design files are located in [ARTIQ_ALTIUM/PCB_mezzanine_clock](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_clock), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_clock_template/mezzanine_clock.PDF).
