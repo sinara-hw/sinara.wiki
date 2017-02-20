@@ -1,4 +1,4 @@
-As Sinara is open hardware, anyone is free to order the boards. We are currently arranging a joint hardware purchasing round (see below). In the long run, we intent to find a commercial partner to manufacture and supply these boards.
+As Sinara is open hardware, anyone is free to order the boards. We are currently arranging a joint hardware purchasing round (see below). In the long run, we intent to find a commercial partner to manufacture and supply the hardware more conveniently.
 
 ## Purchasing round 1
 
