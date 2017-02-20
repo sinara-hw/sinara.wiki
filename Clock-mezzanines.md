@@ -19,8 +19,10 @@ Used for thermal and electrical testing of carriers, such as Sayma and Baikal, a
 ## Low phase noise clock mezzanine
 
 Specification:
+
 * Reference input: 100MHz, 3V3 PECL square-wave
-* Converter clock & LO/HF_ref outputs: 3V3 PECL square-wave, AC coupled
+* Converter clock & LO/HF_ref outputs: 3V3 PECL square-wave, AC coupled, up to 5GHz (limited by clock distribution network) frequency selected by VCO choice
+* VCOs: Crystek CVCO55CC family of narrow-band VCOs
 * Digital/power: see AFE specification
 
 Comments/to do:
