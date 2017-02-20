@@ -1,4 +1,4 @@
-A 10-channel RF power amplifier, designed for low-cost and low power consumption.
+A 10-channel RF power amplifier, designed for low-cost and low power consumption. _This project is currently at the "preliminary design discussions/seeking funding" stage._
 
 ## Preliminary specification
 
