@@ -58,7 +58,8 @@ Other supporting hardware, often not requiring real-time control from the ARTIQ 
 
 # Project structure and development
 
-Development discussions take place on two forums: the GitHub issue tracker for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth.
+Development discussions take place on two forums: the GitHub issue tracker for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth. Project milestones are listed [here](https://github.com/m-labs/sinara/milestones). 
+
 
 Two main CAD tools are used for PCB design within Sinara: _Mentor Graphics Xpedition Enterprise_ and _Altium Designer_. Xpedition is preferred for more complex designs, such as the uTCA hardware. Altium is used for simpler designs, in particular those intended to be modifiable by the users (physicist). 
 
