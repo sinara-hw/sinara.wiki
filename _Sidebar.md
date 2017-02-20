@@ -12,7 +12,7 @@
 [_Sayma_](Sayma Smart Arbitrary Waveform Generator): SAWG  
 [_Baikal_](Baikal Clock distribution module): clock distribution module  
 [Clock generation mezzanine](Clock mezzanine)  
-[RF front-end mezzanines](RF front-end mezzanines)
+[RF front-end mezzanines](RF front-end mezzanines)  
 [Misc uTCA hardware](Misc uTCA hardware)  
 [Planned uTCA hardware](planned uTCA hardware)  
 
