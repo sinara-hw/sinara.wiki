@@ -11,7 +11,7 @@
 [_Metlino_](Metlino uTCA MCH): uTCA MCH  
 [_Sayma_](Sayma Smart Arbitrary Waveform Generator): SAWG  
 [_Baikal_](Baikal Clock distribution module): clock distribution module  
-[_?_](? Clock Mezzanine): clock mezzanine  
+[_Allaki_](Allaki RF output mezzanine): RF output mezzanine  
 [Planned uTCA hardware](planned uTCA hardware)  
 
 ## Kasli and extensions
