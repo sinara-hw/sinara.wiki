@@ -38,8 +38,11 @@ Specification:
 
 To do: add component choices and noise models (+ measurements where available) for important output frequencies.
 
-Noise model and measurements for our prototype version, running at 2/4GHz:
 
+
+### Prototype
+
+Noise model and measurements for our prototype version, running at 2.4GHz:
 Comments about this design:
 
 * ...
