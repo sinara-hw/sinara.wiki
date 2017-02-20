@@ -1,4 +1,4 @@
-Metlino is a uTCA MCH optimised for use in Sinara. It can either be operated as either an ARTIQ master or slave, connected to the master via DRTIO. 
+Metlino is a uTCA MCH optimised for use in Sinara. It can be operated as either an ARTIQ master or slave, connected to the master via DRTIO. 
 
 Metlino occupies MCH tongues (to do: explain what a tongue is somewhere) 3 & 4. To operate, it requires [Mordovia](Misc uTCA hardware) to fill tongue 2 and [NAT-MCH-Base12-GbE](http://www.nateurope.com/products/NAT-MCH.html) to fill tongue 1. All three boards mount on a shared front-panel.
 
