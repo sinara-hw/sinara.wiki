@@ -1,3 +1,11 @@
+Mezzanines providing analog input/output front-ends for Sayma.
+
+## Test/Template
+
+Simple mezzanine designed for thermal and connectivity testing, and to serve as a template for other mezzanine designs.
+
+## Alaki
+
 Alaki is a simple front-end mezzanine for [Sayma](Sayma Smart Arbitrary Waveform Generator).
 
 RF output features:
