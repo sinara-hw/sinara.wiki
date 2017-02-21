@@ -4,7 +4,7 @@ Extension modules provide a lower cost, simpler platform than uTCA for hardware 
 
 Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, they can use ribbon cable or a suitable [backplane](Bolshaya backplane).
 
-The design philosophy for extension modules is keep things as simple as possible. So, don't aim for very high density on the board or front panel in designs; it's generally better to use multiple simple modules than a single overly complicated monster! Prefer low-density connectors (DB, SMA, BNC), over higher density alternatives like VHDCI, which need further breakout. Where possible, avoid fans and moving parts.
+The design philosophy for extension modules is: _keep things as simple as possible_. So, don't aim for very high density on the board or front panel in designs; it's generally better to use multiple simple modules than a single overly complicated monster! Prefer low-density connectors (DB, SMA, BNC), over higher density alternatives like VHDCI, which need further breakout. Where possible, avoid fans and moving parts.
 
 System mockups:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064648/48c72d9c-be5c-11e6-8f8c-6f8e0ff250f1.png)
