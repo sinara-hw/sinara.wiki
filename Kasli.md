@@ -15,6 +15,10 @@ Front panel connections:
 * 1 SMA, used for: RTIO reference clock input in master/stand-alone mode; recovered DRTIO clock output in slave mode. Inputs are +10dBm, 50Ohm single-end sine or square-wave, outputs are ?.
 * 1 SMA, used for either (selectable by jumpers and on-board mux): copy of first SMA (for daisy-chaining); or a second clock input that is sent to the backplane (if we decide to use one). 
 
+Rear connections:
+* Barrel connector for +12V power
+* Optional DIN 96 con?
+
 Internal connections:
 * Hosts 8 EEMs using standard EEM headers
 * 4 EEMs via backplane (+ clocks) ??
