@@ -7,17 +7,21 @@ Mockup:
 
 # Specification/initial design
 
-Discussion of Kasli specification is [Issue #129](https://github.com/m-labs/sinara/issues/129).
+Kasli is compatible with the Sinara [EEM standard](Eurocard Extension Modules). It's design is based on the discussion in [issue #129](https://github.com/m-labs/sinara/issues/129).
 
-* Compatible with Sinara [EEM standard](Eurocard Extension Modules)
-* Hosts 8 EEMs using standard headers
-* Backplane connection for 4 extension modules and power?
+Front panel connections:
+* 3 SPF connectors for DRTIO
+* 1 micro USB for JTAG
+* 1 SMA, used for: RTIO reference clock input in master/stand-alone mode; recovered DRTIO clock output in slave mode. Inputs are +10dBm, 50Ohm single-end sine or square-wave, outputs are ?.
+* 1 SMA, used for either (selectable by jumpers and on-board mux): copy of first SMA (for daisy-chaining); or a second clock input that is sent to the backplane (if we decide to use one). 
+
+Internal connections:
+* Hosts 8 EEMs using standard EEM headers
+* 4 EEMs via backplane (+ clocks) ??
+* 1 SATA connected to a transciever
+
+General:
 * Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in FGG484
 * DDR3, SPI flash, a few LEDs, USB FTDI JTAG + UART
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
-* One SMA connector in the front panel for RTIO reference clock. Input to the SI5324 clock cleaner in stand alone mode or RTIO reference clock output in satellite mode.
-* One SMA connector in the front panel to supply the reference clock to the backplane (DDS/VCO reference clock)
-* Three SFP cages to the front - provides DRTIO uplink and downlink
-* Maybe two SATA to the front or inside
-
 
