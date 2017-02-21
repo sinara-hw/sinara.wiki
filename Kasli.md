@@ -1,6 +1,6 @@
 # Overview
 
-Kasli is low-cost FPGA carrier, capable of controlling 8 [Eurocard extension modules](Eurocard extension boards). It can act as either an ARTIQ master, or as a slave connected to the master via DRTIO.
+Kasli is low-cost FPGA carrier, capable of controlling 8 [Eurocard extension modules](https://github.com/m-labs/sinara/wiki/Eurocard-Extension-Modules). It can act as either an ARTIQ master, or as a slave connected to the master via DRTIO.
 
 
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21063771/b011c2aa-be57-11e6-86c1-e225ac9ae2b8.png)
