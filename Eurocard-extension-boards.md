@@ -1,8 +1,10 @@
 # Overview
 
-Extension modules provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware. They use the standard 3U (100mm high x 160mm deep) Eurocard format.
+Extension modules provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware. They use the standard 3U (100mm high x 160mm deep) Eurocard format, with extensions typically either 12HP ("wide") or 4HP ("narrow") wide.
 
 Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, they can use ribbon cable or a suitable [backplane](Bolshaya backplane).
+
+The design philosophy for extension modules is to keep things as simple as possible. So, don't aim for very high density on the board or front panel in designs; it's generally preferable to use multiple simpler modules than a single over-complicated monster! In particular, where possible use low-density connectors (DB, SMA, BNC), over higher density alternatives like VHDCI, which need further breakout. Where possible, avoid fans and moving parts.
 
 System mockups:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064648/48c72d9c-be5c-11e6-8f8c-6f8e0ff250f1.png)
