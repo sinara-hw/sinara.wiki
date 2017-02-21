@@ -34,7 +34,7 @@ Extension modules can connect to the carrier in two ways: ribbon cable connected
 
 Each extension has an EEPROM on its I2C bus for identification.
 
-Anything else??
+Carriers should be powered using a reasonably clean 12V supply, such as a wall wart, and should include basic power line filters. Locking barrel connectors (PN) are used. Galvanic isolation is provided by the power supply where required. 
 
 # Mechanical
 
