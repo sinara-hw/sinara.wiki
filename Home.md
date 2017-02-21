@@ -40,7 +40,7 @@ Information about uTCA in Sinara, including a list of parts needed to build a Si
 
 ## Kasli and extensions
 
-Information about the Eurocard Extension Module (EEM) standard can be found [here](Eurocard extension modules).
+Information about the Eurocard Extension Module (EEM) standard can be found [here](Eurocard Extension Modules).
 
 ### Carriers & backplanes
 
