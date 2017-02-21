@@ -28,9 +28,7 @@ To do: add diagrams showing example hardware configurations to give prospective 
 
 ## MicroTCA hardware
 
-MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) 2.4GSPS smart arbitrary waveform generator (SAWG). Information about uTCA hardware, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
-
-
+Information about uTCA in Sinara, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
 
 * [_Metlino_](Metlino uTCA MCH): uTCA MCH (rack master device)
 * [_Sayma_](Sayma Smart Arbitrary Waveform Generator): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
@@ -42,7 +40,7 @@ MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed d
 
 ## Kasli and extensions
 
-
+Information about the Eurocard Extension Module standard can be found [here](Eurocard extension modules).
 
 ### Carriers & backplanes
 
