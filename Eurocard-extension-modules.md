@@ -34,7 +34,7 @@ Extension modules can connect to the carrier in two ways: ribbon cable connected
 
 Each extension has an EEPROM on its I2C bus for identification.
 
-Carriers should be powered using a reasonably clean +12V supply, such as a wall wart, and should include basic power line filters. Locking barrel connectors (PN) are used. Galvanic isolation is provided by the power supply where required. NB *We should aim to keep the VHDCI carrier supply requirements the same as Kasli to avoid confusion/accidental damage. Currently VHDCI only supports +12V, so let's specify Kasli for +12V (not, say, +12V to +24V).*
+Carriers should be powered using a reasonably clean +12V supply, such as a wall wart, and should include basic power line filters. Galvanic isolation is provided by the power supply where required. Power is supplied using standard 2.5mm barrel connectors. *CUI PJ-102BH* to be used on the carrier PCBs. NB *We should aim to keep the VHDCI carrier supply requirements the same as Kasli to avoid confusion/accidental damage. Currently VHDCI only supports +12V, so let's specify Kasli for +12V (not, say, +12V to +24V).*
 
 # Mechanical
 
