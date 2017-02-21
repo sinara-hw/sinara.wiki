@@ -18,7 +18,7 @@
 
 ## Kasli and extensions
 
-[Overview](Eurocard extension modules)
+[Overview](Eurocard Extension Modules)
 
 [Kasli](Kasli)  
 [VHDCI carrier](VHDCI carrier)  
