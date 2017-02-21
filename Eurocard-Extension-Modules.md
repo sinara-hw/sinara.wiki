@@ -1,6 +1,6 @@
 # Overview
 
-Eurocard Extension Modules (EEMs) provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware. They use the standard 3U (100mm high x 160mm deep) Eurocard format, with extensions typically either 12HP ("wide") or 4HP ("narrow") wide.
+Eurocard Extension Modules (EEMs) provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware. They fit within the standard 3U Eurocard format, so that all boards are 100mm wide and a maximum of 160mm deep. They are typically either 12HP ("wide") or 4HP ("narrow") wide.
 
 Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, they can use ribbon cable or a suitable [backplane](Bolshaya backplane).
 
