@@ -10,7 +10,7 @@ _Currently, much of this hardware is at the design or seeking funding stage._ In
 
 # The hardware
 
-Sinara uses two main form-factors for hardware requiring real-time control: microTCA (uTCA) and Eurocard Extension Modules.
+Sinara uses two main form-factors for hardware requiring real-time control: microTCA (uTCA) and Eurocard Extension Modules. Non real-time hardware is typically connected to the host PC using ethernet.
 
 MicroTCA (uTCA) is Sinara's preferred form-factor for high-performance hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) Smart Arbitrary Waveform Generator (SAWG). Information about uTCA hardware, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
 
