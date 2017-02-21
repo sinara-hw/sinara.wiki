@@ -8,6 +8,10 @@ Mockup:
 # Specification/initial design
 
 Discussion of Kasli specification is [Issue #129](https://github.com/m-labs/sinara/issues/129).
+
+* Compatible with Sinara [EEM standard](Eurocard Extension Modules)
+* Hosts 8 EEMs using standard headers
+* Backplane connection for 4 extension modules and power?
 * Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in FGG484
 * DDR3, SPI flash, a few LEDs, USB FTDI JTAG + UART
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
@@ -15,7 +19,5 @@ Discussion of Kasli specification is [Issue #129](https://github.com/m-labs/sina
 * One SMA connector in the front panel to supply the reference clock to the backplane (DDS/VCO reference clock)
 * Three SFP cages to the front - provides DRTIO uplink and downlink
 * Maybe two SATA to the front or inside
-* Backplane connection for 4 extension modules and power?
-* 8 IDC connectors for extension modules
-* Barrel connector for power supply to the back, preferrably up to 24 V input.
-* Locking barrel connectors (e.g. [connector](http://www.digikey.com/products/en?keywords=sc1472-nd) and [plug](http://www.digikey.com/product-detail/en/switchcraft-inc/761K/SC1148-ND/241919))
+
+
