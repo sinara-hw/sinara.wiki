@@ -29,3 +29,6 @@ General:
 * DDR3, SPI flash, a few LEDs, USB FTDI JTAG + UART
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
 
+## Mechanical
+
+Kasli is 4HP wide.
