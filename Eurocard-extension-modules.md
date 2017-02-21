@@ -12,19 +12,18 @@ System mockups:
 
 # Electrical interface
 
-The carrier supplies:
-* +12V, GND (?mA)
-* +3.3V, 20mA management power - for EEPROM and other I2C management devices
-* 8x LVDS differential pairs (bidir, 1.8V)
-* I2C (LVCMOS, 3.3V)
+2x15 100mil pin header:
+
+| Function | Comment    | Pin(s) |     
+| -------- | ---------- | ------ |
+| GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 | 
+| +12V     | 100mA max  | 28, 29 |
+| +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 |
+| I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) |
+| LDVS0    | 1V* LCDS, bi-directional | 2 (P), 3 (N) |
+
 
 Extension modules can connect to the carrier in two ways: ribbon cable connected to a 15x2 100 mil pin-header, or via a suitable backplane, such as [_Bolshaya_](Bolshaya backplane), using a DIN 41612 C, 96 position connector.
-
-Pin header specification:
-* Header part number  
-* Pin out
-* GND (9 conductors)
-* +12V power (2 conductors)
 
 Each extension has an EEPROM on its I2C bus for identification.
 
