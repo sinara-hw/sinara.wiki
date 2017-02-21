@@ -1,21 +1,25 @@
-This carrier provides an adapter to allow 8 [Eurocard extension modules](Eurocard extension boards) to be driven from 2 VDHCI connectors. It is designed to be the primary breakout board for [Metlino](Metlino) DIO, but can also be used with [Sayma](Sayma) AMC and other hardware with FMCs via the [AMC-FMC carrier](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki).
+This carrier is an adapter to allow 8 [EEM](Eurocard extension boards) to be driven from 2 VDHCI connectors. 
+
+## ARTIQ PCBs with VHDCI 
+__[PCB_Metlino](Metlino)__ serves as the ARTIQ Core Device in uTCA crates. Metlino has a pair of VHDCI connectors on its front panel that are driven directly by the Metlino FPGA (low latency). The VHDCI Carrier permits breakout of Metlino IO for use EMM peripherals.  
+
+__[PCB_Sayma_AMC](Sayma)__ has an LPC FMC connector. There exist FMC-VHDCI adapters such as [AMC-FMC carrier](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki).
+
+## VHDCI Carrier Specification
 
 The design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard).
-
-## Specification
-
-This carrier is compatible with the Sinara [EEM standard](Eurocard Extension Modules).
+This carrier is compatible with Sinara [EEM](Eurocard Extension Modules) peripherals.
 
 Front panel connections:
-* Two VHDCI connectors, each routed to 4 extension headers. One VHDCI additionally routes to the backplane connector (?)
+* Two VHDCI connectors, each routed to 4 extension headers. One VHDCI additionally routes to the backplane connector (?TODO?) 
 * I2C from each VHDCI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
 
 Rear connections:
 * Barrel connector for +12V power supply
-* Optional backplane connector (?)
+* Optional backplane connector (?TODO?)
 
 Internal connections:
-* 8 extension headers
+* 8 IDC connectors for [EEM](Eurocard Extension Modules)
 
 ## Mockup:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21063737/7fe97eba-be57-11e6-9f20-85538f8e58cf.png)
