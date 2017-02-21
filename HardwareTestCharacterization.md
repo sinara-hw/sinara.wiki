@@ -41,3 +41,6 @@ Post results of tests here when completed (eventually, we'll move this into a do
   * DAC clock tree
   * DAC JESD
   * Analog mezzanine configuration
+
+* RTM backplane
+  * baikal test: RFB clock reflection due to unoccupied RTM slots #118
