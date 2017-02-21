@@ -4,6 +4,9 @@ Post results of tests here when completed (eventually, we'll move this into a do
 
 # 0.1 (proto round 1)
 
+## Thermal
+* Check temperature of SFP in PCB_Sayma_AMC and PCB_Metlino operating at 10 Gbps. Discussed in #158. 
+
 ## Analog
 
 * Phase noise of the various clocks/parts of the clock distribution network
