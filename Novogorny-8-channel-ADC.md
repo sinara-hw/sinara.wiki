@@ -9,3 +9,13 @@ Specification below, based on the discussion at [#153](../issues/153):
 - **Front-end**: basic common-mode + differential-mode filters to minimise RFI issues in a lab environment. Filter cut-off chosen to avoid compromising ADC bandwidth too much. Suitable protection diodes (eg so 10V can be connected to the input when the board is not powered)
 - **Grounding**: 10k between input grounds and circuit ground. Either keep grounds for all inputs isolated from each other (preferred) or tie input grounds together, and add suitable common mode chokes.
 - **Input termination**: 10k to input grounds. This is a low speed board, so 50R termination not required.
+
+## Feedback controller
+
+Provisional plans for using Novogorny as a low-bandwidth feedback controller, generally servoing a DDS amplitude over DRTIO.
+
+There are three ways this can be done:
+
+* integer math on the core device (run a couple dozen PI cycles in integer math every few experiments). Expect this to take ~3us per loop (~1us for each of DRTIO ADC read, PI maths, DRTIO DDS reprogram).
+* maths on moninj from the host, completely without kernels.
+* experiment kernels broadcasting measurements as datasets, running the PI loop on the host, and then the kernels applying the updates again.
