@@ -14,7 +14,7 @@ Specification below, based on the discussion at [#153](../issues/153):
 
 Provisional plans for using Novogorny as a low-bandwidth feedback controller, generally servoing a DDS amplitude over DRTIO.
 
-There are three ways this can be done:
+There are no current plans to write custom gateware or firmware to accelerate the feedback loops. Instead, we will make use of DRTIO and do the maths on the core device or host PC, using one of the following schemes:
 
 * integer math on the core device (run a couple dozen PI cycles in integer math every few experiments). Expect this to take ~3us per loop (~1us for each of DRTIO ADC read, PI maths, DRTIO DDS reprogram).
 * maths on moninj from the host, completely without kernels.
