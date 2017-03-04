@@ -7,7 +7,7 @@ The design files are located in [ARTIQ_EE/PCB_Sayma_AMC](https://github.com/m-la
 ## Features
 
 * May be used in a uTCA rack or stand-alone operation with fibre-based DRTIO link
-* Analog input and output front-ends provided by plug-in [modules](RF front-end mezzanines) for maximum flexibility.
+* Analog input and output front-ends provided by plug-in [modules](RFFEMezzanines) for maximum flexibility.
 * Extremely flexible clocking options
 * Flexible feedback to SAWG parameters planned. Specification [here](Servo).
 
