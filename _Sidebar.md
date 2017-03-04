@@ -32,7 +32,7 @@
 [_Novogorny_](Novogorny): 8-channel ADC  
 [_Koster_](Koster): Camera Link  
 [_Mirny_](Mirny): microwave synthesiser  
-[_Urukul_](Uruku): DDS  
+[_Urukul_](Urukul): DDS  
 [_Sary_](Sary): SPI hub  
 [_Berdenish_](Berdenish): I2C hub  
 
