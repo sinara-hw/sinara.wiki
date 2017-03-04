@@ -54,10 +54,10 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [SMA DIO breakout](EEM_SMA)
 * [RJ45 LVDS breakout](EEM_RJ45_LVDS)
 * [_Zotino_](Zotino): 32-channel DAC
-* [_Novogorny_](Novogorny=): 8-channel ADC
+* [_Novogorny_](Novogorny): 8-channel ADC
 * [_Koster_](Koster): Camera Link
 * [_Mirny_](Mirny): microwave synthesiser
-* [_Urukul_](Uruku): DDS
+* [_Urukul_](Urukul): DDS
 * [_Sary_](Sary): SPI hub
 * [_Berdenish_](Berdenish): I2C hub
 
