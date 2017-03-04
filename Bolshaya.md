@@ -1,6 +1,6 @@
 # Bolshaya Extension Module Backplane
 
-The Bolshaya backplane is primarily intended for EEMs that require clock distribution, such as the [Urukul](Urukul) DDS. It is not a general purpose replacement of the IDCs for EEMs requiring dedicated LVDS links, such as the [BNC digital IO breakout](EEM_BNC).
+The Bolshaya backplane is primarily intended for EEMs that require clock distribution, such as the [Urukul](Urukul) DDS, or high data-rate connections to the carrier. It is not a general purpose replacement of the IDCs for EEMs requiring dedicated LVDS links, such as the [BNC digital IO breakout](EEM_BNC).
 
 ## Features
 
