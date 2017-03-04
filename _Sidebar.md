@@ -2,15 +2,15 @@
 
 [Time distribution](SinaraClocking)  
 [Project status](Status)  
-[Purchasing hardware](Purchasing hardware)  
+[Purchasing hardware](Purchasing)  
 [Team](Team)
 
 ## MicroTCA hardware
 
 [uTCA overview](uTCA)
 
-[_Metlino_](Metlino uTCA MCH): uTCA MCH  
-[_Sayma_](Sayma Smart Arbitrary Waveform Generator): SAWG  
+[_Metlino_](Metlino): uTCA MCH  
+[_Sayma_](Sayma): SAWG  
 [_Baikal_](Baikal Clock distribution module): clock distribution module  
 [Clock generation mezzanines](Clock mezzanines)  
 [RF front-end mezzanines](RF front-end mezzanines)  
