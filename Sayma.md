@@ -1,4 +1,4 @@
-# Sayma Smart Arbitrary Waveform Generator Overview 
+# Sayma Smart Arbitrary Waveform Generator 
 
 Sayma is a smart arbitrary waveform generator, providing 8 channels of 2.4GSPS 16-bit DACs and 125MSPS 16-bit ADCs. It consists of an AMC, providing the high-speed digital logic, and a RTM, holding the data converters and analog components.
 
