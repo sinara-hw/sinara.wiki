@@ -1,3 +1,5 @@
+# Mirny microwave synthesiser extension
+
 Mirny is a low-cost PLL/VCO-based microwave frequency synthesiser, designed for non-critical applications such as driving AOMs/EOMs.
 
 ## Specification
