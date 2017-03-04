@@ -34,7 +34,7 @@ Information about uTCA in Sinara, including a list of parts needed to build a Si
 * [_Sayma_](Sayma): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
 * [_Baikal_](Baikal): rack clock distribution module
 * [Clock generation mezzanines](ClockMezzanines)
-* [RF front-end mezzanines](RFFrontEnds)
+* [RF front-end mezzanines](RFFEEMezzanines)
 * [uTCA misc](uTCAMisc): mainly adapters and test harnesses
 * [Planned uTCA hardware](uTCAPlanned)
 
