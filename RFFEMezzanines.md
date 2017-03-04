@@ -13,7 +13,7 @@ Simple mezzanine designed for thermal and connectivity testing, and to serve as 
 
 ## Alaki
 
-Alaki is a simple front-end mezzanine for [Sayma](Sayma Smart Arbitrary Waveform Generator).
+Alaki is a simple front-end mezzanine for [Sayma](Sayma).
 
 RF output features:
 
