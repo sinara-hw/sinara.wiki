@@ -1,4 +1,4 @@
-# Sinara Clocking
+# Time distribution in Sinara
 
 Based on:
 
