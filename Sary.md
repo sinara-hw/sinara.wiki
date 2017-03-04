@@ -1,3 +1,5 @@
+# Sary SPI hub
+
 Sary is an SPI hub extension.
 
 ## Specification
