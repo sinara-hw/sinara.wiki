@@ -1,6 +1,6 @@
 # Overview
 
-MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) 2.4GSPS smart arbitrary waveform generator (SAWG). 
+MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma) 2.4GSPS smart arbitrary waveform generator (SAWG). 
 
 uTCA is a modular, open standard originally developed by the telecommunications industry. It allows a single rack master -- the Micro TCA Carrier Hub (MCH) -- to control multiple slave boards, known as Advanced Mezzanine Cards (AMCs) via a high-speed digital backplane. uTCA chassis and backplanes are available commercially of the shelf (COTS). 
 
@@ -8,9 +8,9 @@ We make use of the most recent extension to the uTCA standard, uTCA.4. Originati
 
 # uTCA in Sinara
 
-[_Metlino_](Metlino uTCA MCH) has been developed as an MCH optimised for use in Sinara. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
+[_Metlino_](Metlino) has been developed as an MCH optimised for use in Sinara. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
 
-uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCI carrier), or indirectly, using a Kasli DRTIO slave. 
+uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCICarrier), or indirectly, using a Kasli DRTIO slave. 
 
 To do:
 * Some images to illustrate what uTCA systems look like
