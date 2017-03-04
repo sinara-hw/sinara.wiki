@@ -1,4 +1,4 @@
-# Metlino uTCA MCH overview
+# Metlino uTCA MCH
 
 Metlino is a uTCA MCH (rack master) optimised for use in Sinara. It can be operated as either an ARTIQ master or slave, connected to the master via DRTIO. 
 
