@@ -8,7 +8,7 @@ Sayma AMC
 ![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma%20top.PNG)
 
 Sayma RTM
-https://github.com/m-labs/sinara/blob/master/Drawings/Sayma%20rtm%20top%20with%20moodules.PNG
+![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma%20rtm%20top%20with%20moodules.PNG)
 
 ## Features
 
