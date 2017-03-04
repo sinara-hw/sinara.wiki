@@ -1,3 +1,5 @@
+# RJ45 LVDS breakout extension
+
 Extension module supplying 16 digital IOs via 4 front-panel RJ45 connectors. This board connects to up to two Kasli extension headers.
 
 Each RJ45 supplies 4 3V3 LVCMOS DIOs. The direction (input/output) is individually selectable for each signal via I2C or on-board switches. Outputs are intended to drive 100Ohm loads (TODO comment on short-circuit protection), inputs are 100Ohm terminated. 
