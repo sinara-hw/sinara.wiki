@@ -6,7 +6,7 @@ Metlino occupies MCH tongues (to do: explain what a tongue is somewhere) 3 & 4. 
 
 To do: comment on how this fits in with the RTMs, and what happens with all the clocks. Diagram?
 
-Metlino provides 64 LVDS IOs, accessible through 2 VHDCI connectors, as well as ? FMCs. The VHDCIs are compatible with the [VHDCI carrier](VHDCICarrier) and [Eurocard extension modules](Eurocard extension boards).
+Metlino provides 64 LVDS IOs, accessible through 2 VHDCI connectors, as well as ? FMCs. The VHDCIs are compatible with the [VHDCI carrier](VHDCICarrier) and [Eurocard extension modules](EEMs).
 
 The design files are located in [ARTIQ_EE/PCB_Metlino](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Metlino), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Metlino_MCH.pdf).
 
