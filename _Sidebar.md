@@ -11,7 +11,7 @@
 
 [_Metlino_](Metlino): uTCA MCH  
 [_Sayma_](Sayma): SAWG  
-[_Baikal_](Baikal Clock distribution module): clock distribution module  
+[_Baikal_](Baikal): clock distribution module  
 [Clock generation mezzanines](Clock mezzanines)  
 [RF front-end mezzanines](RF front-end mezzanines)  
 [Misc uTCA hardware](Misc uTCA hardware)  
