@@ -1,4 +1,4 @@
-# BOlshaya Extension Module Backplane
+# Bolshaya Extension Module Backplane
 
 To do: update from issue tracker... 
 
