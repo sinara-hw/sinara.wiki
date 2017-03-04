@@ -2,7 +2,7 @@
 
 Eurocard Extension Modules (EEMs) provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware. They fit within the standard 3U Eurocard format, so that all boards are 100mm wide and a maximum of 160mm deep. They are typically either 12HP ("wide") or 4HP ("narrow") wide.
 
-Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, they can use ribbon cable or a suitable [backplane](Bolshaya backplane).
+Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, they can use ribbon cable or a suitable [backplane](Bolshaya backplane).
 
 The design philosophy for extension modules is: _keep things as simple as possible_. So, don't aim for very high density on the board or front panel in designs; it's generally better to use multiple simple modules than a single overly complicated monster! Prefer low-density connectors (DB, SMA, BNC), over higher density alternatives like VHDCI, which need further breakout. Where possible, avoid fans and moving parts.
 
@@ -30,7 +30,7 @@ System mockups:
 | LDVS_7    | 1V8 LCDS, bi-directional | 23 (P), 24 (N) |
 
 
-Extension modules can connect to the carrier in two ways: ribbon cable connected to a 15x2 100 mil pin-header, or via a suitable backplane, such as [_Bolshaya_](Bolshaya backplane), using a DIN 41612 C, 96 position connector.
+Extension modules can connect to the carrier in two ways: ribbon cable connected to a 15x2 100 mil pin-header, or via a suitable backplane, such as [_Bolshaya_](Bolshaya), using a DIN 41612 C, 96 position connector.
 
 Each extension has an EEPROM on its I2C bus for identification.
 
