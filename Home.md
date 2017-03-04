@@ -12,13 +12,13 @@ Following the ARTIQ model, an experiment consists of a core device (master) -- t
 
 Sinara uses two main form factors for hardware requiring real-time control: microTCA (uTCA) and Eurocard Extension Modules (EEMs). Non real-time hardware is typically connected to the host PC using ethernet.
 
-MicroTCA (uTCA) is Sinara's preferred form factor for high performance hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma Smart Arbitrary Waveform Generator) Smart Arbitrary Waveform Generator (SAWG). Information about uTCA hardware, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
+MicroTCA (uTCA) is Sinara's preferred form factor for high performance hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma) Smart Arbitrary Waveform Generator (SAWG). Information about uTCA hardware, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
 
 EEMs provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware.
 
-Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCI carrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, they can use ribbon cable or a suitable [backplane](Bolshaya backplane). More details about the extension module standard can be found [here](Eurocard extension modules).
+Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier. When operated stand-alone, they connect to the carrier via ribbon cable. When mounted in a rack, they can use ribbon cable or a suitable [backplane](Bolshaya backplane). More details about the extension module standard can be found [here](Eurocard extension modules).
 
-uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCI carrier), or indirectly, using a [Kasli](Kasli) DRTIO slave.
+uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCICarrier), or indirectly, using a [Kasli](Kasli) DRTIO slave.
 
 To do: add diagrams showing example hardware configurations to give prospective users an idea of how it all works.  e.g:
 
@@ -30,13 +30,13 @@ To do: add diagrams showing example hardware configurations to give prospective 
 
 Information about uTCA in Sinara, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
 
-* [_Metlino_](Metlino uTCA MCH): uTCA MCH (rack master device)
-* [_Sayma_](Sayma Smart Arbitrary Waveform Generator): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
-* [_Baikal_](Baikal Clock distribution module): rack clock distribution module
-* [Clock generation mezzanines](Clock generation mezzanines)
-* [RF front-end mezzanines](RF front-end mezzanines for Sayma)
-* [uTCA misc](Misc uTCA hardware): mainly adapters and test harnesses
-* [Planned uTCA hardware](planned uTCA hardware)
+* [_Metlino_](Metlino): uTCA MCH (rack master device)
+* [_Sayma_](Sayma): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
+* [_Baikal_](Baikal): rack clock distribution module
+* [Clock generation mezzanines](ClockMezzanines)
+* [RF front-end mezzanines](RFFrontEnds)
+* [uTCA misc](uTCAMisc): mainly adapters and test harnesses
+* [Planned uTCA hardware](uTCAPlanned)
 
 ## Kasli and extensions
 
