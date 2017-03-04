@@ -1,3 +1,5 @@
+# Zotino 32 channel DAC extension
+
 Multi-channel DAC, codenamed *Zotino*. 
 
 ## Specification
