@@ -1,3 +1,5 @@
+# Novogorny ADC extension
+
 Multi-channel ADC, codenamed *Novogorny*. This is intended to be a medium-performance design, targeting slow feedback loops and data-logging applications. It will not aim for anything particularly ambitious in terms of noise/drift/speed/channel count, and is likely to be based on an IC like the [ADAS3022](http://www.analog.com/en/products/analog-to-digital-converters/ad-converters/adas3022.html#product-overview). "Cheap and simple" is the goal here.
 
 Specification below, based on the discussion at [#153](../issues/153):
