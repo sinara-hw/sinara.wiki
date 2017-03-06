@@ -7,7 +7,7 @@ Specification below, based on the discussion at [#153](../issues/153):
 - **Connectors**: insulated BNCs, front panel based on 3U_BNC module
 - **Resoultion**: 16-bit, with RMS noise and drift in a +-1K "typical lab environment" <~ a few LSB.
 - **Sample rate**: >100kSPS for a single channel (1MSPS would be nice)
-- **Input range**: +-10V max, ideally with several gain/range settings
+- **Input range**: several gain/range settings. Provisionally: +-100mV, +-1V, +-10V.
 - **Front-end**: basic common-mode + differential-mode filters to minimise RFI issues in a lab environment. Filter cut-off chosen to avoid compromising ADC bandwidth too much. Suitable protection diodes (eg so 10V can be connected to the input when the board is not powered)
 - **Grounding**: 10k between input grounds and circuit ground. Either keep grounds for all inputs isolated from each other (preferred) or tie input grounds together, and add suitable common mode chokes.
 - **Input termination**: 10k to input grounds. This is a low speed board, so 50R termination not required.
