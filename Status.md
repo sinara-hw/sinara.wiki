@@ -11,11 +11,11 @@
 | 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA| Schematics done, placement done, routing started |  March 2017 | review |
 | 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| funding in preparation |   | review |
 | 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | proto production | Feb 2017 | delivery |
-| 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | funding in preparation |  | review |
+| 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | Funded |  | review |
 | 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  proto production | Feb 2017 | delivery |
 | 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | started, schematics 90% done| ?? | review |
 | 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | proto production | Feb 2017 | delivery |
-| 10. | PCB_3U_ADC |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | funding in preparation |  | review |
+| 10. | PCB_3U_ADC |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | Funded |  | review |
 | 11. | PCB_3U_DDS | 3U extension module for Kasli/VHDCI breakout with single channel 1 GS/s DDS |   funding in preparation |  | review |
 | 12. | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch |  funding in preparation |  | review |
 | 13. | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | proto production | Feb 2017 | delivery |
