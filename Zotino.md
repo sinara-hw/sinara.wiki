@@ -23,7 +23,7 @@ Based on the discussion at [#142](../issues/142):
   1. 1xHD68 (SCSI III) connector on front panel. 32 twisted pairs used for the DACs (1 conductor of each pair is GND), 2 pairs used for +-15V, GND.
   2. 4 10x2 100mil header on the PCB, each providing 8 DAC channels, +-15V. (If room, also add unregulated +12V to this header).
   3. We additionally design a 3U passive (straight through) BNC breakout board. Up to 4 of these can be connected to the headers to break the DAC channels out onto BNCs for low-density applications. It is anticipated that the HD68 will be DNP when these boards are used.
-- **DIO**: "Standard" Kasli extension board connections (I2C, 8xLVDS, power, etc) either from pin header or backplane. Will require switching/jumpers to select BP & header. 5xLVDS lines used for DAC SPI bus: CLK, MOSI, MISO, SYNC, LDAC
+- **DIO**: "Standard" Kasli extension board connections (I2C, 8xLVDS, power, etc) from pin header. 5xLVDS lines used for DAC SPI bus: CLK, MOSI, MISO, SYNC, LDAC
 - **Thermal**: ideally, this board should be designed to operate (and meet drift specification) without forced air cooling (e.g. suitable heat-sinks and choice of lowish power OpAmps). If not possible, add suitable fans/etc.
 - **Screening**: as required to ensure noise specifications are met in a realistic EMI environment (e.g. adjacent Kasli etc).
 - **Misc**: EEPROM etc per Kasli extension standard
