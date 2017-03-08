@@ -23,7 +23,6 @@
 
 [Kasli](Kasli)  
 [VHDCI carrier](VHDCICarrier)  
-[_Bolshaya_](Bolshaya): backplane  
 
 [BNC DIO breakout](EEM_BNC)  
 [SMA DIO breakout](EEM_SMA)  
