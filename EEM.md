@@ -20,14 +20,14 @@ System mockups:
 | +12V     | 100mA max  | 28, 29 |
 | +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 |
 | I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) |
-| LDVS_0    | 1V8 LCDS, bi-directional | 2 (P), 3 (N) |
-| LDVS_1    | 1V8 LCDS, bi-directional | 5 (P), 6 (N) |
-| LDVS_2    | 1V8 LCDS, bi-directional | 8 (P), 9 (N) |
-| LDVS_3    | 1V8 LCDS, bi-directional | 11 (P), 12 (N) |
-| LDVS_4    | 1V8 LCDS, bi-directional | 14 (P), 15 (N) |
-| LDVS_5    | 1V8 LCDS, bi-directional | 17 (P), 18 (N) |
-| LDVS_6    | 1V8 LCDS, bi-directional | 20 (P), 21 (N) |
-| LDVS_7    | 1V8 LCDS, bi-directional | 23 (P), 24 (N) |
+| LDVS_0    | 1V8 LVDS, bi-directional | 2 (P), 3 (N) |
+| LDVS_1    | 1V8 LVDS, bi-directional | 5 (P), 6 (N) |
+| LDVS_2    | 1V8 LVDS, bi-directional | 8 (P), 9 (N) |
+| LDVS_3    | 1V8 LVDS, bi-directional | 11 (P), 12 (N) |
+| LDVS_4    | 1V8 LVDS, bi-directional | 14 (P), 15 (N) |
+| LDVS_5    | 1V8 LVDS, bi-directional | 17 (P), 18 (N) |
+| LDVS_6    | 1V8 LVDS, bi-directional | 20 (P), 21 (N) |
+| LDVS_7    | 1V8 LVDS, bi-directional | 23 (P), 24 (N) |
 
 
 Extension modules connect to the carrier via ribbon cable connected to a 15x2 100 mil pin-header.
