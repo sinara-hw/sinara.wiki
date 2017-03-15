@@ -1,18 +1,34 @@
 # RF Power Amplifier
 
-A 10-channel RF power amplifier, designed for low-cost and low power consumption. _This project is currently at the "preliminary design discussions/seeking funding" stage._
+An 8-channel RF power amplifier, designed for low power consumption in a high-density rack mount format. 
 
-## Preliminary specification
+## Specification
 
-- **Form-factor**: 19 inch rack module, 2U-4U (inc low-noise fans)
-- **Channel count**: 10
+- **Channel count**: 8
+- **Form-factor**: 19 inch rack module, 2U (includes fans + DC power supply)
 - **Power supply**: mains, 120V/240V, 50/60Hz
-- **Total efficiency**: >30% at 1dB saturation
-- **Bandwidth**: <=40MHz to >=400MHz
+- **Total efficiency**: >35% at 1dB saturation from mains to RF
+- **Bandwidth**: 40MHz to 500MHz
 - **P1db**: 36dBm
+- **Gain**: 40dB (flatness +-2dB max)
 - **Cross-talk**: < -60dB (ideally <-80dB)
-- **Stability**: Stable/no damage with load VSWR of 10:1 (all phase angles). Ideally, tolerant of full reverse power.
+- **Features**: 
+  - Monitoring of average forward and reverse power for each channel via ethernet
+  - Overload + reverse power protection, implemented by shutting down channels when faults occur
+  - Remote shutdown of each channel via ethernet
 
-Additional "wish-list" features:
-- Per-channel monitoring of forward + reverse average power (via ethernet)
-- Monitoring board temperature via ethernet (per-channel temperature monitoring probably overkill)
+## Pre-existing alternatives
+
+The table below presents a comparison between this design and some Mini-Circuits amplifiers. The ZHL-5W-1+ amplifier is probably the most commonly used for this purpose. 
+
+|                           | This design      | ZHL-03-5WF+      | ZHL-5W-1+ |
+| ------------------------- |:----------------:|:----------------:|:---------:|
+| Bandwidth (MHz)           | 40-500           | 60-300           | 50-500    |
+| Gain (dB)                 | 40               | 30               | 40        |
+| P1dB (dBm)                | 36               | 36               | 37        |
+| Channel cost (EUR ex VAT) | 750              | 544              | 1120      |
+| Power per channel         | <12W (>35% eff.) | 67W (2.8A/24VDC) | 80W (3.3A/24VDC) |
+| Open-circuit/overload protection | Yes | No | No |
+| Remote monitoring | Yes (ethernet) | No | No |
+
+Note that the Mini-Circuit amplifiers do not come with power supplies, heat sinks or rack mount kits.
