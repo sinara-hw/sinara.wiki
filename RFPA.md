@@ -6,7 +6,7 @@ An 8-channel RF power amplifier in a high-density rack mount format, designed fo
 
 - **Channel count**: 8
 - **Form-factor**: 19 inch rack module, 2U (includes fans + DC power supply)
-- **Power supply**: mains, 120V/240V, 50/60Hz
+- **Power supply**: 120VAC/240VAC, 50/60Hz
 - **Total efficiency**: >35% at 1dB saturation from mains to RF
 - **Bandwidth**: 40MHz to 500MHz
 - **P1db**: 36dBm
