@@ -1,6 +1,6 @@
 # RF Power Amplifier
 
-An 8-channel RF power amplifier, designed for low power consumption in a high-density rack mount format. 
+An 8-channel RF power amplifier in a high-density rack mount format, designed for low power consumption. 
 
 ## Specification
 
