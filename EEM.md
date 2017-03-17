@@ -14,9 +14,9 @@ System mockups:
 
 2x15 100mil pin header:
 
-| Function | Comment    | Pin(s) |     
+| Function | Comment    | Pin(s) |
 | -------- | ---------- | ------ |
-| GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 | 
+| GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 |
 | +12V     | 100mA max  | 28, 29 |
 | +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 |
 | I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) |

@@ -65,7 +65,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 Other supporting hardware, often not requiring real-time control from the ARTIQ master:
 
 * [10-channel RF PA](RFPA)
-* [Digital photodiode receivers](DigitalPhotodiodeReceivers)
+* [Digital photodetectors](DigitalPhotodetectors)
 
 # Project structure and development
 

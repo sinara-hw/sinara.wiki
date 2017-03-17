@@ -5,7 +5,7 @@ As Sinara is open hardware, anyone is free to order the boards. We are currently
 "Likely" quantities for the first batch of hardware. Please feel free to edit this wiki page and indicate your "likely" number of devices to be purchased.
 
 
-Group     | VHDCI | Kasli | DDS | VCO | ADC | DAC | BNC | SMA | RJ45 | I2C | SPI
+Group     | [VHDCICarrier](VHDCI) | [Kasli](Kasli) | [Urukul](Urukul DDS) | [Mirni](Mirni VCO) | [Novogorny](Novogorny ADC) | [Zotino](Zotino DAC) | [EEM_BNC](BNC) | [EEM_SMA](SMA) | [EEM_RJ45_LVDS](RJ45) | [Bardenish](Bardenish I2C) | [Sary](Sary SPI)
 ----------|-------|-------|-----|-----|-----|-----|-----|-----|------|-----|----
 OptIClock |       | 2     | 2   |     |     |     | 2   |     |      | 4   |
 Freiburg  |       | 1     | 1-2 |     |     | 1   |     | 1   |      |     |

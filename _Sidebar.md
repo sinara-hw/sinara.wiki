@@ -38,4 +38,4 @@
 ## Support hardware
 
 [10-channel RF Power Amplifier](RFPA)  
-[Digital photodiode receivers](DigitalPhotodiodeReceivers)  
+[Digital photodetectors](DigitalPhotodetectors)
