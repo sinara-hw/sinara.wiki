@@ -6,7 +6,7 @@ Mirny is a low-cost PLL/VCO-based microwave frequency synthesiser, designed for 
 
 * Four channels per board if possible, two otherwise.
 * No requirement for deterministic phase control or sub kHz resolution.
-* To be used with [RFPA](external power amp) if required/desired.
+* To be used with [external power amp](RFPA) if required/desired.
 * SPI plus a couple TTL/CS for attenuators/RF switches. If needed with a SPI
   based decoder, e.g.
   [http://www.nxp.com/documents/data_sheet/PCA9502.pdf](PCA9502 8-bit I/O
