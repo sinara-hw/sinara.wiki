@@ -4,7 +4,7 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 
 ## Specification
 
-* Like [Mirny](Mirny Microwave Synthesiser) (VCO/PLL-based) but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
+* Like [Mirny Microwave Synthesiser][Mirny] (VCO/PLL-based) but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
 * For sub-Hz frequency resolution and controlled phase steps (no absolute phase control)
 * External SMA reference frequency input.
 * As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
