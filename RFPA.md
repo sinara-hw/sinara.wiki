@@ -26,7 +26,7 @@ The table below presents a comparison between this design and some Mini-Circuits
 | Bandwidth (MHz)           | 40-500           | 60-300           | 50-500    |
 | Gain (dB)                 | 40               | 30               | 40        |
 | P1dB (dBm)                | 36               | 36               | 37        |
-| Channel cost (EUR ex VAT) | 750              | 544              | 1120      |
+| Channel cost (EUR ex VAT) | 650              | 544              | 1120      |
 | Power per channel         | <12W (>35% eff.) | 67W (2.8A/24VDC) | 80W (3.3A/24VDC) |
 | Open-circuit/overload protection | Yes | No | No |
 | Remote monitoring | Yes (ethernet) | No | No |
