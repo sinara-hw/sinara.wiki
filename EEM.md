@@ -1,8 +1,8 @@
 # Eurocard Extension Modules
 
-Eurocard Extension Modules (EEMs) provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware. They fit within the standard 3U Eurocard format, so that all boards are 100mm wide and a maximum of 160mm deep. They are typically either 12HP ("wide") or 4HP ("narrow") wide.
+Eurocard Extension Modules (EEMs) provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not the performance and complexity of the uTCA hardware. They fit within the standard 3U Eurocard format, so that all boards are 100mm wide and a maximum of 160mm deep. They are typically either 12HP ("wide") or 4HP ("narrow") wide. But since (and if) the interconnections are IDC ribbons, the width is flexible.
 
-Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable.
+Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO PHYs. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable.
 
 The design philosophy for extension modules is: _keep things as simple as possible_. So, don't aim for very high density on the board or front panel in designs; it's generally better to use multiple simple modules than a single overly complicated monster! Prefer low-density connectors (DB, SMA, BNC), over higher density alternatives like VHDCI, which need further breakout. Where possible, avoid fans and moving parts.
 
@@ -35,6 +35,23 @@ Extension modules connect to the carrier via ribbon cable connected to a 15x2 10
 Each extension has an EEPROM on its I2C bus for identification.
 
 Carriers should be powered using a reasonably clean +12V supply, such as a wall wart, and should include basic power line filters. Galvanic isolation is provided by the power supply where required. Power is supplied using standard 2.5mm barrel connectors. *CUI PJ-102BH* to be used on the carrier PCBs. NB *We should aim to keep the VHDCI carrier supply requirements the same as Kasli to avoid confusion/accidental damage. Currently VHDCI only supports +12V, so let's specify Kasli for +12V (not, say, +12V to +24V).*
+
+# Protocol interface
+
+Changing PHYs at runtime is limited. [issue #164](https://github.com/m-labs/sinara/issues/164)
+
+It looks like we can plan to support two different (bitstream compile time) types of IO:
+
+  * SERDES-TTL
+  * TTL or SPI selectable at runtime.
+
+Then, we could plan to support the following extension types (bitstream compile time):
+
+  1. 8x SERDES-TTL
+  2. 4x TTL/SPI + 4x SERDES-TTL
+  3. 4x TTL/SPI + 4x TTL/SPI
+
+Metlino would probably go with 8 EEM all 8x SERDES-TTL. Sayma may start with 4 EEM with 4x TTL/SPI + 4x SERDES-TTL each on the FMC-VHDCI to support e.g. Novogorny, Zotino, Mirni, and Urukut. Kasli may do 4 EEM with 8x SERDES-TTL and 4 EEM with 4x TTL/SPI + 4x SERDES-TTL.
 
 # Mechanical
 
