@@ -4,6 +4,9 @@ Eurocard Extension Modules (EEMs) provide a lower cost, simpler platform than uT
 
 Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO PHYs. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable.
 
+A rack backplane using DIN 41612 connectors with 96 positions is planned to
+enable easier assembly of racks (no IDC conenctor pulling/routing/plugging) and further options.
+
 The design philosophy for extension modules is: _keep things as simple as possible_. So, don't aim for very high density on the board or front panel in designs; it's generally better to use multiple simple modules than a single overly complicated monster! Prefer low-density connectors (DB, SMA, BNC), over higher density alternatives like VHDCI, which need further breakout. Where possible, avoid fans and moving parts.
 
 System mockups:
@@ -69,3 +72,60 @@ Suitable racks:
 
 * [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510)
 * [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
+
+# Backplane
+
+ * [Backplane design discussion, issue #129](https://github.com/m-labs/sinara/issues/129)
+ * [Second backplane discussion, issue #168](https://github.com/m-labs/sinara/issues/168)
+
+The 96 position DIN 41612 connector from Kasli should be used to supply
+backplane-compatible EEMs. Supporting the backplane from an EEM is optional.
+Depending on electrical simplicity an EEM could opt to support IDC _and_
+backplane signaling as a runtime alternative, or as a fixed design choice.
+
+The equivalent of four EEMs is supplied from Kasli through the backplane.
+Whether these four backplane EEMs are in addition to the eight IDC EEMs or mutually exclusive with them remains TBD. The backplane is passive.
+
+  * 1 pin: 3.3 V management power
+  * 2 pins: 12 V
+  * 3 pins: GND
+  * 4x2 (1 pair per EEM): provide a reference clock signal to EEMs
+  * 4x2 (2 per EEM): I2C
+  * 4x2x8 (8 LVDS pairs per EEM)
+  * 10 pins remaining for more power/GND
+
+The signals are star-routed to several EEM DIN 41612 connectors in a barrel-shifted way so that a single EEM can claim up to four EEM links. The EEM connector pinout should be the same as Kasli. The four CLK/I2C/LVDS groups should be assigned in two different ways.
+
+If the unused LVDS and clock stubs are not a problem, the backplane layout
+could be a very flexible routing (where 4-link EEMs can be plugged into any slot) or a more fixed routing (but with no stub problems).
+
+## Fixed backplane links
+
+  * 0: 0, 1, 2, 3 (Kasli)
+  * 1: 0, 1, 2, 3 (up to quad-link EEM)
+  * 2: 1, 2, 3    (up to triple-link EEM)
+  * 3: 2, 3       (up to double-link EEM)
+  * 4: 3          (single-link EEM)
+
+The EEM pitch should such that a 19 inch subrack can be filled.
+Then if e.g. a single-link EEM is pliugged into slot 1, it will claim only
+link 1 and all slots to the right (2-4) can be used. A double-link EEM plugged into slot 3 would claim links 2 and 3 and slot 4 can not be used.
+An N-link EEM requires that the N-1 slots to the right of it are empty.
+
+## Flexible backplane link routing
+
+
+  * 0: 0, 1, 2, 3
+  * 1: 1, 2, 3, 0
+  * 2: 2, 3, 0, 1
+  * 3: 3, 0, 1, 2
+  * 4: 0, 1, 2, 3
+  * 5: 1, 2, 3, 0
+  * 6: 2, 3, 0, 1
+  * etc.
+
+The pitch between connectors on the backplane can e.g. be 4 HP.
+If e.g. Kasli is plugged into slot 0, it drives all four groups from there.
+Then if e.g. a single-link EEM is pliugged into slot 1, it will claim only
+link 1. A double-link EEM plugged into slot 6 would claim links 2 and 3.
+An N-link EEM requires that the N-1 slots to the right of it are empty.
