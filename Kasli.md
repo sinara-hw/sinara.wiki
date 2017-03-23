@@ -31,9 +31,12 @@ Internal connections:
 
 General:
 * FPGA: 7 Series Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in FGG484
-* DDR3, SPI flash, a few LEDs, USB FTDI JTAG + UART
+* Some DDR3, SPI flash, a few LEDs, USB FTDI JTAG + UART
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
 
-## Mechanical
-
-Kasli is 4HP wide.
+Mechanical:
+* Kasli is 4HP wide.
+* Two mechanical use-cases:
+  * Kasli and a bunch of EEMs in a 3Ux19" Sub-Rack. Power supply in the back.
+  * Kasli and a one (or a few) EEMs in some small enclosure. DIstributed over
+    the lab, small external wall-wart power supply.
