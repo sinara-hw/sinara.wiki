@@ -2,7 +2,7 @@
 
 An 8-channel RF power amplifier in a 2U 19'' rack chassis, designed for low power consumption. 
 
-![..](images/RF_PA.pdf)
+![test](images/RF_PA.pdf)
 ## Specification
 
 - **Bandwidth**: 40MHz to 500MHz
