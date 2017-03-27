@@ -72,9 +72,9 @@ Other supporting hardware, often not requiring real-time control from the ARTIQ 
 Development discussions take place on two forums: the GitHub issue tracker for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth. Project milestones are listed [here](https://github.com/m-labs/sinara/milestones). 
 
 
-Two main CAD tools are used for PCB design within Sinara: _Mentor Graphics Xpedition Enterprise_ and _Altium Designer_. Xpedition is preferred for more complex designs, such as the uTCA hardware. Altium is used for simpler designs, in particular those intended to be modifiable by the users (physicist). 
+Two main CAD tools are used for PCB design within Sinara: _Mentor Graphics Xpedition Enterprise_ and _Altium Designer_. Xpedition is preferred for more complex designs, such as the uTCA hardware. Altium is used for simpler designs, in particular those intended to be modifiable by the users (physicists). 
 
-Individual hardware projects are organised into directories, sorted first by the CAD tool used and then by the project hierarchy. Projects developed in Xpedition are stored in the ARTIQ_EE directory, while Altium projects are stored in the ARTIQ_ALTIUM directory (This organization is due to the sharing of the database between Xpedition projects).
+To allow easy sharing of dependencies between projects developed with the same CAD tools, projects are organised first by the CAD tool used, and then by the project hierarchy. Projects developed in Xpedition are stored in the ARTIQ_EE directory, while Altium projects are stored in the ARTIQ_ALTIUM directory.
 
 # Administration and Logistics
 
