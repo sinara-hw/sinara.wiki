@@ -19,10 +19,10 @@ An 8-channel RF power amplifier in a 2U 19'' rack chassis, designed for low powe
 ## Features
 
 - Text-based (SCPI-like) Ethernet interface for monitoring and configuration
-- Protection circuit shuts down individual channels in case of: input power overload; reverse power overload; channel failure. Protection tripped indicator LED for each channel on the front panel, also readable via Ethernet. Protection circuit may be reset either using push-button on front panel or via Ethernet. Input power overload threshold is user-adjustable using the Ethernet interface to limit the maximum power that can be delivered to sensitive loads. 
+- Protection circuit shuts down individual channels in case of: input power overload; reverse power overload; channel failure. Protection tripped indicator LED for each channel on the front panel, also readable via Ethernet. Protection circuit may be reset either using push-button on front panel or via Ethernet. The input power overload threshold is user-adjustable on a per-channel basis using the Ethernet interface. This allows users to ensure that the maximum power rating of sensitive loads, such as AOMs cannot be exceeded accidentally. 
 - Per-channel remote monitoring of: forward and reverse power; temperature; current and voltage. 
 - Remote shut down of individual channels via Ethernet, for example to avoid power dissipation from unused channels.
-- Each channel is an independent unit for easy field-replacement
+- Each channel is an independent unit for easy field replacement
 
 ## Pre-existing alternatives
 
@@ -33,7 +33,7 @@ The table below presents a comparison between this design and some Mini-Circuits
 | Bandwidth (MHz)           | 40-500           | 60-300           | 50-500    |
 | Gain (dB)                 | 40               | 30               | 40        |
 | P1dB (dBm)                | 36               | 36               | 37        |
-| Channel cost (EUR ex VAT) | 650              | 544              | 1120      |
+| Channel cost (EUR ex VAT) | 750              | 544              | 1120      |
 | Power per channel         | <12W (>35% eff.) | 67W (2.8A/24VDC) | 80W (3.3A/24VDC) |
 | Open-circuit/overload protection | Yes | No | No |
 | Remote monitoring | Yes (ethernet) | No | No |
