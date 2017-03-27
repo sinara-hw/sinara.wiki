@@ -2,7 +2,7 @@
 
 An 8-channel RF power amplifier in a 2U 19'' rack chassis, designed for low power consumption. 
 
-![Noise model and measurements for our prototype version, running at 2.4GHz](images/clock_mezzanine_proto_phase_noise.png)
+![test](images/RF_PA.pdf)
 ## Specification
 
 - **Bandwidth**: 40MHz to 500MHz
