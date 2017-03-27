@@ -1,25 +1,32 @@
 # RF Power Amplifier
 
-An 8-channel RF power amplifier in a high-density rack mount format, designed for low power consumption. 
+An 8-channel RF power amplifier in a 2U 19'' rack chassis, designed for low power consumption. 
+
 
 ## Specification
 
-- **Channel count**: 8
-- **Form-factor**: 19 inch rack module, 2U (includes fans + DC power supply)
-- **Power supply**: 120VAC/240VAC, 50/60Hz
-- **Total efficiency**: >35% at 1dB saturation from mains to RF
 - **Bandwidth**: 40MHz to 500MHz
-- **P1db**: 36dBm
-- **Gain**: 40dB (flatness +-2dB max)
-- **Cross-talk**: < -60dB (ideally <-80dB)
-- **Features**: 
-  - Monitoring of average forward and reverse power for each channel via ethernet
-  - Overload + reverse power protection, implemented by shutting down channels when faults occur
-  - Remote shutdown of each channel via ethernet
+- **P1db**: 36dBm min
+- **Max CW output power**: 38dBm min
+- **Gain @1dB compression**: 40dB ±1dB typ (±1.5dB max)
+- **IP3**: 48dBm min
+- **Crosstalk**: -60dB max
+- **Input/output VSWR**: 1.5:1 max
+- **Power supply**: 100VAC-240VAC, 50Hz-60Hz
+- **Total power efficiency**: >35% at 1dB saturation from mains to RF
+- **Cost**: €6000
+
+## Features
+
+- Text-based (SCPI-like) Ethernet interface for monitoring and configuration
+- Protection circuit shuts down individual channels in case of: input power overload; reverse power overload; channel failure. Protection tripped indicator LED for each channel on the front panel, also readable via Ethernet. Protection circuit may be reset either using push-button on front panel or via Ethernet. Input power overload threshold is user-adjustable using the Ethernet interface to limit the maximum power that can be delivered to sensitive loads. 
+- Per-channel remote monitoring of: forward and reverse power; temperature; current and voltage. 
+- Remote shut down of individual channels via Ethernet, for example to avoid power dissipation from unused channels.
+- Each channel is an independent unit for easy field-replacement
 
 ## Pre-existing alternatives
 
-The table below presents a comparison between this design and some Mini-Circuits amplifiers. The ZHL-5W-1+ amplifier is probably the most commonly used for this purpose. 
+The table below presents a comparison between this design and some Mini-Circuits amplifiers. The ZHL-03-5WF+ amplifier is probably the most commonly used for this purpose. 
 
 |                           | This design      | ZHL-03-5WF+      | ZHL-5W-1+ |
 | ------------------------- |:----------------:|:----------------:|:---------:|
