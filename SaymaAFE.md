@@ -10,25 +10,30 @@ Simple mezzanine designed for thermal and connectivity testing, and to serve as 
 
 To do: add image and description of functionality.
 
-Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF).
+Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki/Project%20Outputs%20for%20allaki_mezzanine/allaki_mezzanine.PDF).
 
-## Alaki
+## Allaki
 
-Alaki is a base-band input/output mezzanine. Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF)
+Allaki is a base-band input/output mezzanine. Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF)
 
 To do: add image
 
-### Alaki RF outputs
+### Outputs
 
-- 
-* 50MHz to 3.5GHz bandwidth
-* ?dBm output power, provided by a low phase-noise ? pre-amp
-* Fast RF switch, with real-time control
-* 0 to 31.5dB digital step attenuator with 0.5dB steps 
-* Isolated outputs to prevent ground loops
+- Bandwidth: 10MHz - 4GHz (upper frequency is limited by several different components)
+- Max output power ?dBm (limited by ?).
+- Output filters: either 3 Mini-Circuits FV1206 series filters, or a user-definable discrete 9-pole discrete-element filter using 0402 components.
+- Low phase noise amplifier (Mini-Circuits ERA-4XSM+): 14.2dBm gain at 1GHz.
+- Digitally controllable attenuator (HMC542BLP4E): 0dB to 31.dB in 0.5dB steps; controllable in real-time.
+- Fast, high-isolation RF switch (HMC349LP4C): 67dB isolation at 1GHz; controllable in  with real-time control.
+- Power detector (AD8363ACPZ) on switch "off" port for monitoring and power levelling.
+- Output grounds can optionally be isolated to avoid ground loops by fitting capacitors and washers.
 
-Input features:
+### Inputs
 
+Two options, selectable by component population options:
+
+1. 
 * Supports both high-speed input directly coupled into a high-speed pre-amp, and low-frequency inputs using a variable-gain instrumentation amplifier (choice by component selection). Pull details from [#81](https://github.com/m-labs/sinara/issues/81)
 * Instrumentation amp: gain, filters, etc.
 
