@@ -46,13 +46,17 @@ Two options, selectable by component population options:
 
 ## Nanoga
 
-# Specification
+Nanoga is an up-converting mezzanine, using analogue IQ mixers to mix the input and output RF signals with a LO supplied by Sayma.
 
-# Mechanical
+
+# General Specification
+
+## Mechanical
 
 - Board size
 - Mounting holes
 - SMA locations and pns
+- Connectors
 
-* Connectors
+## Electrical
 * Signal levels etc
