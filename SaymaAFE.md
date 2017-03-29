@@ -22,14 +22,14 @@ To do: add image
 
 Allaki provides two independent RF outputs, featuring:
 
-- Bandwidth: 10MHz - 4GHz (upper frequency is limited by several different components)
-- Max output power ?dBm (limited by ?).
-- Output filters: either 3 Mini-Circuits FV1206 series filters, or a user-definable discrete 9-pole discrete-element filter using 0402 components.
-- Low phase noise amplifier (Mini-Circuits ERA-4XSM+): 14.2dBm gain at 1GHz.
-- Digitally controllable attenuator (HMC542BLP4E): 0dB to 31.dB in 0.5dB steps; controllable in real-time.
-- Fast, high-isolation RF switch (HMC349LP4C): 67dB isolation at 1GHz; controllable in  with real-time control.
-- Power detector (AD8363ACPZ) on switch "off" port for monitoring and power levelling.
-- Output grounds can optionally be isolated to avoid ground loops by fitting capacitors and washers.
+- **Bandwidth**: 10MHz - 4GHz (upper frequency is limited by several different components)
+- **Max output power**: ?dBm (limited by ?).
+- **Output filters**: either 3 Mini-Circuits FV1206 series filters, or a user-definable discrete 9-pole discrete-element filter using 0402 components.
+- **Low phase noise amplifier**: Mini-Circuits ERA-4XSM+); 14.2dBm gain at 1GHz.
+- **Digitally programmable attenuator**: HMC542BLP4E; 0dB to 31.dB in 0.5dB steps; controllable in real-time.
+- **Fast, high-isolation RF switch**: HMC349LP4C; 67dB isolation at 1GHz; controllable in  with real-time control.
+- **Power detector** AD8363ACPZ on switch "off" port for monitoring and power levelling.
+- **Optional isolation of output grounds**: to avoid ground loops, achieved by fitting capacitors and washers.
 
 ### Inputs
 
