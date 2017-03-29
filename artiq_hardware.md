@@ -32,7 +32,7 @@ University of Technology), David Leibrandt (NIST), and Daniel Slichter
 System overview
 ===============
 
-![image](overview.pdf){width="\textwidth"}
+![image](images/overview.png)
 
 MicroTCA crates
 ===============
@@ -180,7 +180,7 @@ Argayash RF output card
 -----------------------
 
 For synthesis of tones from a few MHz out to about 3.3 GHz, suitable for
-AOM drive, or Be^+^, Mg^+^, Ca^+^ and NV center microwave transitions.
+AOM drive, or Be+, Mg+, Ca+ and NV center microwave transitions.
 This would involve a set of filters (common footprint, stuff boards with
 different cutoff parts to define band of interest – these can be left
 open for users, or we can choose one or two basic frequency sets and
@@ -192,7 +192,7 @@ attenuator, and a fast high-isolation RF switch.
 Tatysh upconverting output card
 -------------------------------
 
-For synthesis of tones beyond about 3.3 GHz, suitable for Yb^+^ or
+For synthesis of tones beyond about 3.3 GHz, suitable for Yb+ or
 superconducting qubit microwave transitions. The board would have an
 input connector for an externally generated microwave carrier, split and
 sent to the LO ports of a set of mixers/modulators. We should decide
@@ -229,19 +229,19 @@ documentation](http://pdq2.readthedocs.io/en/latest/)*
 
 The method of compression is a polynomial basis spline (B-spline). The
 data consists of a sequence of knots. Each knot is described by a
-duration $\Delta t$ and spline coefficients $u_{n}$ up to order $k$. If
-the knot is evaluated starting at time $t_{0}$, the output $u(t)$ for
-$t\in[t_{0},t_{0}+\Delta t]$ is
-$$u(t)=\sum_{n=0}^{k}\frac{u_{n}}{n!}(t-t_{0})^{n}=u_{0}+u_{1}(t-t_{0})+\frac{u_{2}}{2}(t-t_{0})^{2}+...$$
+duration `$\Delta t$` and spline coefficients `$u_{n}$` up to order `$k$`. If
+the knot is evaluated starting at time `$t_{0}$`, the output `$u(t)$` for
+`$t\in[t_{0},t_{0}+\Delta t]$` is
+`$$u(t)=\sum_{n=0}^{k}\frac{u_{n}}{n!}(t-t_{0})^{n}=u_{0}+u_{1}(t-t_{0})+\frac{u_{2}}{2}(t-t_{0})^{2}+...$$`
 A sequence of such knots describes a spline waveform. From one discrete
-time $i$ to the next $i+1$ each accumulator $v_{n,i}$ is incremented by
+time `$i$` to the next `$i+1$` each accumulator `$v_{n,i}$` is incremented by
 the value of the next higher order accumulator:
-$$v_{n,i+1}=v_{n,i}+v_{n+1,i}$$ For a cubic spline the mapping between
-accumulators’ initial values $v_{n,0}$ and the polynomial derivatives or
-spline coefficients $u_{n}$ can be done off-line and must take into
-consideration the finite time step size $\tau$. The data for each knot
-is described by the integer duration $T=\Delta t/\tau$ and the initial
-values $v_{n,0}$. This representation allows both transient
+`$$v_{n,i+1}=v_{n,i}+v_{n+1,i}$$` For a cubic spline the mapping between
+accumulators’ initial values `$v_{n,0}$` and the polynomial derivatives or
+spline coefficients `$u_{n}$` can be done off-line and must take into
+consideration the finite time step size `$\tau$`. The data for each knot
+is described by the integer duration `$T=\Delta t/\tau$` and the initial
+values `$v_{n,0}$`. This representation allows both transient
 large-bandwidth waveforms and slow but smooth large duty cycle waveforms
 to be described very efficiently.
 
@@ -250,42 +250,42 @@ to be described very efficiently.
 The gateware will support at least 8 independent channels.
 
 Each channel emits waveforms of the general parametrization:
-$$z=\left( a_1e^{i(f_1 t+p_1)} + a_2e^{i(f_2 t+p_2)}\right)e^{i(f_0t+p_0)}$$
-$$o=u+b_0\mathrm{Re}(z)+b_1\mathrm{Im}(z^\prime)$$
+`$$z=\left( a_1e^{i(f_1 t+p_1)} + a_2e^{i(f_2 t+p_2)}\right)e^{i(f_0t+p_0)}$$`
+`$$o=u+b_0\mathrm{Re}(z)+b_1\mathrm{Im}(z^\prime)$$`
 
--   $o$ is the (real valued) output of a channel
+-   `$o$` is the (real valued) output of a channel
 
--   $z$ is the complex-valued output of the “generator” associated with
+-   `$z$` is the complex-valued output of the “generator” associated with
     each channel
 
--   $z^\prime$ is the complex-valued output from the generator of each
+-   `$z^\prime$` is the complex-valued output from the generator of each
     channel’s “buddy” channel. Two adjaccent channels form a buddy pair.
     This enables seamless usage of the complex data path features in
     DACs, complex (IQ) analog modulation, and yields “four-tone” support
     on IQ channels for free.
 
--   $u$ and $a$ are 16-bit cubic (third order) spline interpolators
+-   `$u$` and `$a$` are 16-bit cubic (third order) spline interpolators
 
--   $p$ are 16-bit constant (zeroth order) spline interpolators
+-   `$p$` are 16-bit constant (zeroth order) spline interpolators
 
--   $f$ are 48-bit linear (first order) interpolators
+-   `$f$` are 48-bit linear (first order) interpolators
 
--   $b$ are switches ($1$ or $0$)
+-   `$b$` are switches (`$1$` or `$0$`)
 
 #### Datapath details
 
--   $f_\mathrm{DATA}\geq1\,\mathrm{GHz}$. Exact clock speed is TBD and
+-   `$f_\mathrm{DATA}\geq1\,\mathrm{GHz}$`. Exact clock speed is TBD and
     depends on simultaneously meeting hardware constraints and an
     integer relationship with the RTIO clock and
     physics/noise requirements.
 
--   Oscillator $f_0,p_0$ is sampled at $f_{DATA}$
+-   Oscillator `$f_0,p_0$` is sampled at `$f_{DATA}$`
 
--   Interpolators are updated and interpolate at $f_\mathrm{DATA}/k$
-    with $k$ typically 4 or 8 and
-    $f_\mathrm{DATA}/k \geq 125\,\mathrm{MHz}$
+-   Interpolators are updated and interpolate at `$f_\mathrm{DATA}/k$`
+    with `$k$` typically 4 or 8 and
+    `$f_\mathrm{DATA}/k \geq 125\,\mathrm{MHz}$`
 
--   Oscillators $f_{1,2},p_{1,2}$ are sampled at $f_{DATA}/k$
+-   Oscillators `$f_{1,2},p_{1,2}$` are sampled at `$f_{DATA}/k$`
 
 -   All amplitude summing junctions shall implement saturating summation
     to prevent wrap-around.
@@ -295,8 +295,8 @@ $$o=u+b_0\mathrm{Re}(z)+b_1\mathrm{Im}(z^\prime)$$
 
 -   All amplitude summing junctions shall register saturation events.
 
--   To up-sample the data from the $f_1$,$f_2$ oscillators by $k$ before
-    passing it into the $f_0$ oscillator, a CIC filter of order TBD
+-   To up-sample the data from the `$f_1$`,`$f_2$` oscillators by `$k$` before
+    passing it into the `$f_0$` oscillator, a CIC filter of order TBD
     shall be implemented for anti-aliasing. CIC filters are
     linear phase.
 
@@ -318,7 +318,7 @@ $$o=u+b_0\mathrm{Re}(z)+b_1\mathrm{Im}(z^\prime)$$
 -   In order to support slower sweeps with sparser spline knots, the
     dynamic range of the spline coefficients can be extended using time
     stretcher. It decelerates the spline evolution/interpolation rate by
-    a factor of $2^E$.
+    a factor of `$2^E$`.
 
 -   Waveform output shall be with deterministic latency with respect to
     the RTIO clock:
@@ -348,7 +348,7 @@ $$o=u+b_0\mathrm{Re}(z)+b_1\mathrm{Im}(z^\prime)$$
     Channel and board latencies are matched and deterministic
     (see above).
 
--   Minimum spline knot duration is $k/f_\mathrm{DATA}$.
+-   Minimum spline knot duration is `$k/f_\mathrm{DATA}$`.
 
 #### Phase update modes
 
@@ -356,60 +356,60 @@ The phase accumulator of the DDS cores can be updated in multiple
 different modes during a phase and/or frequency update.
 
 -   relative phase update:
-    $q^\prime(t) = q(t^\prime) + (p^\prime - p) + (t - t^\prime) f^\prime$
+    `$q^\prime(t) = q(t^\prime) + (p^\prime - p) + (t - t^\prime) f^\prime$`
 
 -   absolute phase update:
-    $q^\prime(t) = p^\prime + (t - t^\prime) f^\prime$
+    `$q^\prime(t) = p^\prime + (t - t^\prime) f^\prime$`
 
--   phase coherent update: $q^\prime(t) = p^\prime + (t - T) f^\prime$,
+-   phase coherent update: `$q^\prime(t) = p^\prime + (t - T) f^\prime$`,
     where
 
--   $q$/$q^\prime$: old/new phase accumulator
+-   `$q$`/`$q^\prime$`: old/new phase accumulator
 
--   $p$/$p^\prime$: old/new phase offset
+-   `$p$`/`$p^\prime$`: old/new phase offset
 
--   $f^\prime$: new frequency
+-   `$f^\prime$`: new frequency
 
--   $t^\prime$: timestamp of setting new $p$,$f$
+-   `$t^\prime$`: timestamp of setting new `$p$`,`$f$`
 
--   $T$: “origin” timestamp: beginning of experiment, boot of device, or
+-   `$T$`: “origin” timestamp: beginning of experiment, boot of device, or
     arbitrary
 
--   $t$: running time
+-   `$t$`: running time
 
 Relative phase updates are called “continuous phase mode” and coherent
 updates are called “tracking phase mode” by some. Phase coherent updates
 can be mapped (in software/runtime) to absolute phase updates by
 transforming
-$p^\prime \longrightarrow p^\prime + (t^\prime - T) f^\prime$. Since
+`$p^\prime \longrightarrow p^\prime + (t^\prime - T) f^\prime$`. Since
 phase coherent updates require large multiplications is is questionable
 whether they can and should be implemented in gateware.
 
 It is questionable whether phase coherent updates should or even can be
-supported for sweeping $p$/$f$. They can be supported for the modulation
+supported for sweeping `$p$`/`$f$`. They can be supported for the modulation
 inputs (see below).
 
 #### Modulation by RTIO
 
-To each spline interpolator (any of the nine $f,p,a,u$ in the waveform
-parametrization) a modulation (summarized as $e_\mathrm{RTIO}$) by a
+To each spline interpolator (any of the nine `$f,p,a,u$` in the waveform
+parametrization) a modulation (summarized as `$e_\mathrm{RTIO}$`) by a
 separate RTIO channel can be applied.
 
--   The modulation is an additive offset for frequency and phase ($f,p$)
-    and a multiplicative offset for amplitudes ($u,a$).
+-   The modulation is an additive offset for frequency and phase (`$f,p$`)
+    and a multiplicative offset for amplitudes (`$u,a$`).
 
 -   The modulation is times like any other (non-interpolating) RTIO
-    event, i.e. $\leq 8$ns time resolution and has the same value
+    event, i.e. `$\leq 8$`ns time resolution and has the same value
     resolution as the spline interpolator it modulates.
 
--   Default values are 0 for frequency and phase modulation ($f,p$) and
-    1 for amplitude modulation ($u,a$).
+-   Default values are 0 for frequency and phase modulation (`$f,p$`) and
+    1 for amplitude modulation (`$u,a$`).
 
 -   Modulation is normalized to full scale.
 
 #### Modulation by local DSP
 
-In addition to RTIO modulation $e_\mathrm{RTIO}$ there is “local DSP”
+In addition to RTIO modulation `$e_\mathrm{RTIO}$` there is “local DSP”
 modulation input to each spline interpolator.
 
 -   Same specifications and semantics as the RTIO modulation.
@@ -445,19 +445,19 @@ various types.
 
 -   Given enough slack to transmit DRTIO events and fill the channel
     FIFOs (from core device or from any DMA source), all boards, all
-    channels, all splines can burst $\geq128$ knots each at $\geq125$MHz
+    channels, all splines can burst `$\geq128$` knots each at `$\geq125$`MHz
     (BRAM FIFO limited). This is independent of whether the events are
     computed dynamically, off-line, embedded, reside in core device DRAM
     or remote DRAM.
 
 -   When sourcing waveforms from core device memory, the sustained
-    aggregated spline knot rate across all interpolators is $\geq2$MHz.
+    aggregated spline knot rate across all interpolators is `$\geq2$`MHz.
 
 -   Sourcing from remote DRTIO DMA the spline knot rate per board
     (aggregated over all channels and all interpolators on that board)
     is TBD MHz sustained for TBD knots (DRAM limited).
 
--   Supports setting $e_\mathrm{DRTIO}$ using standard DRTIO events.
+-   Supports setting `$e_\mathrm{DRTIO}$` using standard DRTIO events.
 
 -   Supports configuring the DAC through RTIO-SPI
 
@@ -487,8 +487,8 @@ various types.
 ARTIQ Python programs demonstrating the following will be provided.
 
 1.  Simultaneous generation of two-tone waveforms on 8 DAC channels
-    where $f_{1}=f_{0}+\Delta$ and $f_{2}=f_{0}-\Delta$ where
-    $f_{0}=200$ MHz and $\Delta=[0,50]$ MHz.
+    where `$f_{1}=f_{0}+\Delta$` and `$f_{2}=f_{0}-\Delta$` where
+    `$f_{0}=200$` MHz and `$\Delta=[0,50]$` MHz.
 
 2.  Playing a spline knot sequence demonstrating each spline
     interpolator in turn.
@@ -496,7 +496,7 @@ ARTIQ Python programs demonstrating the following will be provided.
 3.  Replaying a 128 knot two-tone amplitude sequence from remote DMA.
 
 4.  Phase/frequency/amplitude shifting that sequence using
-    $e_\mathrm{DRTIO}$.
+    `$e_\mathrm{DRTIO}$`.
 
 5.  Demonstrate relative and absolute phase mode.
 
@@ -606,10 +606,10 @@ The fast smart arbitrary waveform channels require a significant amount
 of logic resources but also necessitate fulfilling several interacting
 constraints on operating frequencies and clock ratios.
 
-For the DAC channel data rate $f_\mathrm{DATA}$ on the JESD204B link,
+For the DAC channel data rate `$f_\mathrm{DATA}$` on the JESD204B link,
 the following rules need to be observed.
 
--   $t_\mathrm{DATA} = t_\mathrm{RTIO\_FINE}$. DAC samples need to mesh
+-   `$t_\mathrm{DATA} = t_\mathrm{RTIO\_FINE}$`. DAC samples need to mesh
     with RTIO timestamps (e.g. RF switches on TTLs and SYS\_REF
     tagging), otherwise DAC timing is not sample-accurate and samples
     will beat around RTIO timestamps. The RTIO timestamp granularity is
@@ -621,35 +621,35 @@ the following rules need to be observed.
     fine timestamp granularity needs to be 1ns (or an
     integer submultiple) everywhere.
 
--   $t_\mathrm{SLOWDDS}/k = t_\mathrm{FASTDDS} = t_\mathrm{DATA}$ with
-    $k$ a power of two. The accumulator phasing and datapath
+-   `$t_\mathrm{SLOWDDS}/k = t_\mathrm{FASTDDS} = t_\mathrm{DATA}$` with
+    `$k$` a power of two. The accumulator phasing and datapath
     parallelization methods that allow generating multiple samples in a
     single clock cycle only work for powers of two.
 
--   $t_\mathrm{SLOWDDS}$ can potentially be as low as 4ns on Kintex 7
+-   `$t_\mathrm{SLOWDDS}$` can potentially be as low as 4ns on Kintex 7
     with speed grade 2 or better, certainly as low as 5ns. The
     possibility of 4ns fabric timing would need to be explored
     and verified.
 
--   $t_\mathrm{SLOWDDS} = m t_\mathrm{RTIO\_FINE}$: The spline
+-   `$t_\mathrm{SLOWDDS} = m t_\mathrm{RTIO\_FINE}$`: The spline
     interpolators, RTIO updates, and the slow DDS should mesh with the
     fine timestamp (e.g. RF switches on TTLs).
 
--   $t_\mathrm{SLOWDDS} = p t_\mathrm{RTIO}$: The spline interpolators,
+-   `$t_\mathrm{SLOWDDS} = p t_\mathrm{RTIO}$`: The spline interpolators,
     RTIO updates, and the slow DDS should mesh with the coarse
-    timestamp (e.g. relative to RF switches on coarse TTLs). $p$ is a
+    timestamp (e.g. relative to RF switches on coarse TTLs). `$p$` is a
     power of two in the current ARTIQ architecture.
 
--   $f_\mathrm{DATA} \leq 1.09\,\mathrm{GHz}$ or even $ \leq
+-   `$f_\mathrm{DATA} \leq 1.09\,\mathrm{GHz}$` or even $ \leq
            1.03\,\mathrm{GHz}$ for typical DAC and FPGA transciever
     line rate.
 
-The DAC sample rate $f_\mathrm{DAC}$ after interpolation and up-sampling
-from $f_\mathrm{DATA}$ needs to satisfy:
+The DAC sample rate `$f_\mathrm{DAC}$` after interpolation and up-sampling
+from `$f_\mathrm{DATA}$` needs to satisfy:
 
--   $f_\mathrm{DATA} \leq 2.4\,\mathrm{GHz}$: Typical DAC sample rate
+-   `$f_\mathrm{DATA} \leq 2.4\,\mathrm{GHz}$`: Typical DAC sample rate
 
--   $f_\mathrm{DAC} = q f_\mathrm{DATA}$ with $q \in \{1, 2, 4, 8\}$:
+-   `$f_\mathrm{DAC} = q f_\mathrm{DATA}$` with `$q \in \{1, 2, 4, 8\}$`:
     Available interpolation options
 
 ### FPGA logic resources
@@ -775,7 +775,7 @@ The following choices for data rates and lanes appear to be interesting
 (BW: bandwidth; SSB: single sideband; DSB: dual sideband; “size”:
 resource usage in units of 13k LUTs per channel):
 
-  $f_\mathrm{DAC}$   $f_\mathrm{DATA}$   line rate   lanes   “size”   $f_1,f_2$ DSB BW   BW mix 2nd+3rd
+  `$f_\mathrm{DAC}$`   `$f_\mathrm{DATA}$`   line rate   lanes   “size”   `$f_1,f_2$` DSB BW   BW mix 2nd+3rd
   ------------------ ------------------- ----------- ------- -------- ------------------ ------------------
   2.4GHz             600MHz              6GHz        8       4        150MHz             300–600–900MHz
   2GHz               1000MHz             10GHz       8       8        125MHz             500–1000–1500MHz
@@ -783,6 +783,6 @@ resource usage in units of 13k LUTs per channel):
   300MHz             300MHz              6GHz        4       2        150MHz             150–300–450MHz
 
 For 4 JESD lanes, use DAC “mix mode” (switching up-conversion by
-$f_\mathrm{DAC}$) to emphasize second Nyquist zone from
-$f_\mathrm{DAC}/2$ to $f_\mathrm{DAC}$. Zeros at 0Hz and
-$2\times f_\mathrm{DAC}$.
+`$f_\mathrm{DAC}$`) to emphasize second Nyquist zone from
+`$f_\mathrm{DAC}/2$` to `$f_\mathrm{DAC}$`. Zeros at 0Hz and
+`$2\times f_\mathrm{DAC}$`.
