@@ -16,4 +16,11 @@ The design files are located in [ARTIQ_EE/PCB_Metlino](https://github.com/m-labs
 * RAM
 * Etc
 
+## Transceiver/connector usage
 
+* SFP123: all DRTIO downstream
+* FABRICD: all DRTIO downstream
+* FABRICE: not used
+* FMC:
+  * DP0123: (FMC 4xSFP) DRTIO downstream
+  * LA: FMC DIO32: TTL IO

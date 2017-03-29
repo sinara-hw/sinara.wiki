@@ -11,12 +11,26 @@ Kasli is compatible with the Sinara [EEM standard](Eurocard Extension Modules). 
 
 Front panel connections:
 * 3 SFP connectors for Ethernet (if Kasli is the master) and DRTIO (one upstream, two downstream).
+  * SFP1: Ethernet in stand-alone, DRTIO upstream otherwise
+  * SFP2: DRTIO downstream
+  * SFP3: DRTIO downstream
+* Remaining transceivers:
+  * SATA1: DRTIO downstream
 * 1 micro USB for JTAG and serial console.
 * 1 SMA, selectable by jumpers and on-board mux:
   * RTIO reference clock input in master/stand-alone mode (10 dBm sine/square)
   * recovered DRTIO clock output in slave mode (10 dBm square)
 * 1 SMA:
   * DDS/PLL clock input that is sent to a clock fan-out.
+
+EEM connectivity:
+* If only 8 EEMs can be supported:
+  * EXT0-3: backplane+IDC
+  * EXT4-7: IDC
+* If more than eight EEMs can be supported:
+  * EXT0-3: IDC
+  * EXT4-7: IDC
+  * EXT8-...: backplane
 
 Rear connections:
 * Barrel connector for +12V power

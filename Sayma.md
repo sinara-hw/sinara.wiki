@@ -21,3 +21,14 @@ Sayma RTM
 ## Clock distribution
 
 Diagram etc
+
+## Transceiver/connector usage
+
+* SFP1: DRTIO downstream
+* SFP2: DRTIO downstream
+* SATA1: DRTIO upstream (different bitstream probably)
+* SATA2 (swapped): DRTIO downstream
+* FAT_PIPE1 (FABRICD): DRTIO upstream
+* FAT_PIPE2 (FABRICE): not used
+* FMC:
+  * LA: FMC DIO32: TTL IO
