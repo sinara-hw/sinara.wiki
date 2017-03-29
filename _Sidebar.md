@@ -13,7 +13,7 @@
 [_Sayma_](Sayma): SAWG  
 [_Baikal_](Baikal): clock distribution module  
 [Clock generation mezzanines](ClockMezzanines)  
-[Sayma analogue front-end mezzanines](SaymaAFE)  
+[Sayma analogue front ends](SaymaAFE)  
 [Misc uTCA hardware](uTCAMisc)  
 [Planned uTCA hardware](uTCAPlanned)  
 
