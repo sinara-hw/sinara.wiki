@@ -20,6 +20,8 @@ To do: add image
 
 ### Outputs
 
+Allaki provides two independent RF outputs, featuring:
+
 - Bandwidth: 10MHz - 4GHz (upper frequency is limited by several different components)
 - Max output power ?dBm (limited by ?).
 - Output filters: either 3 Mini-Circuits FV1206 series filters, or a user-definable discrete 9-pole discrete-element filter using 0402 components.
@@ -31,7 +33,7 @@ To do: add image
 
 ### Inputs
 
-Two options, selectable by component population options:
+Allaki provides two independent inputs, each of which can be configured (component placement) as:
 
 1. Direct feed to ADC via ADA4927-1 buffer for maximum bandwidth
 2. Low-noise programmable gain instrumentation amplifier (AD8253) front-end
@@ -48,6 +50,24 @@ Two options, selectable by component population options:
 
 Nanoga is an up-converting mezzanine, using analogue IQ mixers to mix the input and output RF signals with a LO supplied by Sayma.
 
+### Outputs
+
+Nanoga provides a single RF output, produced by mixing two DAC channels with a LO supplied by Sayma using an IQ mixer to provide 2.5GHz - 3.5GHz of bandwidth. Other than the addition of the IQ mixer, the output signal-chain is identical to Allaki's.
+
+The LO provided by Sayma should be a 3V3 PECL square-wave.
+
+### Inputs
+
+Nanoga's two inputs feed the ports of an IQ mixer, which mixes them with the LO to , or in down-conversion mode. In down-conversion mode, the input signals are mixed with the LO using an IQ mixer to provide base-band IQ channels. These may then be fe
+Nanoga's inputs can be configured (component placement) to act either in base-band mode, for which they are identical to Allaki inputs
+Allaki provides two independent inputs, each of which can be configured (component placement) as:
+
+    Inputs: space allowing we will have 3 paths, with resistor jumpers to select between
+        2 x InAmps as Allaki
+        2 x direct inputs to ADC as Allaki
+        1 x demodulated input to ADC, using IQ mixer (no InAmp for this path)
+    Otherwise, design as close to Allaki as possible
+    Codename TBD
 
 # General Specification
 
