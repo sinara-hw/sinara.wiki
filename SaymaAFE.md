@@ -28,7 +28,7 @@ Allaki provides two independent RF outputs, featuring:
 - **Low phase noise amplifier**: Mini-Circuits ERA-4XSM+); 14.2dBm gain at 1GHz.
 - **Digitally programmable attenuator**: HMC542BLP4E; 0dB to 31.dB in 0.5dB steps; controllable in real-time.
 - **Fast, high-isolation RF switch**: HMC349LP4C; 67dB isolation at 1GHz; controllable in  with real-time control.
-- **Power detector** AD8363ACPZ on switch "off" port for monitoring and power levelling.
+- **Power detector**: AD8363ACPZ on switch "off" port for monitoring and power levelling.
 - **Optional isolation of output grounds**: to avoid ground loops, achieved by fitting capacitors and washers.
 
 ### Inputs
