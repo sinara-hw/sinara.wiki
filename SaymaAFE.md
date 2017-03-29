@@ -36,6 +36,7 @@ Allaki provides two independent RF outputs, featuring:
 Allaki provides two independent inputs, each of which can be configured (component placement) as:
 
 1. Direct feed to ADC via ADA4927-1 buffer for maximum bandwidth
+
 2. Low-noise programmable gain instrumentation amplifier (AD8253) front-end
   - **Bandwidth**: DC-300kHz
   - **Input ranges**: ±0.1V, ±1V, ±10V
