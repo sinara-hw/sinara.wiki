@@ -7,7 +7,7 @@ Kasli is low-cost FPGA carrier, capable of controlling at least 8 [Eurocard exte
 
 # Specification/initial design
 
-Kasli is compatible with the Sinara [EEM standard](EEMs). Its design is based on the discussion in [issue #129](https://github.com/m-labs/sinara/issues/129).
+Kasli is compatible with the Sinara [EEM standard](EEM). Its design is based on the discussion in [issue #129](https://github.com/m-labs/sinara/issues/129).
 
 Front panel connections:
 * 3 SFP connectors for Ethernet (if Kasli is the master) and DRTIO (one upstream, two downstream).
