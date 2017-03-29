@@ -33,7 +33,13 @@ To do: add image
 
 Two options, selectable by component population options:
 
-1. 
+1. Direct feed to ADC via ADA4927-1 buffer for maximum bandwidth
+2. Programmable gain instrumentation amplifier (AD8253) front-end
+  - **Bandwidth**: DC-300kHz
+  - **Input ranges**: ±0.1V, ±1V, ±10V
+  - **Filters**: Common-mode and differential mode filtering of RF interference for optimum DC precision
+  - **Input protection**: diodes between each input and the supply rails for maximum ruggedness
+
 * Supports both high-speed input directly coupled into a high-speed pre-amp, and low-frequency inputs using a variable-gain instrumentation amplifier (choice by component selection). Pull details from [#81](https://github.com/m-labs/sinara/issues/81)
 * Instrumentation amp: gain, filters, etc.
 
