@@ -52,7 +52,7 @@ Nanoga is an up-converting mezzanine, using analogue IQ mixers to mix the input 
 
 ### Outputs
 
-Nanoga provides a single RF output, produced by mixing two DAC channels with a LO supplied by Sayma using an IQ mixer to provide 2.5GHz - 3.5GHz of bandwidth. Other than the addition of the IQ mixer, the output signal-chain is identical to Allaki's.
+Nanoga provides a single RF output between 2.5GHz and 3.5GHz, produced by mixing two DAC channels using an IQ mixer. Other than the IQ mixer, the output signal-chain is identical to Allaki's. 
 
 The LO provided by Sayma should be a 3V3 PECL square-wave.
 
