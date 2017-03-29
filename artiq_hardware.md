@@ -561,16 +561,16 @@ Sayma and Metlino. The amount of standard IOs are not expected to be a
 limiting resource. Nor do we anticipate the need for other hard-silicon
 resources like PCIe, memory controller, or CPU blocks.
 
-  device       LUT    BRAM    DSP    transciever
-  ------------ ------ ------- ------ ------------------
-  xc6s45t      27k    2Mb     58     4 GTP (3.2GHz)
-  xc7a100t-2   63k    4.9Mb   240    8 GTP (6.6GHz)
-  xc7z010      18k    0.2Mb   80     -
-  xc7k325t-2   200k   16Mb    0.8k   16 GTX (10.3GHz)
-  xc7k410t     250k   29Mb    1.5k   16 GTX
-  xcku040      242k   21Mb    1.9k   20 GTH (12.5GHz)
-  xcku060      330k   38Mb    2.8k   32 GTH
-  xcku095      550k   60Mb    0.8k   32 GTH, 32 GTY
+  device       | LUT    | BRAM    | DSP    | transciever
+  ------------ | ------ | ------- | ------ | ------------------
+  xc6s45t      | 27k    | 2Mb     | 58     | 4 GTP (3.2GHz)
+  xc7a100t-2   | 63k    | 4.9Mb   | 240    | 8 GTP (6.6GHz)
+  xc7z010      | 18k    | 0.2Mb   | 80     | -
+  xc7k325t-2   | 200k   | 16Mb    | 0.8k   | 16 GTX (10.3GHz)
+  xc7k410t     | 250k   | 29Mb    | 1.5k   | 16 GTX
+  xcku040      | 242k   | 21Mb    | 1.9k   | 20 GTH (12.5GHz)
+  xcku060      | 330k   | 38Mb    | 2.8k   | 32 GTH
+  xcku095      | 550k   | 60Mb    | 0.8k   | 32 GTH, 32 GTY
 
 Resource requirements
 ---------------------
@@ -761,13 +761,13 @@ Judging from the resource requirements and constraints listed above, the
 available FPGAs can be classified by their applicability to Metlino,
 Sayma, and Kasli as follows:
 
-                       xc6s45t        xc7a100t       xc7k325t       xcku040    
-  -------------------- -------------- -------------- -------------- ---------- --
-  Sayma 4 ADC, 4 DAC   insufficient   insufficient   good           overkill   
-  Sayma 8 ADC, 8 DAC   insufficient   insufficient   insufficient   good       
-  Metlino 12 AMC       insufficient   insufficient   good           good       
-  Metlino 6 AMC        insufficient   insufficient   good           overkill   
-  Kasli                good           good           overkill       overkill   
+  Device\FPGA          | xc6s45t        | xc7a100t       | xc7k325t       | xcku040    
+  -------------------- | -------------- | -------------- | -------------- | ----------
+  Sayma 4 ADC, 4 DAC   | insufficient   | insufficient   | good           | overkill   
+  Sayma 8 ADC, 8 DAC   | insufficient   | insufficient   | insufficient   | good       
+  Metlino 12 AMC       | insufficient   | insufficient   | good           | good       
+  Metlino 6 AMC        | insufficient   | insufficient   | good           | overkill   
+  Kasli                | good           | good           | overkill       | overkill   
 
 #### Data and sample rates
 
@@ -775,12 +775,12 @@ The following choices for data rates and lanes appear to be interesting
 (BW: bandwidth; SSB: single sideband; DSB: dual sideband; “size”:
 resource usage in units of 13k LUTs per channel):
 
-  `$f_\mathrm{DAC}$`   `$f_\mathrm{DATA}$`   line rate   lanes   “size”   `$f_1,f_2$` DSB BW   BW mix 2nd+3rd
-  ------------------ ------------------- ----------- ------- -------- ------------------ ------------------
-  2.4GHz             600MHz              6GHz        8       4        150MHz             300–600–900MHz
-  2GHz               1000MHz             10GHz       8       8        125MHz             500–1000–1500MHz
-  1.6GHz             800MHz              8GHz        8       4        200MHz             400–800–1200MHz
-  300MHz             300MHz              6GHz        4       2        150MHz             150–300–450MHz
+  `$f_\mathrm{DAC}$` | `$f_\mathrm{DATA}$` | line rate   | lanes   | “size”   | `$f_1,f_2$` DSB BW | BW mix 2nd+3rd
+  ------------------ | ------------------- | ----------- | ------- | -------- | ------------------ | ------------------
+  2.4GHz             | 600MHz              | 6GHz        | 8       | 4        | 150MHz             | 300–600–900MHz
+  2GHz               | 1000MHz             | 10GHz       | 8       | 8        | 125MHz             | 500–1000–1500MHz
+  1.6GHz             | 800MHz              | 8GHz        | 8       | 4        | 200MHz             | 400–800–1200MHz
+  300MHz             | 300MHz              | 6GHz        | 4       | 2        | 150MHz             | 150–300–450MHz
 
 For 4 JESD lanes, use DAC “mix mode” (switching up-conversion by
 `$f_\mathrm{DAC}$`) to emphasize second Nyquist zone from
