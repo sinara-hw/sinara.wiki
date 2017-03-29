@@ -14,10 +14,13 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 
 ## Alaki
 
-Alaki is a simple front-end mezzanine for [Sayma](Sayma).
+Alaki is a base-band input/output mezzanine.
 
-RF output features:
+To do: add image
 
+### Alaki RF outputs
+
+- 
 * 50MHz to 3.5GHz bandwidth
 * ?dBm output power, provided by a low phase-noise ? pre-amp
 * Fast RF switch, with real-time control
