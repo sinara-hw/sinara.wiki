@@ -34,9 +34,10 @@ To do: add image
 Two options, selectable by component population options:
 
 1. Direct feed to ADC via ADA4927-1 buffer for maximum bandwidth
-2. Programmable gain instrumentation amplifier (AD8253) front-end
+2. Low-noise programmable gain instrumentation amplifier (AD8253) front-end
   - **Bandwidth**: DC-300kHz
   - **Input ranges**: ±0.1V, ±1V, ±10V
+  - **Fully differential inputs**: 100k between each input signal and ground and the circuit ground
   - **Filters**: Common-mode and differential mode filtering of RF interference for optimum DC precision
   - **Input protection**: diodes between each input and the supply rails for maximum ruggedness
 
