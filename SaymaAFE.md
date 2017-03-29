@@ -49,7 +49,7 @@ Allaki provides two independent inputs, each of which can be configured (compone
 
 ## Nanoga
 
-Nanoga is an up-converting mezzanine, using analogue IQ mixers to mix the input and output RF signals with a LO supplied by Sayma.
+Nanoga is an up-converting mezzanine, using an analogue IQ mixer to mix the input and output RF signals with a LO supplied by Sayma.
 
 ### Outputs
 
