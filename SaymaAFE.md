@@ -2,13 +2,13 @@
 
 Mezzanines providing analogue front-ends (AFEs) for the ADCs and DACs on Sayma. 
 
-## Mezzanines
+# Available AFEs
 
-# Test/Template
+## Test/Template
 
 Simple mezzanine designed for thermal and connectivity testing, and to serve as a template for other mezzanine designs.
 
-# Alaki
+## Alaki
 
 Alaki is a simple front-end mezzanine for [Sayma](Sayma).
 
@@ -25,9 +25,9 @@ Input features:
 * Supports both high-speed input directly coupled into a high-speed pre-amp, and low-frequency inputs using a variable-gain instrumentation amplifier (choice by component selection). Pull details from [#81](https://github.com/m-labs/sinara/issues/81)
 * Instrumentation amp: gain, filters, etc.
 
-# Nanoga
+## Nanoga
 
-## Specification
+# Specification
 
 # Mechanical
 
