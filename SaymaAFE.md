@@ -8,7 +8,7 @@ Mezzanines providing analogue front-ends (AFEs) for the ADCs and DACs on Sayma.
 
 Simple mezzanine designed for thermal and connectivity testing, and to serve as a template for other mezzanine designs.
 
-To do: add image.
+To do: add image and description of functionality.
 
 Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF).
 
