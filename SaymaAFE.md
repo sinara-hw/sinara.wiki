@@ -14,7 +14,7 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 
 ## Alaki
 
-Alaki is a base-band input/output mezzanine.
+Alaki is a base-band input/output mezzanine. Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF)
 
 To do: add image
 
