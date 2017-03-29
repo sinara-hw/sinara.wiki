@@ -58,16 +58,7 @@ The LO provided by Sayma should be a 3V3 PECL square-wave.
 
 ### Inputs
 
-Nanoga's two inputs feed the ports of an IQ mixer, which mixes them with the LO to , or in down-conversion mode. In down-conversion mode, the input signals are mixed with the LO using an IQ mixer to provide base-band IQ channels. These may then be fe
-Nanoga's inputs can be configured (component placement) to act either in base-band mode, for which they are identical to Allaki inputs
-Allaki provides two independent inputs, each of which can be configured (component placement) as:
-
-    Inputs: space allowing we will have 3 paths, with resistor jumpers to select between
-        2 x InAmps as Allaki
-        2 x direct inputs to ADC as Allaki
-        1 x demodulated input to ADC, using IQ mixer (no InAmp for this path)
-    Otherwise, design as close to Allaki as possible
-    Codename TBD
+Nanoga's two inputs can either be operated in baseband or downconversion mode (selectable by component choice). In baseband mode, the inputs function identically to Allaki's. In downconversion mode, a single SMA input feeds the RF port on an IQ mixer to produce a pair of baseband signals, which then feed the two signal chains.
 
 # General Specification
 
