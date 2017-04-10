@@ -37,5 +37,5 @@
 
 ## Support hardware
 
-[8-channel RF Power Amplifier](RFPA)  
+[8-channel RF Power Amplifier (RFPA)](RFPA)  
 [Digital photodetectors](DigitalPhotodetectors)
