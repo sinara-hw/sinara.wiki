@@ -6,11 +6,11 @@
 
 |No  | Board name    | Board description | Board status/activity |  Execution date  | Next activity |
 | ---| ------------- | ------------      | --------------        | --------------   | --------------|
-| 1. | Sayma AMC | AMC module with Kintex US FPGA, FMC, RTM and 2 SFPs | PSI verification |   March 2017 | proto production |
-| 2. | Sayma RTM | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| routing done, SI verification |  March 2017 | proto production |
-| 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA| Schematics done, placement done, routing started |  March 2017 | review |
+| 1. | Sayma AMC | AMC module with Kintex US FPGA, FMC, RTM and 2 SFPs | PSI verification |   April 2017 | proto production |
+| 2. | Sayma RTM | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| routing done, SI verification |  April 2017 | proto production |
+| 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA| Schematics done, placement done, routing started |  April 2017 | review |
 | 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| funding in preparation |   | review |
-| 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | proto delivered | March 2017 | tests |
+| 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | proto delivered | April 2017 | tests |
 | 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | Funded | April 2017 | review |
 | 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  proto delivered | March 2017 | tests |
 | 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | started, schematics 90% done| ?? | review |
