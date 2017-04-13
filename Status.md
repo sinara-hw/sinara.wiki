@@ -26,3 +26,4 @@
 | 18. | PCB_mezzanine_ clock | clock module for Sayma RTM | not started | ?? | review |
 | 19. | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | March 2017 | tests |
 | 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | proto delivered | March 2017 | tests |
+| 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | founded | June 2017 | tests |
