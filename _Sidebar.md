@@ -9,6 +9,7 @@
 
 [uTCA overview](uTCA)
 
+[_uTCA Chassis_](uTCA_Chassis)
 [_Metlino_](Metlino): uTCA MCH  
 [_Sayma_](Sayma): SAWG  
 [_Baikal_](Baikal): clock distribution module  
