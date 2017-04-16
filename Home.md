@@ -30,6 +30,7 @@ To do: add diagrams showing example hardware configurations to give prospective 
 
 Information about uTCA in Sinara, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
 
+* [_uTCA Chassis_](uTCA_Chassis)
 * [_Metlino_](Metlino): uTCA MCH (rack master device)
 * [_Sayma_](Sayma): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
 * [_Baikal_](Baikal): rack clock distribution module
