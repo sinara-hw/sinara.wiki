@@ -28,7 +28,7 @@ To do: add diagrams showing example hardware configurations to give prospective 
 
 ## MicroTCA hardware
 
-Information about uTCA in Sinara, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
+An overview of uTCA in Sinara can be found [here](uTCA), for more detailed information on specific topics, see the links below.
 
 * [_uTCA Chassis_](uTCA_Chassis)
 * [_Metlino_](Metlino): uTCA MCH (rack master device)
