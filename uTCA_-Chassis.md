@@ -9,6 +9,8 @@ Add parts list and links etc here for this rack.
 Features:
 - Room for MCH, eRTM15 and 12AMCs (?)
 
-## Two-unit chassis
+## Single-unit uTCA.4 chassis
 
-Two AMCs + RTMs. Links details etc.
+Compact, low-cost rack for a single AMC + RTM, connected to an external MCH via DRTIO.
+
+Links details etc.
