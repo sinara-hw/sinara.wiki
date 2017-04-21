@@ -30,7 +30,7 @@ Sayma RTM
     * interface is 8-lane JESD204B (subclass 1)
     * power consumption is 2.11 W
     * each Sayma has 2 AD9154 
-* **ADC**: AD9656 
+* **ADC**: AD9656 is a 4-channel high-speed digitizer
     * data rate is 125 MS/s at 16-bit
     * clock is up to 125 MHz
     * 650 MHz analog bandwidth
