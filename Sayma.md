@@ -23,17 +23,19 @@ Sayma RTM
 * **clock recovery**: Si5324 is a precision clock multiplier and jitter attenuator
 
 ## Key RTM Components
-* **DAC**: AD9154 is a 4-channel high-speed data converter 
+* **DAC**: AD9154 4-channel high-speed data converter 
     * data rate is 1.2 GS/s at 16-bit
     * clock is up to 2.4 GHz (1x, 2x, 4x and 8x interpolating modes)
     * supports mix-mode to emphasize power in 3rd Nyquist Zone
     * interface is 8-lane JESD204B (subclass 1)
     * power consumption is 2.11 W
+    * each Sayma has 2 AD9154 
 * **ADC**: AD9656 
     * data rate is 125 MS/s at 16-bit
     * clock is up to 125 MHz
     * 650 MHz analog bandwidth
     * interface is 8-lane, 8 Gb/s per lane, JESD204B (subclass 1)
+    * each Sayma has 2 AD9656 
 * **clock generation**: (summarized [here](SinaraClocking))
     * Sayma has several distinct clock domains
         * DAC, JESD304B output clock
