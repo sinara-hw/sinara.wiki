@@ -10,7 +10,7 @@ __[PCB_Sayma_AMC](Sayma)__ has an LPC FMC connector. There exist FMC-VHDCI adapt
 ## VHDCI Carrier Specification
 
 The design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_3U_VHDCI_Baseboard).
-This carrier is compatible with Sinara [EEM](https://github.com/m-labs/sinara/wiki/Eurocard-Extension-Modules) peripherals.
+This carrier is compatible with Sinara [EEM](https://github.com/m-labs/sinara/wiki/EEMs) peripherals.
 
 Front panel connections:
 * Two VHDCI connectors, each routed to 4 extension headers. One VHDCI additionally routes to the backplane connector (?TODO?) 
