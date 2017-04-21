@@ -1,6 +1,6 @@
 # Sayma Smart Arbitrary Waveform Generator 
 
-Sayma is a smart arbitrary waveform generator, providing 8 channels of 2.4 GSPS 16-bit DACs (1 GSPS data) and 125 MSPS 16-bit ADCs. It consists of an AMC, providing the high-speed digital logic, and a RTM, holding the data converters and analog components.
+Sayma is a smart arbitrary waveform generator, providing 8 channels of 1.2 GSPS 16-bit DACs (2.4 GHz DAC clock) and 125 MSPS 16-bit ADCs. It consists of an AMC, providing the high-speed digital logic, and a RTM, holding the data converters and analog components.
 
 The design files are located in [ARTIQ_EE/PCB_Sayma_AMC](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_AMC) and [ARTIQ_EE/PCB_Sayma_RTM](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_RTM) and, the AMC schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_AMC.pdf) and the RTM schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_RTM.pdf).
 The PCBs are double width, mid height AMC module. 
@@ -17,10 +17,33 @@ Sayma RTM
 * Extremely flexible [clocking options](SinaraClocking)
 * Flexible feedback to SAWG parameters planned. Specification [here](Servo).
 
-## Key Components
+## Key AMC Components
 * **FPGA**: XCKU040 Kintex Ultrascale, 520 I/O, 530K Logic Cells, Speed Grade 1, 20 GTH transceivers (up to 16.3 Gb/s)
 * **DRAM**: MT41K256M16TW-107:P, DDR3, 32 MB x 16 x 8 banks = 4 GB
-* **clock recovery**: Si5324
+* **clock recovery**: Si5324 is a precision clock multiplier and jitter attenuator
+
+## Key RTM Components
+* **DAC**: AD9154 is a 4-channel high-speed data converter 
+    * data rate is 1.2 GS/s at 16-bit
+    * clock is up to 2.4 GHz (1x, 2x, 4x and 8x interpolating modes)
+    * supports mix-mode to emphasize power in 3rd Nyquist Zone
+    * interface is 8-lane JESD204B (subclass 1)
+    * power consumption is 2.11 W
+* **ADC**: AD9656 
+    * data rate is 125 MS/s at 16-bit
+    * clock is up to 125 MHz
+    * 650 MHz analog bandwidth
+    * interface is 8-lane, 8 Gb/s per lane, JESD204B (subclass 1)
+* **clock generation**: (summarized [here](SinaraClocking))
+    * Sayma has several distinct clock domains
+        * DAC, JESD304B output clock
+        * ADC, JESD304B input clock
+        * LO for analog mezzanines
+    * These clocks may be generated using a low phase noise [Clock Mezzanine](ClockMezzanines) PCB. A single Clock Mezzanine can be shared by several Sayma in a uTCA crate using [Baikal] PCB and an RTM RF backplane. Alternately, each Sayma can have its own distinct Clock Mezzanine (local generation).
+* **clock distribution** 
+    * HMC7043 SPI 14-Output Fanout Buffer for JESD204B
+    * HMC830 SPI fractional-N PLL
+* **calibration ADC**: AD7194BCPZ is a 20-bit ADC for monitoring/calibration 
 
 ## Transceiver/connector usage
 
