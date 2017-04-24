@@ -16,4 +16,27 @@ NIST      | 1   |     |     |     | 1   | 1   |     | 3   | 2   |     |     |
           |       |       |     |     |     |     |      |     |     |     |    |
 -->
 
-## Metlino, Sayma, Allaki purchasing round 1 (Summer 2017)
+## microTCA hardware purchasing round 1 (Summer 2017)
+
+### [Metlino](Metlino) includes 
+- PCB_Metlino, qty 1
+- PCB_MCH_mordovia, qty 1
+
+
+### [Sayma](Sayma) includes
+- PCB_Sayma_AMC, qty 1
+- PCB_Sayma_RTM, qty 1
+
+### Sayma optional components
+- low phase noise [clock mezzanine](ClockMezzanines)
+- RTM backplane clock distribution module [Baikal](Baikal)
+- [Allaki](SaymaAFE) analog front end
+- [Nanoga](SaymaAFE) analog front end
+
+|  | ARL | 
+----------|-----|
+[Metlino](Metlino) | 2 |
+[Sayma](Sayma) | 4 |
+[clock mezzanine](ClockMezzanines) | 4 |
+[Allaki](SaymaAFE) | 12 |
+[Nanoga](SaymaAFE) | 2 |
