@@ -6,8 +6,8 @@
 
 |No  | Board name    | Board description | Board status/activity |  Execution date  | Next activity |
 | ---| ------------- | ------------      | --------------        | --------------   | --------------|
-| 1. | Sayma AMC | AMC module with Kintex US FPGA, FMC, RTM and 2 SFPs | PSI verification |   April 2017 | proto production |
-| 2. | Sayma RTM | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| routing done, SI verification |  April 2017 | proto production |
+| 1. | Sayma AMC | AMC module with Kintex US FPGA, FMC, RTM and 2 SFPs | PSI verification |   May 2017 | testing|
+| 2. | Sayma RTM | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| routing done, SI verification |  May 2017 | testing |
 | 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA| Schematics done, placement done, routing started |  April 2017 | review |
 | 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| funding in preparation |   | review |
 | 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | proto delivered | April 2017 | tests |
@@ -26,4 +26,4 @@
 | 18. | PCB_mezzanine_ clock | clock module for Sayma RTM | not started | ?? | review |
 | 19. | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | March 2017 | tests |
 | 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | proto delivered | March 2017 | tests |
-| 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | founded | June 2017 | tests |
+| 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | fuunded | April 2017 | schematic review|
