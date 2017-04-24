@@ -7,7 +7,7 @@ R1) First production round (v1.0). Summer 2017.
 R2) Second production round. Maybe Winter 2017. 
 
 
-"Likely" quantities for the various orders. Edit this wiki page to indicate your intentions. Note that to edit this page you need a github account and to join the sinara github project.
+Below are quantities for the various production rounds. Edit this wiki page to indicate your intentions. Note that to edit this page you need a github account and to join the sinara github project.
 
 # R1 Quantities
 
@@ -39,27 +39,28 @@ R2) Second production round. Maybe Winter 2017.
 [RJ45](EEM_RJ45_LVDS)               |           |          | 4      | 2   | 2    |
 [Berdenish I2C](Berdenish)          |           |          |        |     |      |
 [Sary SPI](Sary)                    |           |          |        |     |      |
-[RFPA](RFPA)                        |           |          |        |     | 1    |
+[RFPA](RFPA)                        |           |          |        | 1   |     |
 
 # R0 Quantities
 - "Closed" indicates date R0 order took place
 
 |                                  | Closed | OptIClock | Freiburg | Oxford | ARL | NIST |
 |----------------------------------|--------|-----------|----------|--------|-----|------|
-[Kasli](Kasli)                     |        | 2         | 1        |        | 2   |      |
-[Metlino](Metlino)                 |        |           |          |        | 2   |      |
-[Sayma](Sayma)                     | 2/2017 |           |          |        | 4   |      |
-[clock mezzanine](ClockMezzanines) |        |           |          |        | 4   |      |
-[Baikal](Baikal)                   | 2/2017 |           |          |        | 1   |      |
-[Allaki AFE](SaymaAFE)             |        |           |          |        | 8   |      |
-[VHDCI](VHDCICarrier)              | 2/2017 |           |          | 2      | 2   | 1    |
-[Urukul DDS](Urukul)               |        | 2         | 1-2      |        |     |      |
+[Kasli](Kasli)                     |        |           |          |        |     |      |
+[Metlino](Metlino)                 |        |           |          |        |     |      |
+[Sayma](Sayma)                     | 2/2017 |           |          |        |     |      |
+PCB_MCH_ mordovia                  | 2/2017 |           |          |        |     |      |
+[clock mezzanine](ClockMezzanines) |        |           |          |        |     |      |
+[Baikal](Baikal)                   | 2/2017 |           |          |        |     |      |
+[Allaki AFE](SaymaAFE)             |        |           |          |        |     |      | 
+[VHDCI](VHDCICarrier)              | 2/2017 |           |          |        |     |      |
+[Urukul DDS](Urukul)               |        |           |          |        |     |      |
 [Mirny VCO](Mirny)                 |        |           |          |        |     |      |
-[Novogorny DAC](Novogorny)         |        |           |          | 2      | 2   | 1    |
-[Zotino ADC](Zotino)               |        | 2         | 1        | 8      | 4   | 1    |
-[BNC](EEM_BNC)                     | 2/2017 | 4         |          | 8      | 6   |      |
-[SMA](EEM_SMA)                     | 2/2017 |           | 1        |        | 6   | 3    |
-[RJ45](EEM_RJ45_LVDS)              | 2/2017 |           |          | 4      | 2   | 2    |
+[Novogorny DAC](Novogorny)         |        |           |          |        |     |      |
+[Zotino ADC](Zotino)               |        |           |          |        |     |      |
+[BNC](EEM_BNC)                     | 2/2017 |           |          |        |     |      |
+[SMA](EEM_SMA)                     |        |           |          |        |     |      |
+[RJ45](EEM_RJ45_LVDS)              | 2/2017 |           |          |        |     |      |
 [Berdenish I2C](Berdenish)         |        |           |          |        |     |      |
 [Sary SPI](Sary)                   |        |           |          |        |     |      |
-[RFPA](RFPA)                       |        |           |          |        |     | 1    |
+[RFPA](RFPA)                       |        |           |          |        |     |      |
