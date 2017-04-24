@@ -1,42 +1,65 @@
-Anyone is free to order the boards. We are currently arranging a joint hardware manufacturing/purchasing round for sometime soon (see below). In the long run, we intend to find a commercial partner to manufacture and supply the hardware more conveniently.
+Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. To improve the economics of fabrication we are planning joint manufacturing/purchasing round soon. In the long run, we intend to find a commercial partner to manufacture and supply the hardware more conveniently.
 
-## Kasli + extension module purchasing round 1 (Spring 2017)
+R0) prototype production round -- depending on PCB it may be too late to participate
 
-"Likely" quantities for the first batch of hardware. Please feel free to edit this wiki page and indicate current predictions.
+R1) First production round (v1.0). Summer 2017. 
 
-|  | [VHDCI](VHDCICarrier) | [Kasli](Kasli) | [Urukul DDS](Urukul) | [Mirny VCO](Mirny) | [Novogorny DAC](Novogorny) | [Zotino ADC](Zotino) | [BNC](EEM_BNC) | [SMA](EEM_SMA) | [RJ45](EEM_RJ45_LVDS) | [Berdenish I2C](Berdenish) | [Sary SPI](Sary) | [RFPA](RFPA) |
-----------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|----
-OptIClock |     | 2   | 2   |     |     | 2   | 4   |     |     |     |     |
-Freiburg  |     | 1   | 1-2 |     |     | 1   |     | 1   |     |     |     |
-Oxford    | 2   |     |     |     | 2   | 8   | 8   |     | 4   |     |     | 
-jbqubit   | 2   | 2   |     |     | 2   | 8   | 8   |     | 2   |     |     | 1
-NIST      | 1   |     |     |     | 1   | 1   |     | 3   | 2   |     |     |
-
-<!-- Row template:
-          |       |       |     |     |     |     |      |     |     |     |    |
--->
-
-## microTCA hardware purchasing round 1 (Summer 2017)
-
-### [Metlino](Metlino) includes 
-- PCB_Metlino, qty 1
-- PCB_MCH_mordovia, qty 1
+R2) Second production round. Maybe Winter 2017. 
 
 
-### [Sayma](Sayma) includes
-- PCB_Sayma_AMC, qty 1
-- PCB_Sayma_RTM, qty 1
+"Likely" quantities for the various orders. Edit this wiki page to indicate your intentions. Note that to edit this page you need a github account and to join the sinara github project.
 
-### Sayma optional components
-- low phase noise [clock mezzanine](ClockMezzanines)
-- RTM backplane clock distribution module [Baikal](Baikal)
-- [Allaki](SaymaAFE) analog front end
-- [Nanoga](SaymaAFE) analog front end
+# R1 Quantities
 
-|  | ARL | 
-----------|-----|
-[Metlino](Metlino) | 2 |
-[Sayma](Sayma) | 4 |
-[clock mezzanine](ClockMezzanines) | 4 |
-[Allaki](SaymaAFE) | 12 |
-[Nanoga](SaymaAFE) | 2 |
+## ARTIQ Master
+|                  | OptIClock | Freiburg | Oxford | ARL | NIST |
+|------------------|-----------|----------|--------|-----|------|
+[Kasli](Kasli)     | 2         | 1        |        | 2   |      |
+[Metlino](Metlino) |           |          |        | 2   |      |
+
+## Sayma
+|                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
+|-----------------------------------|-----------|----------|--------|-----|------|
+[Sayma](Sayma)                      |           |          |        | 4   |      |
+[clock mezzanine](ClockMezzanines)  |           |          |        | 4   |      |
+[Baikal](Baikal)                    |           |          |        | 1   |      |
+[Allaki AFE](SaymaAFE)              |           |          |        | 8   |      |
+
+
+## Eurocard Extension Modules (EEMs) and Accessories
+|                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
+|-----------------------------------|-----------|----------|--------|-----|------|
+[VHDCI](VHDCICarrier)               |           |          | 2      | 2   | 1    |
+[Urukul DDS](Urukul)                | 2         | 1-2      |        |     |      |
+[Mirny VCO](Mirny)                  |           |          |        |     |      |
+[Novogorny DAC](Novogorny)          |           |          | 2      | 2   | 1    |
+[Zotino ADC](Zotino)                | 2         | 1        | 8      | 4   | 1    |
+[BNC](EEM_BNC)                      | 4         |          | 8      | 6   |      |
+[SMA](EEM_SMA)                      |           | 1        |        | 6   | 3    |
+[RJ45](EEM_RJ45_LVDS)               |           |          | 4      | 2   | 2    |
+[Berdenish I2C](Berdenish)          |           |          |        |     |      |
+[Sary SPI](Sary)                    |           |          |        |     |      |
+[RFPA](RFPA)                        |           |          |        |     | 1    |
+
+# R0 Quantities
+- "Closed" indicates date R0 order took place
+
+|                                  | Closed | OptIClock | Freiburg | Oxford | ARL | NIST |
+|----------------------------------|--------|-----------|----------|--------|-----|------|
+[Kasli](Kasli)                     |        | 2         | 1        |        | 2   |      |
+[Metlino](Metlino)                 |        |           |          |        | 2   |      |
+[Sayma](Sayma)                     | 2/2017 |           |          |        | 4   |      |
+[clock mezzanine](ClockMezzanines) |        |           |          |        | 4   |      |
+[Baikal](Baikal)                   | 2/2017 |           |          |        | 1   |      |
+[Allaki AFE](SaymaAFE)             |        |           |          |        | 8   |      |
+[VHDCI](VHDCICarrier)              | 2/2017 |           |          | 2      | 2   | 1    |
+[Urukul DDS](Urukul)               |        | 2         | 1-2      |        |     |      |
+[Mirny VCO](Mirny)                 |        |           |          |        |     |      |
+[Novogorny DAC](Novogorny)         |        |           |          | 2      | 2   | 1    |
+[Zotino ADC](Zotino)               |        | 2         | 1        | 8      | 4   | 1    |
+[BNC](EEM_BNC)                     | 2/2017 | 4         |          | 8      | 6   |      |
+[SMA](EEM_SMA)                     | 2/2017 |           | 1        |        | 6   | 3    |
+[RJ45](EEM_RJ45_LVDS)              | 2/2017 |           |          | 4      | 2   | 2    |
+[Berdenish I2C](Berdenish)         |        |           |          |        |     |      |
+[Sary SPI](Sary)                   |        |           |          |        |     |      |
+[RFPA](RFPA)                       |        |           |          |        |     | 1    |
