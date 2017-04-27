@@ -16,6 +16,7 @@ Brief specification:
 - dimensions: width 10U, length = RTM+AMC, heigth: tbd
 - supply: 12V external with DIN jack, there are plenty of suitable COTS AC/DC supplies
 - Power switch
+
 Interfaces:
 - 4 SFPs for fat pipe and 2 SFPs for Port0 and Port 1.
 - 2x RJ45 would be either RS232 ( routed to LVDS signals) or LVDS. They are mutually exclusive so using resistor placement variant we can have one or another.
