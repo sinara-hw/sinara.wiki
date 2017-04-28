@@ -17,7 +17,7 @@
 | 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | proto delivered | March 2017 | tests |
 | 10. | PCB_3U_ADC |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | Funded | April 2017 | layout |
 | 11. | PCB_3U_DDS | 3U extension module for Kasli/VHDCI breakout with single channel 1 GS/s DDS |   funding in preparation |  | review |
-| 12. | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch |  funding in preparation |  | review |
+| 12. | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch |  |  | review |
 | 13. | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | proto delivered | March 2017 | tests |
 | 14. | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics 80% done | ?? | review |
 | 15. | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | March 2017 | delivery |
