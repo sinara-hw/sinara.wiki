@@ -1,6 +1,7 @@
 # Sary SPI hub
 
 Sary is an SPI hub extension.
+Status: idea. not funded.
 
 ## Specification
 
