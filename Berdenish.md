@@ -1,6 +1,7 @@
 # Berdenish I2C hub
 
 Berendish is a multi-channel I2C hub extension.
+Status: idea. not funded.
 
 ## Specification
 
