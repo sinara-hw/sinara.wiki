@@ -2,6 +2,8 @@
 
 Mirny is a low-cost PLL/VCO-based microwave frequency synthesiser, designed for non-critical applications such as driving AOMs/EOMs.
 
+Status: idea. not funded.
+
 ## Specification
 
 * Four channels per board if possible, two otherwise.
