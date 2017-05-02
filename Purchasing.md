@@ -32,8 +32,8 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 [VHDCI](VHDCICarrier)               |           |          | 2      | 2   | 1    |
 [Urukul DDS](Urukul)                | 2         | 1-2      |        |     |      |
 [Mirny VCO](Mirny)                  |           |          |        |     |      |
-[Novogorny DAC](Novogorny)          |           |          | 2      | 2   | 1    |
-[Zotino ADC](Zotino)                | 2         | 1        | 8      | 4   | 1    |
+[Novogorny ADC](Novogorny)          |           |          | 2      | 2   | 1    |
+[Zotino DAC](Zotino)                | 2         | 1        | 8      | 4   | 1    |
 [BNC](EEM_BNC)                      | 4         |          | 8      | 6   |      |
 [SMA](EEM_SMA)                      |           | 1        |        | 6   | 3    |
 [RJ45](EEM_RJ45_LVDS)               |           |          | 4      | 2   | 2    |
