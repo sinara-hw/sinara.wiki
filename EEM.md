@@ -20,7 +20,7 @@ System mockups:
 | Function | Comment    | Pin(s) |
 | -------- | ---------- | ------ |
 | GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 |
-| +12V     | 100mA max  | 28, 29 |
+| +12V     | 500mA max  | 28, 29 |
 | +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 |
 | I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) |
 | LDVS_0    | LVDS, bi-directional | 2 (P), 3 (N) |
