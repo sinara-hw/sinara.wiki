@@ -57,3 +57,9 @@ Mechanical:
   * Kasli and a bunch of EEMs in a 3Ux19" Sub-Rack. Power supply in the back.
   * Kasli and a one (or a few) EEMs in some small enclosure. DIstributed over
     the lab, small external wall-wart power supply.
+
+Screening:
+* TBD
+
+Thermal:
+* Should be able to operate without forced air or an on-board fan, i.e. rack convection should be sufficient.
