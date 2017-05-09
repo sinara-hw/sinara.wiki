@@ -10,9 +10,9 @@
 | 2. | Sayma RTM | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| proto production |  May 2017 | testing |
 | 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA|  routing  |  May 2017 | review |
 | 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| schematics done, funding in preparation | May 2017  | review |
-| 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | tested | May 2017 | thermal tests |
+| 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | tested [#187](https://github.com/m-labs/sinara/issues/187) | May 2017 | thermal tests |
 | 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | Schematics & layout done | May 2017 | proto production |
-| 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  tested | March 2017 | thermal tests |
+| 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  tested [#187](https://github.com/m-labs/sinara/issues/187) | March 2017 | thermal tests |
 | 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | Schematics & layout done | May2017 | review |
 | 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | proto delivered | March 2017 | tests |
 | 10. | PCB_3U_ADC |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | Schematics & layout done | May 2017 | proto production |
