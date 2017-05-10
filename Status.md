@@ -22,8 +22,8 @@
 | 14. | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done | May 2017 | review |
 | 15. | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | March 2017 | delivery |
 | 16. | PCB_mezzanine_ analog_allaki | AFE for Sayma RTM | schematics and layout done | May2017 | review|
-| 17. | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | March 2017 | tests |
+| 17. | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | May 2017 | tests |
 | 18. | PCB_mezzanine_ clock | clock module for Sayma RTM | not started | ?? | review |
-| 19. | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | March 2017 | tests |
-| 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | proto delivered | March 2017 | tests |
+| 19. | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | May 2017 | tests |
+| 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | proto delivered | May 2017 | tests |
 | 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | schematics done, firmware development | May 2017 | layout|
