@@ -24,6 +24,7 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 [clock mezzanine](ClockMezzanines)  |           |          |    5   | 4   |      |
 [Baikal](Baikal)                    |           |          |    3   | 1   |      |
 [Allaki AFE](SaymaAFE)              |           |          |    56  | 8   |      |
+[Nanoga](SaymaAFE)                  |           |          |     5  |     |      |
 
 
 ## Eurocard Extension Modules (EEMs) and Accessories
