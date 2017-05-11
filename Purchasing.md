@@ -30,17 +30,17 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 ## Eurocard Extension Modules (EEMs) and Accessories
 |                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
 |-----------------------------------|-----------|----------|--------|-----|------|
-[VHDCI](VHDCICarrier)               |           |          | 2      | 2   | 1    |
+[VHDCI](VHDCICarrier)               |           |          | 5      | 2   | 1    |
 [Urukul DDS](Urukul)                | 2         | 1-2      |        |     |      |
 [Mirny VCO](Mirny)                  |           |          |        |     |      |
-[Novogorny ADC](Novogorny)          |           |          | 2      | 2   | 1    |
-[Zotino DAC](Zotino)                | 2         | 1        | 8      | 4   | 1    |
-[BNC](EEM_BNC)                      | 4         |          | 8      | 6   |      |
+[Novogorny ADC](Novogorny)          |           |          | 5      | 2   | 1    |
+[Zotino DAC](Zotino)                | 2         | 1        | 10     | 4   | 1    |
+[BNC](EEM_BNC)                      | 4         |          | 15     | 6   |      |
 [SMA](EEM_SMA)                      |           | 1        |        | 6   | 3    |
-[RJ45](EEM_RJ45_LVDS)               |           |          | 4      | 2   | 2    |
+[RJ45](EEM_RJ45_LVDS)               |           |          | 6      | 2   | 2    |
 [Berdenish I2C](Berdenish)          |           |          |        |     |      |
 [Sary SPI](Sary)                    |           |          |        |     |      |
-[RFPA](RFPA)                        |           |          |        | 1   |     |
+[RFPA](RFPA)                        |           |          |  15    | 1   |      |
 
 # R0 Quantities
 - "Closed" indicates date R0 order took place
