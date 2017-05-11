@@ -14,16 +14,16 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 ## ARTIQ Master
 |                  | OptIClock | Freiburg | Oxford | ARL | NIST |
 |------------------|-----------|----------|--------|-----|------|
-[Kasli](Kasli)     | 2         | 1        |        | 2   |      |
-[Metlino](Metlino) |           |          |        | 2   |      |
+[Kasli](Kasli)     | 2         | 1        |   5    | 2   |      |
+[Metlino](Metlino) |           |          |   3    | 2   |      |
 
 ## Sayma
 |                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
 |-----------------------------------|-----------|----------|--------|-----|------|
-[Sayma](Sayma)                      |           |          |        | 4   |      |
-[clock mezzanine](ClockMezzanines)  |           |          |        | 4   |      |
-[Baikal](Baikal)                    |           |          |        | 1   |      |
-[Allaki AFE](SaymaAFE)              |           |          |        | 8   |      |
+[Sayma](Sayma)                      |           |          |   14   | 4   |      |
+[clock mezzanine](ClockMezzanines)  |           |          |    5   | 4   |      |
+[Baikal](Baikal)                    |           |          |    3   | 1   |      |
+[Allaki AFE](SaymaAFE)              |           |          |    56  | 8   |      |
 
 
 ## Eurocard Extension Modules (EEMs) and Accessories
