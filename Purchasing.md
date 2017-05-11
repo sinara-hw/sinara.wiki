@@ -14,7 +14,7 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 ## ARTIQ Master
 |                  | OptIClock | Freiburg | Oxford | ARL | NIST |
 |------------------|-----------|----------|--------|-----|------|
-[Kasli](Kasli)     | 2         | 1        |   5    | 2   |      |
+[Kasli](Kasli)     | 2         | 1        |   6    | 2   |      |
 [Metlino](Metlino) |           |          |   3    | 2   |      |
 
 ## Sayma
