@@ -1,4 +1,3 @@
-- discussion about hardware status is tracked in Issue [#131](https://github.com/m-labs/sinara/issues/131)
 - v0.1: WUT packing list [#97](https://github.com/m-labs/sinara/issues/97)
 - v0.1: shopping list for labs testing hardware [#21](https://github.com/m-labs/sinara/issues/21)
 - discussion of distribution of v1.0 hardware [#14](https://github.com/m-labs/sinara/issues/14)
