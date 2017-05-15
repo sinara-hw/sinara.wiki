@@ -38,8 +38,8 @@ Sayma RTM
     * each Sayma has 2 AD9656 
 * **clock generation**: (summarized [here](SinaraClocking))
     * Sayma has several distinct clock domains
-        * DAC, JESD304B output clock
-        * ADC, JESD304B input clock
+        * DAC, JESB204B output clock
+        * ADC, JESD204B input clock
         * LO for analog mezzanines
     * These clocks may be generated using a low phase noise [Clock Mezzanine](ClockMezzanines) PCB. A single Clock Mezzanine can be shared by several Sayma in a uTCA crate using [Baikal] PCB and an RTM RF backplane. Alternately, each Sayma can have its own distinct Clock Mezzanine (local generation).
 * **clock distribution** 
