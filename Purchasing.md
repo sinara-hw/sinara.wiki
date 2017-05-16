@@ -31,7 +31,7 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 |                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
 |-----------------------------------|-----------|----------|--------|-----|------|
 [VHDCI](VHDCICarrier)               |           |          | 5      | 2   | 1    |
-[Urukul DDS](Urukul)                | 2         | 1-2      |        |     |      |
+[Urukul DDS](Urukul)                | 2         | 1-2      | 6      |     |      |
 [Novogorny ADC](Novogorny)          |           |          | 5      | 2   | 1    |
 [Zotino DAC](Zotino)                | 2         | 1        | 10     | 4   | 1    |
 [BNC](EEM_BNC)                      | 4         |          | 15     | 6   |      |
