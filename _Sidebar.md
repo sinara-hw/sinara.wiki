@@ -18,8 +18,9 @@
 [Misc uTCA hardware](uTCAMisc)  
 [Planned uTCA hardware](uTCAPlanned)  
 
-## EEMs
-Eurocard Extension Modules [EEM](EEM)
+## Eurocard Ecosystem
+
+[Overview](EEM)
 
 [Kasli Carrier](Kasli)  
 [VHDCI Carrier](VHDCICarrier)  
