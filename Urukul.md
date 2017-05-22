@@ -22,7 +22,7 @@ Initial thoughts, very much a WIP.
 
 - 1xKasli, connected to 1xNovogorny + 2xUrukul to give 8 channels from ?IDCs
 - For each DDS, we have a fixed number of "profiles", each with a user-programmed frequency, phase and amplitude. The amplitude is scaled by the servo output to generate a DDS ASF. Active profile for each channel is set via DRTIO. 4 profiles is more than enough.
-- DDSs operated in continuous update mode at ~1MSPS, constantly programmed with active profile. 
+- DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS
 - Synchronous reset via DRTIO allow synchronisation of DDS update cycle with global RTIO clock.
 - Precise timing resolution provided by RF switches (assume switches closed when switching active profile or updating the profile registers)
 - ADCs sampled at same rate as DDS updates.
