@@ -9,7 +9,9 @@ __[NIST Boulder](/nist-ionstorage)__
 - physicist, David Allcock, ,[dtcallcock](/dtcallcock)
 
 __UMD__
-- physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)
+- <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
+- physicist, Kristin Beck, beck.kristi ((at)) gmail, [k-beck](/k-beck)
+- physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)
 
 __ARL/UMD__
 - physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
