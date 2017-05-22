@@ -18,12 +18,11 @@
 [Misc uTCA hardware](uTCAMisc)  
 [Planned uTCA hardware](uTCAPlanned)  
 
-## Kasli and extensions
+## EEMs
+Eurocard Extension Modules [EEM](EEM)
 
-[Overview](EEM)
-
-[Kasli](Kasli)  
-[VHDCI carrier](VHDCICarrier)  
+[Kasli Carrier](Kasli)  
+[VHDCI Carrier](VHDCICarrier)  
 
 [BNC DIO breakout](EEM_BNC)  
 [SMA DIO breakout](EEM_SMA)  
