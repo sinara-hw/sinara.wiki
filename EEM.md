@@ -54,7 +54,9 @@ Then, we could plan to support the following extension types (bitstream compile 
   2. 4x TTL/SPI + 4x SERDES-TTL
   3. 4x TTL/SPI + 4x TTL/SPI
 
-Metlino would probably go with 8 EEM all 8x SERDES-TTL. Sayma may start with 4 EEM with 4x TTL/SPI + 4x SERDES-TTL each on the FMC-VHDCI to support e.g. Novogorny, Zotino, Mirni, and Urukut. Kasli may do 4 EEM with 8x SERDES-TTL and 4 EEM with 4x TTL/SPI + 4x SERDES-TTL.
+Metlino would probably go with 8 EEM all 8x SERDES-TTL. Sayma may start with 4 EEM with 4x TTL/SPI + 4x SERDES-TTL each on the FMC-VHDCI to support e.g. Novogorny, Zotino, Mirny, and Urukul. Kasli may do 4 EEM with 8x SERDES-TTL and 4 EEM with 4x TTL/SPI + 4x SERDES-TTL.
+
+A SPI Phy has the pin assignment: SCLK, MOSI, MISO, CS in that order.
 
 # Mechanical
 
