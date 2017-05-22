@@ -6,7 +6,7 @@ email addresses: (rj, sb) at m-labs.hk
 
 __[NIST Boulder](/nist-ionstorage)__
 - physicist, Daniel Slichter, dslichter ((at)) gmail.com, [dhslichter](/dhslichter)
-- physicist, David Allcock, ,[dtcallcock](/dtcallcock)
+- physicist, David Allcock, [dtcallcock](/dtcallcock)
 
 __UMD__
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
