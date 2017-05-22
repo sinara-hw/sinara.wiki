@@ -10,7 +10,7 @@ __[NIST Boulder](/nist-ionstorage)__
 
 __UMD__
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
-- physicist, Kristin Beck, beck.kristi ((at)) gmail, [k-beck](/k-beck)
+- physicist, Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)
 - physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)
 
 __ARL/UMD__
