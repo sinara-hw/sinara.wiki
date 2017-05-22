@@ -34,10 +34,10 @@ Pin header:
 | +12V     | 500mA max  | 28, 29 |
 | +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 |
 | I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) |
-| LDVS_0    | LVDS, bi-directional | 2 (P), 3 (N) |
-| LDVS_1    | LVDS, bi-directional | 5 (P), 6 (N) |
-| LDVS_2    | LVDS, bi-directional | 8 (P), 9 (N) |
-| LDVS_3    | LVDS, bi-directional | 11 (P), 12 (N) |
+| LDVS_0    | LVDS, bi-directional (SCLK) | 2 (P), 3 (N) |
+| LDVS_1    | LVDS, bi-directional (MOSI) | 5 (P), 6 (N) |
+| LDVS_2    | LVDS, bi-directional (MISO) | 8 (P), 9 (N) |
+| LDVS_3    | LVDS, bi-directional (CS) | 11 (P), 12 (N) |
 | LDVS_4    | LVDS, bi-directional | 14 (P), 15 (N) |
 | LDVS_5    | LVDS, bi-directional | 17 (P), 18 (N) |
 | LDVS_6    | LVDS, bi-directional | 20 (P), 21 (N) |
