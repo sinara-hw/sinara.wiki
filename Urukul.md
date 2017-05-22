@@ -14,4 +14,4 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 
 This will have deterministic phase control in the sense that phase jumps are well defined and deterministic.
 
-There may be two non-deterministic features (if we can't get something like [this](https://ez.analog.com/docs/DOC-14472) to work): (a) ahe absolute phase and (b) the absolute timing of phase/frequency jumps (both w.r.t. to the reference clock/RTIO time/other DDS channels) will non-deterministic accross power cycles. For the AD9912 there are four different possible values.
+There may be two non-deterministic features (if we can't get something like [this](https://ez.analog.com/docs/DOC-14472) to work): (a) the absolute phase and (b) the absolute timing of phase/frequency jumps (both w.r.t. to the reference clock/RTIO TSC/other DDS channels) will non-deterministic across power cycles. For the AD9912 there are four different possible values.
