@@ -10,6 +10,65 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 * As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
 
+### DDS requirements
+
+* optIclock: 48 bit FTW, >= 400 MHz, desirable: 1 GHz, ASF: AD9912, AD9956,
+  AD9914
+* Oxford: 32 bit FTW, >= 1 GHz, ASF: AD9910, AD9914
+
+## IDC usage
+
+### (a) Compact case for optIclock
+
+* CLK
+* MOSI
+* MISO
+* CS0
+* CS1
+* CS2
+* IO_UPDATE (all DDS)
+* RESET (gated by the DDS CS)
+
+CS decoder:
+
+0. None
+1. ATT0123 daisy
+2. RF switch SR
+3. all DDS
+4. DDS0
+5. DDS1
+6. DDS2
+7. DDS3
+
+Optional second IDC for high-resolution RF switch control
+
+* some **defined state** when no IDC is plugged in
+* XOR with the RF switch shift register outputs control the RF switches
+
+### (b) Wide bandwidth case for Oxford
+
+* CLK
+* MOSI0
+* MISO
+* CS_DDS (all DDS)
+* CS_ATT (all ATT)
+* MOSI1
+* MOSI2
+* MOSI3
+
+The four attenuators ATT_S_IN and four DDS SDI are connected to the four MOSI
+lines.
+All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and has high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode and not reading.
+
+Second (mandatory) IDC for switches and attenuators:
+
+* IO_UPDATE (all DDS)
+* SW0
+* SW1
+* SW2
+* SW3
+* RESET (per DDS, gated by SW0)
+
 ## Phase control
 
 This will have deterministic phase control in the sense that phase jumps are well defined and deterministic.
