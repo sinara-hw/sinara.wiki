@@ -27,13 +27,13 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 * CS1
 * CS2
 * IO_UPDATE (all DDS)
-* RESET (gated by the DDS CS)
+* RESET (per DDS gated by the DDS CS, for SYNC clock divider reset)
 
 CS decoder:
 
 0. None
-1. ATT0123 daisy
 2. RF switch SR
+1. ATT0123 daisy chain
 3. all DDS
 4. DDS0
 5. DDS1
@@ -47,27 +47,31 @@ Optional second IDC for high-resolution RF switch control
 
 ### (b) Wide bandwidth case for Oxford
 
+First Quad SPI SPI with two CS:
+
 * CLK
 * MOSI0
 * MISO
 * CS_DDS (all DDS)
-* CS_ATT (all ATT)
 * MOSI1
 * MOSI2
 * MOSI3
-
-The four attenuators ATT_S_IN and four DDS SDI are connected to the four MOSI
-lines.
-All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and has high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode and not reading.
-
-Second (mandatory) IDC for switches and attenuators:
-
 * IO_UPDATE (all DDS)
+
+The four DDS SDI are connected to the four MOSI lines.
+All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and has high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading.
+
+Second (mandatory) SPI+TTL IDC for switches and attenuators:
+
+* CLK
+* MOSI
+* RESET (per DDS, gated by SW0-3 for SYNC clock divider reset)
+* CS_ATT (daisy chain of all attenuators)
 * SW0
 * SW1
 * SW2
 * SW3
-* RESET (per DDS, gated by SW0)
+
 
 ## Phase control
 
