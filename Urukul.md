@@ -21,7 +21,8 @@ There may be two non-deterministic features (if we can't get something like [thi
 Initial thoughts, very much a WIP.
 
 - 1xKasli, connected to 1xNovogorny + 2xUrukul to give 8 channels from ?IDCs
-- For each DDS, we have a fixed number of "profiles" -- collections of registers on Kasli --, each with a user-programmed frequency, phase and amplitude. The amplitude is scaled by the servo output to generate a DDS ASF. Active profile for each channel is set via DRTIO. 4 profiles is more than enough.
+- For each DDS, we have a fixed number (4 is plenty) of "profiles" -- collections of registers on Kasli --, each with a user-programmed frequency, phase and amplitude. 
+- Active profile for each channel is set via DRTIO. 
 - DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW/ASF/POW in gateware and round-robbing streaming them to the DDS.
 - DDS updates occur at deterministic times, but do not all need to occur at the same time. 
 - Synchronous reset via DRTIO allow synchronisation of DDS update cycle with global RTIO clock.
