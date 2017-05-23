@@ -16,6 +16,10 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
   AD9914
 * Oxford: 32 bit FTW, >= 1 GHz, ASF: AD9910, AD9914
 
+* The AD9914 is pricey and a power hungry beast. In power down mode is uses as
+  much as the AD9956 in full power mode. But it does have > 2 GHz, ASF and 48
+  bit FTW...
+
 ## IDC usage
 
 ### (a) Compact case for optIclock
