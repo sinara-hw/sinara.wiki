@@ -142,3 +142,8 @@ Initial thoughts, very much a WIP.
 - One messy issue: the attenuators and PGIAs share SPI buses with the DDSs/ADCs. Have an override mode for that, which raises an error if any rf switch is open?
 - RTIO readback of current ADC values, DDS ASFs. Not part of the basic servo proposal: when input DMA lands, use this to implement "scope" functionality for tuning gians.
 - Moninj support?
+
+Questions:
+
+- Should we support POW, or can we ditch it to increase the update speed?
+- Should we do FTW + ASF updates in a single transaction (IO_UPDATE), or have an IO_UPDATE for each (gap between IO_UPDATES set by FTW write time as ASF is shorter)? The latter allows a faster servo time (as the servo only updates the ASF), but makes changing profiles (requires FTW + ASF reprogramming) slightly slower.
