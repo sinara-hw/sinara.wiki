@@ -78,6 +78,8 @@ The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to 
 
 #### IDC1
 
+SPI bus provides daisy-chained control of the attenuators, and individual LVDS lines controlling the RF switches.
+
 * CLK
 * MOSI
 * RESET (per DDS, gated by SW0-3 for SYNC clock divider reset)
@@ -116,3 +118,5 @@ Initial thoughts, very much a WIP.
 - Servo for active channel enabled when the RF switch is open. Fixed (?) delay between switch opening and servo activating to allow for photodiode settling etc.
 - No modulation/demodulation or auto-lock (assuming this is for intensity servos, rather than cavity locks etc)
 - One messy issue: the attenuators and PGIAs share SPI buses with the DDSs/ADCs. Have an override mode for that, which raises an error if any rf switch is open?
+- RTIO readback of current ADC values, DDS ASFs. Not part of the basic servo proposal: when input DMA lands, use this to implement "scope" functionality for tuning gians.
+- Moninj support?
