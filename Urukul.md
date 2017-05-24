@@ -137,7 +137,7 @@ There may be two non-deterministic features (if we can't get something like [thi
 
 Initial thoughts, very much a WIP.
 
-- Kasli, connected to Novogorny and Urukul to provide as many RF channels as possible, given the IDCs (inc backplane) and FPGA resources available. Any unused IDCs should be configured in a sensible arrangement of our "standard" configurations (SPI/SERDES).
+- Kasli connected to Novogorny and Urukul to provide as many RF channels as possible given the IDCs (inc backplane) and FPGA resources available. Any unused IDCs should be configured in a sensible arrangement of our "standard" configurations (SPI/TTL or SERDES).
 - For each DDS, we have a fixed number (4 is plenty) of "profiles" on Kasli each with a user-programmed frequency, phase and amplitude as well as individual filter gains, set points and accumulators. 
 - Active profile for each channel is set via DRTIO.
 - DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW/ASF/POW in gateware and round-robbing streaming them to the DDSs.
