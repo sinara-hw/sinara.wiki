@@ -9,6 +9,8 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 * External SMA reference frequency input.
 * As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
+* FP leds: the four RF switches' positions; four further LEDs controlled by the other four lines from that 8 bit shift register; overtemperature/power good.
+
 
 ### DDS requirements
 
