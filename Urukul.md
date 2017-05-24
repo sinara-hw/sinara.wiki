@@ -52,7 +52,7 @@ CS decoder:
 
 #### IDC1 (optional)
 
-Provides high timing resolution control of the RF switches, overriding the SPI control provided by IDC0.
+1 LVDS line per RF switch, overriding the SPI control provided by IDC0.
 
 * some **defined state** when no IDC is plugged in
 * XOR with the RF switch shift register outputs control the RF switches
