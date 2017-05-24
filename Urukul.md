@@ -28,7 +28,7 @@ Operates from 1 - 2 IDCs using standard Kasli gateware, with all DDSs sharing a 
 
 #### IDC0:
 
-Single SPI bus providing control of all 4 DDSs, attenuators and RF switches.
+Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and RF switches (shift register).
 
 * CLK
 * MOSI
