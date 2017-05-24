@@ -14,7 +14,7 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 
 * optIclock: 48 bit FTW, >= 400 MHz, desirable: 1 GHz, ASF: AD9912, AD9956,
   AD9914
-* Oxford: 32 bit FTW, >= 1 GHz, ASF: AD9910, AD9914
+* Oxford: 32 bit FTW, >= 1 GHz, ASF: AD9912, AD9910, AD9914
 
 * The AD9914 is pricey and a power hungry beast. In power down mode is uses as
   much as the AD9956 in full power mode. But it does have > 2 GHz, ASF and 48
@@ -54,10 +54,10 @@ CS decoder:
 
 #### IDC1 (optional)
 
-1 LVDS line per RF switch, overriding the SPI control provided by IDC0.
+One LVDS line per RF switch, overriding the SPI control provided by IDC0.
 
 * some **defined state** when no IDC is plugged in
-* XOR with the RF switch shift register outputs control the RF switches
+* XORs with the RF switch shift register outputs control the RF switches
 
 ### (b) Wide bandwidth case for Oxford
 
@@ -101,19 +101,20 @@ There may be two non-deterministic features (if we can't get something like [thi
 
 Initial thoughts, very much a WIP.
 
-- 1xKasli, connected to 1xNovogorny + 2xUrukul to give 8 channels from ?IDCs
+- 1xKasli, connected to 1xNovogorny + 2xUrukul to give 8 channels from 5 IDCs
 - For each DDS, we have a fixed number (4 is plenty) of "profiles" on Kasli each with a user-programmed frequency, phase and amplitude as well as individual filter gains, set points and accumulators. 
-- Active profile for each channel is set via DRTIO. 
-- DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW/ASF/POW in gateware and round-robbing streaming them to the DDS.
+- Active profile for each channel is set via DRTIO.
+- DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW/ASF/POW in gateware and round-robbing streaming them to the DDSs.
 - DDS updates occur at deterministic times, but do not all need to occur at the same time. 
 - Synchronous reset via DRTIO allow synchronisation of DDS update cycle with global RTIO clock.
 - Precise timing resolution provided by RF switches (assume switches closed when switching active profile or updating the profile registers)
 - ADCs sampled at same rate as DDS updates.
 - **?** Throttling the ADC sampling to the DDS updates. ADC sequencer settings for that. Achievable update rate in that case. ADC clock from DRTIO?
 - **?** Deterministic ADC-sample to DDS-update delay, i.e. deterministic input-to-output delay, to what accuracy
-- Tie the IIRs (filters, PI controllers) to the ADC inputs, then potentially route their to DDS amplitudes. If the crossbar fabric from IIRs to DDS is to costly do fixed routing, with fixed EEM-IDC combinations.
+- Tie the IIRs (filters, PI controllers) to the ADC inputs, then route their outputs to DDS amplitudes. If the crossbar fabric for the routing from IIRs to DDS is to costly then do fixed routing, with fixed EEM-IDC combinations.
 - PI loop-filter (first order IIR) used to steer the programmed profile amplitude using ASF so that the ADC reaches the setpoint. Adjustable gains and set-points and individual accumulators (integrators) for each channel.
-- Individual accumulators + set point + filter coefficients (gains) for each profile.
+- The PI logic could be multi-cycle **and** time-shared for channels and profiles, exploiting the ~128 ratio of of PI logic clock (RTIO coarse) and sample clock per channel. Use BRAMS for coefficients, setpoints, and IIR state and a sequencer to drive everything.
+- Individual accumulators + set point + filter coefficients (gains) for each profile and channel.
 - Limited to ASF  [0, 1] -- no programmable limiters required, users can set the attenuators appropriately to do that. Some kind of "railed" indicator when limiters active.
 - Non-real time "railed" indicator that alerts the user when the limits are reached. 
 - Novogorny PGIA gain and attenuators not touched by servo
