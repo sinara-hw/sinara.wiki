@@ -1,15 +1,23 @@
 #  Urukul DDS extension
 
-Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
+Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
 ## Specification
 
 * Like [Mirny Microwave Synthesiser](Mirny) (VCO/PLL-based) but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
-* For sub-Hz frequency resolution and controlled phase steps (no absolute phase control)
+* For sub-Hz frequency resolution and controlled phase steps (absolute phase control is a goal but not a requirement)
 * External SMA reference frequency input.
-* As many channels as reasonably possible on a 100x160mm Eurocard (i.e. two channels probably)
+* As many channels as reasonably possible on a 100x160mm Eurocard
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
-* FP leds: the four RF switches' positions; four further LEDs controlled by the other four lines from that 8 bit shift register; overtemperature/power good.
+
+## Front panel
+
+* 4xSMA for the RF outputs
+* 1xSMA for the reference frequency input, up to 1 GHz.
+* LEDs, if there is space:
+  * the four RF switches' positions
+  * four further LEDs controlled by the remaining lines from that 8 bit shift register
+  * overtemperature/power good.
 
 
 ### DDS requirements
@@ -50,14 +58,14 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 * CS0
 * CS1
 * CS2
-* IO_UPDATE (all DDS)
 * RESET (per DDS gated by the DDS CS, for SYNC clock divider reset)
+* IO_UPDATE (all DDS)
 
 CS decoder:
 
 0. None
-2. RF switch SR
-1. ATT0123 daisy chain
+1. RF switch SR (4xRF switch, clock sel?, front panel LEDs)
+2. ATT0123 daisy chain
 3. all DDS
 4. DDS0
 5. DDS1
@@ -67,6 +75,15 @@ CS decoder:
 #### IDC1 (optional)
 
 One LVDS line per RF switch, overriding the SPI control provided by IDC0.
+
+* unused
+* unused
+* unused
+* unused
+* SW0
+* SW1
+* SW2
+* SW3
 
 * some **defined state** when no IDC is plugged in
 * XORs with the RF switch shift register outputs control the RF switches
