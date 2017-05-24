@@ -20,8 +20,6 @@ Carrier PCBs expose several IDC Electrical Interfaces (see below) that supply po
 - [Kasli Carrier](Kasli) can serve as a stand-alone ARTIQ Master that generates DRTIO signals
 - [VHDCI Carrier](VHDCICarrier) interfaces with Sayma or Metlino boards that generate DRTIO signals
 
-EEM Carriers require a +12 V supply; power barrel connector is 2.50 mm ID (0.098"), 5.50 mm OD (0.217") (p/n CUI PJ-102BH), positive potential on center conductor. 
-
 # EEM IDC Electrical Interface
 
 Extension modules connect to the Carrier via an IDC ribbon cable (2x15 100 mil). 
