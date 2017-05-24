@@ -17,8 +17,7 @@ Front panel connections:
 * I2C from each VHDCI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
 
 Rear connections:
-* Barrel connector for +12V power supply
-* Optional backplane connector (?TODO?)
+* EEM Carriers require a +12 V supply (60 W); power barrel connector is 2.50 mm ID (0.098"), 5.50 mm OD (0.217") (p/n CUI PJ-102BH), positive potential on center conductor. 
 
 Internal connections:
 * 8 IDC connectors for [EEM](https://github.com/m-labs/sinara/wiki/EEM)
