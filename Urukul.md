@@ -24,7 +24,7 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 
 ### (a) Compact case for optIclock
 
-Operates from 1 - 2 IDCs using standard Kasli gateware, with all DDSs sharing an SPI bus. The RF switches may be controlled either from this bus for single IDC operation, or from dedicated LVDS lines on the second IDC for best timing resolution.
+Operates from 1 - 2 IDCs using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single IDC operation, or from dedicated LVDS lines on the second IDC for best timing resolution.
 
 #### IDC0:
 
