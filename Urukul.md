@@ -59,7 +59,7 @@ CS decoder:
 
 ### (b) Wide bandwidth case for Oxford
 
-Requires 2 IDCs. Allows all DDSs to be programmed simultaneously for maximum update rate, and provides high timing resolution control of the RF switches.
+Requires 2 IDCs and custom gateware, such as the proposed servo (see below). Allows all DDSs to be programmed simultaneously via a quad SPI bus for maximum update rate, and provides high timing resolution control of the RF switches.
 
 #### IDC0
 
@@ -86,7 +86,6 @@ The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to 
 * SW1
 * SW2
 * SW3
-
 
 ## Phase control
 
