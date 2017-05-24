@@ -12,13 +12,23 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 
 ### DDS requirements
 
+![DDS chart](https://ez.analog.com/servlet/JiveServlet/showImage/102-2891-11-23504/Features+Chart+5.5.png)
+
+
 * optIclock: 48 bit FTW, >= 400 MHz, desirable: 1 GHz, ASF: AD9912, AD9956,
   AD9914
 * Oxford: 32 bit FTW, >= 1 GHz, ASF: AD9912, AD9910, AD9914
 
-* The AD9914 is pricey and a power hungry beast. In power down mode is uses as
-  much as the AD9956 in full power mode. But it does have > 2 GHz, ASF and 48
-  bit FTW...
+
+* The AD9912 does not have an ASF but a DAC full-scale current register that
+  supports 8-31 mA with 10 bit granularity, i.e. more than 10 dB. That's
+  sufficient as the rest of the dynamic range can be handled by the
+  digital attenuator.
+
+* The AD9914 is pricey and a power hungry beast (but with lots of features).
+  In power down mode is uses as much as the AD9956 in full power mode.
+  But it does have > 2 GHz, wide ASF and 48 bit FTW. It may be supported as
+  a population alternative on the back side of Urukul.
 
 ## IDC usage
 
@@ -62,6 +72,13 @@ One LVDS line per RF switch, overriding the SPI control provided by IDC0.
 ### (b) Wide bandwidth case for Oxford
 
 Requires 2 IDCs and custom gateware, such as the proposed servo (see below). Allows all DDSs to be programmed simultaneously via a quad SPI bus for maximum update rate, and provides high timing resolution control of the RF switches.
+
+This wiring could allow (with 12 EEM IDC slots, 8 on Kasli and 4 on the backplane) a 16 DDS channel setup:
+
+* 1 x Kasli
+* 2 x Novogorny
+* 4 x Urukul
+* 2 x other EEM, such as BNC or Zotino
 
 #### IDC0
 
