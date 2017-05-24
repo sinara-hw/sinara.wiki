@@ -24,6 +24,12 @@ Urukul is a low-cost 2 (?) channel DDS-based frequency synthesiser.
 
 ### (a) Compact case for optIclock
 
+Operates 1 - 2 IDCs using standard Kasli gateware. 
+
+#### IDC0:
+
+Single SPI bus providing control of all 4 DDSs, attenuators and RF switches.
+
 * CLK
 * MOSI
 * MISO
@@ -44,28 +50,33 @@ CS decoder:
 6. DDS2
 7. DDS3
 
-Optional second IDC for high-resolution RF switch control
+#### IDC1 (optional)
+
+Provides high timing resolution control of the RF switches, overriding the SPI control provided by IDC0.
 
 * some **defined state** when no IDC is plugged in
 * XOR with the RF switch shift register outputs control the RF switches
 
 ### (b) Wide bandwidth case for Oxford
 
-First Quad SPI SPI with two CS:
+Requires 2 IDCs. Allows all DDSs to be programmed simultaneously for maximum update rate, and provides high timing resolution control of the RF switches.
+
+#### IDC0
+
+Quad SPI bus providing control of all 4 DDSs.
 
 * CLK
 * MOSI0
-* MISO
+* MISO 
 * CS_DDS (all DDS)
 * MOSI1
 * MOSI2
 * MOSI3
 * IO_UPDATE (all DDS)
 
-The four DDS SDI are connected to the four MOSI lines.
-All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and has high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading.
+The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and has high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading.
 
-Second (mandatory) SPI+TTL IDC for switches and attenuators:
+#### IDC1
 
 * CLK
 * MOSI
