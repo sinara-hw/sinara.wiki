@@ -22,7 +22,7 @@ Carrier PCBs expose several IDC Electrical Interfaces (see below) that supply po
 
 # EEM IDC Electrical Interface
 
-Extension modules connect to the Carrier via an IDC ribbon cable (2x15 100 mil). 
+Extension modules connect to the Carrier via an IDC ribbon cable (2x15 100 mil). Cable pitch is 1.27mm, connector pitch is 2.54. 
 
 Pin header:
 
