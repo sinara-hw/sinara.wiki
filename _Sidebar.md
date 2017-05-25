@@ -5,9 +5,9 @@
 [Purchasing hardware](Purchasing)  
 [Team](Team)
 
-## MicroTCA hardware
+## MicroTCA Ecosystem
 
-[uTCA overview](uTCA)
+[Overview](uTCA)
 
 [_uTCA Chassis_](uTCA_Chassis)  
 [_Metlino_](Metlino): uTCA MCH  
