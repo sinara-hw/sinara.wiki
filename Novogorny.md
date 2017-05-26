@@ -3,7 +3,7 @@
 Multi-channel ADC, codenamed *Novogorny*. This is intended to be a medium-performance design, targeting slow feedback loops and data-logging applications. It will not aim for anything particularly ambitious in terms of noise/drift/speed/channel count; "cheap and simple" is the goal here.
 
 Draft specification below, based on the discussion at [#153](../issues/153):
-- **ADC**: LTC2335-16
+- **ADC**: [LTC2335-16](http://www.linear.com/docs/47653)
 - **Channel-count**: 8-channel 
 - **Connectors**: insulated BNCs, front panel layout based on 3U_BNC module
 - **Resolution**: 16-bit, with RMS noise and drift in a +-1K "typical lab environment" <~ a few LSB.
