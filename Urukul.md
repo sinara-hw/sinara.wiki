@@ -146,7 +146,7 @@ Initial thoughts, very much a WIP.
 - Precise timing resolution provided by RF switches (assume switches closed when switching active profile or updating the profile registers)
 - ADCs sampled at same rate as DDS updates.
 - **?** Throttling the ADC sampling to the DDS updates. ADC sequencer settings for that. Achievable update rate in that case. ADC clock from DRTIO?
-- **?** Deterministic ADC-sample to DDS-update delay, i.e. deterministic input-to-output delay, to what accuracy
+- Deterministic ADC-sample to DDS-update delay is **not** required. The ADC inputs have a 2-pole low-pass filter at 250kHz to remove high-frequency signals, so small levels of timing jitter will not be a problem. Oversampling is not a requirement of this design.
 - Tie the IIRs (filters, PI controllers) to the ADC inputs, then route their outputs to DDS amplitudes. If the crossbar fabric for the routing from IIRs to DDS is to costly then do fixed routing, with fixed EEM-IDC combinations.
 - PI loop-filter (first order IIR) used to steer the programmed profile amplitude using ASF so that the ADC reaches the setpoint. Adjustable gains and set-points and individual accumulators (integrators) for each channel.
 - The PI logic could be multi-cycle **and** time-shared for channels and profiles, exploiting the ~128 ratio of of PI logic clock (RTIO coarse) and sample clock per channel. Use BRAMS for coefficients, setpoints, and IIR state and a sequencer to drive everything.
