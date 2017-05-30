@@ -8,7 +8,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 * For sub-Hz frequency resolution and controlled phase steps (absolute phase control is a goal but not a requirement)
 * External SMA reference frequency input.
 * As many channels as reasonably possible on a 100x160mm Eurocard
-* DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
+* DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf), [AD9910](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf)
 
 ## Front panel
 
@@ -63,7 +63,7 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 
 CS decoder:
 
-0. None
+0. None, driven by CS0-2 pull downs
 1. RF switch SR (4xRF switch, clock sel?, front panel LEDs)
 2. ATT0123 daisy chain
 3. all DDS
@@ -74,19 +74,23 @@ CS decoder:
 
 #### IDC1 (optional)
 
-One LVDS line per RF switch, overriding the SPI control provided by IDC0.
-
-* unused
-* unused
-* unused
+* SYNC_OUT0 from DDS0
+* SYNC_CLK0 from DDS0
+* SYNC (SYNC_IN0-SYNC_IN3 delay matched and driven either from this IDC1 signal or from DDS0:SYNC_OUT; selectable with 0R jumpers)
 * unused
 * SW0
 * SW1
 * SW2
 * SW3
 
-* some **defined state** when no IDC is plugged in
+* One LVDS line per RF switch, overriding the SPI control provided by IDC0.
+* Some **defined state** when no IDC is plugged in
 * XORs with the RF switch shift register outputs control the RF switches
+
+* implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47)
+  * delay-matched fan-out from "IDC1:SYNC or DDS0:SYNC_OUT" to DDS0:SYNC_IN-DDS3:SYNC_IN
+  * delay-matched fan-out from REF_CLK to DDS0:REF_CLK-DDS3:REF_CLK.
+
 
 ### (b) Wide bandwidth case for Oxford
 
