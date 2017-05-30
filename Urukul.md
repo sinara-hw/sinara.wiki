@@ -83,10 +83,10 @@ CS decoder:
 * SW2
 * SW3
 
+
 * One LVDS line per RF switch, overriding the SPI control provided by IDC0.
 * Some **defined state** when no IDC is plugged in
 * XORs with the RF switch shift register outputs control the RF switches
-
 * implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47)
   * delay-matched fan-out from "IDC1:SYNC or DDS0:SYNC_OUT" to DDS0:SYNC_IN-DDS3:SYNC_IN
   * delay-matched fan-out from REF_CLK to DDS0:REF_CLK-DDS3:REF_CLK.
