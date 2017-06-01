@@ -48,12 +48,8 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 * There appear to be potential workarounds for both cases: construct an ASF
   using the DAC FSC in the AD9912, and using the DRG to extend the FTW in the
   AD9910. Urukul will be built for both chips.
-* The AD9910 supports profile select pins. They should be exposed as much as
-  possible. If there are no wires on IDC, even exposing them via the
-  hardware shift register is beneficial.
-* OSK for the AD9910 should be supported. If there are no wires in the IDC
-  connectors, even exposing it via the hardware shift registers is beneficial.
-
+* OSK, the profile pins, DRCTL, DRHOLD for the AD9910 should be supported.
+  There are no wires on the IDC but even exposing them via the hardware shift registers is beneficial.
 
 ## Clock/phases
 
@@ -75,8 +71,7 @@ There may be two non-deterministic features (a) the absolute phase and (b) the a
 
 For the AD9912 we will implement [this](https://ez.analog.com/docs/DOC-14472) mechanism to reset the internal SYNC_CLK dividers w.r.t. RTIO. The RESET should be gated by SW0-3 and thus be per DDS.
 
-For the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched (passive?) fan-out from "IDC1:SYNC or DDS0:SYNC_OUT" to DDS0:SYNC_IN-DDS3:SYNC_IN
-
+For the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched (passive?) fan-out from "IDC1:SYNC or DDS0:SYNC_OUT" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN. Provide test-points for SYNC_SMP_ERR.
 
 ## RF switches
 
@@ -108,8 +103,8 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 CS decoder assignment:
 
 0. None, driven by CS0-2 pull downs
-1. SR0 (4xRF switch XOR, profile pins, OSK)
-2. SR1 (clock sel, front panel LEDs, power down)
+1. SR0 (4x RF switch XOR, 4x 3 profile pins): 16 bit
+2. SR1 (4x front panel LEDs, 1x clock sel, 1x RESET, 1xIO_RESET, 4x EXT_PWR_DOWN, 4x DRCTL, 4x DRHOLD, 4x OSK): 24 bit
 3. ATT0-3 daisy chain
 4. DDS0
 5. DDS1
@@ -120,7 +115,7 @@ CS decoder assignment:
 
 * SYNC_OUT0 from DDS0
 * SYNC_CLK0 from DDS0
-* SYNC (SYNC_IN0-SYNC_IN3 delay matched and driven either from this IDC1 signal or from DDS0:SYNC_OUT; selectable with 0R jumpers)
+* SYNC_IN
 * OSK
 * SW0
 * SW1
@@ -158,7 +153,7 @@ The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to 
 SPI bus provides daisy-chained control of the attenuators, and individual LVDS lines controlling the RF switches.
 
 * CLK
-* MOSI
+* MOSI (for ATT0-3 and SR0-1)
 * CS0 (the lowest two bits of the CS decoder: [None, SR0, SR1, ATT0-3])
 * CS1
 * SW0
