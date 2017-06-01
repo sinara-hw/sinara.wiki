@@ -16,7 +16,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 * 1xSMA for the reference frequency input, up to 1 GHz.
 * LEDs, if there is space:
   * the four RF switches' positions
-  * four further LEDs controlled by the remaining lines from that 8 bit shift register
+  * four further LEDs controlled by the shift register
   * overtemperature/power good.
 
 
@@ -24,21 +24,65 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
 ![DDS chart](https://ez.analog.com/servlet/JiveServlet/showImage/102-2891-11-23504/Features+Chart+5.5.png)
 
-
-* optIclock: 48 bit FTW, >= 400 MHz, desirable: 1 GHz, ASF: AD9912, AD9956,
-  AD9914
-* Oxford: 32 bit FTW, >= 1 GHz, ASF: AD9912, AD9910, AD9914
-
-
-* The AD9912 does not have an ASF but a DAC full-scale current register that
-  supports 8-31 mA with 10 bit granularity, i.e. more than 10 dB. That's
-  sufficient as the rest of the dynamic range can be handled by the
-  digital attenuator.
-
+* Requirements and options:
+  * optIclock: 48 bit FTW, >= 400 MHz, desirable: 1 GHz, ASF: AD9910 (if the
+    DRG can be used to extend the FTW), AD9912, AD9956, AD9914
+  * Oxford: 32 bit FTW, >= 1 GHz, ASF: AD9910, AD9914
 * The AD9914 is pricey and a power hungry beast (but with lots of features).
   In power down mode is uses as much as the AD9956 in full power mode.
   But it does have > 2 GHz, wide ASF and 48 bit FTW. It may be supported as
   a population alternative on the back side of Urukul.
+* The AD9912 does not have an ASF but a DAC full-scale current register that
+  supports 8-31 mA with 10 bit granularity, i.e. more than 10 dB. That's
+  sufficient as the rest of the dynamic range can be handled by the
+  digital attenuator. Since the register is not double-buffered and not
+  synchronized via IO_UPDATE only the low 8 bits can be adjusted in a "clean"
+  fashion.
+* Using the digital ramp generator in the AD9910, the FTW can be extended.
+  Discussion and test in [#210](https://github.com/m-labs/sinara/issues/210).
+  With a strictly power-of-two ramp step, smaller than `2*pi/256` phase steps,
+  and DRG step interval counter values from `1*4 ns` to `0xffff*4ns`, that will
+  allow for a 7 µHz resolution everywhere below the 0.2 Hz basic 32 bit FTW
+  resolution. In that mode, the explicit control over the phase offset using
+  the register is inoperative.
+* There appear to be potential workarounds for both cases: construct an ASF
+  using the DAC FSC in the AD9912, and using the DRG to extend the FTW in the
+  AD9910. Urukul will be built for both chips.
+* The AD9910 supports profile select pins. They should be exposed as much as
+  possible. If there are no wires on IDC, even exposing them via the
+  hardware shift register is beneficial.
+* OSK for the AD9910 should be supported. If there are no wires in the IDC
+  connectors, even exposing it via the hardware shift registers is beneficial.
+
+
+## Clock/phases
+
+Clock (DDS REFCLK, 10 MHz-1 GHz) should be able to come from the front panel
+SMA, or from a coax connector on the board (from the Kasli fan-out internal to
+the rack), or from a crystal XO on the board. The selection can be done using a
+solder bridge.
+
+REFCLK should be distributed with a delay-matched fan-out to DDS0:REF_CLK-DDS3:REF_CLK. IO_UPDATE should also be delay-matched.
+
+### Synchronization
+
+Some thought should go into synchronizing at least the four DDS
+chips on one Urukul, if not the DDS chips w.r.t. DRTIO reference clock/time.
+
+Urukul will have deterministic phase control in the sense that phase jumps are well defined and deterministic.
+
+There may be two non-deterministic features (a) the absolute phase and (b) the absolute timing of phase/frequency jumps (both w.r.t. to the reference clock/RTIO TSC/other DDS channels) will non-deterministic across power cycles. For the AD9912 there are four different possible values.
+
+For the AD9912 we will implement [this](https://ez.analog.com/docs/DOC-14472) mechanism to reset the internal SYNC_CLK dividers w.r.t. RTIO. The RESET should be gated by SW0-3 and thus be per DDS.
+
+For the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched (passive?) fan-out from "IDC1:SYNC or DDS0:SYNC_OUT" to DDS0:SYNC_IN-DDS3:SYNC_IN
+
+
+## RF switches
+
+* One LVDS line on IDC1 per RF switch with **defined state** when no IDC1 is plugged in
+* XORs the SW0-3 with the corresponding shift register outputs to control the RF switches
+
 
 ## IDC usage
 
@@ -46,7 +90,7 @@ We envisage two ways of controlling Urukul from Kasli: the "compact" (basic) met
 
 ### (a) Compact case for optIclock
 
-Operates from 1 - 2 IDCs using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single IDC operation, or from dedicated LVDS lines on the second (optional) IDC for best timing resolution.
+Operates from 1 or 2 IDCs using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single IDC operation, or from dedicated LVDS lines on the second (optional) IDC for best timing resolution.
 
 #### IDC0:
 
@@ -58,15 +102,15 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 * CS0
 * CS1
 * CS2
-* RESET (per DDS gated by the DDS CS, for SYNC clock divider reset)
+* RESET
 * IO_UPDATE (all DDS)
 
-CS decoder:
+CS decoder assignment:
 
 0. None, driven by CS0-2 pull downs
-1. RF switch SR (4xRF switch, clock sel?, front panel LEDs)
-2. ATT0123 daisy chain
-3. all DDS
+1. SR0 (4xRF switch XOR, profile pins, OSK)
+2. SR1 (clock sel, front panel LEDs, power down)
+3. ATT0-3 daisy chain
 4. DDS0
 5. DDS1
 6. DDS2
@@ -77,26 +121,17 @@ CS decoder:
 * SYNC_OUT0 from DDS0
 * SYNC_CLK0 from DDS0
 * SYNC (SYNC_IN0-SYNC_IN3 delay matched and driven either from this IDC1 signal or from DDS0:SYNC_OUT; selectable with 0R jumpers)
-* unused
+* OSK
 * SW0
 * SW1
 * SW2
 * SW3
 
-
-* One LVDS line per RF switch, overriding the SPI control provided by IDC0.
-* Some **defined state** when no IDC is plugged in
-* XORs with the RF switch shift register outputs control the RF switches
-* implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47)
-  * delay-matched fan-out from "IDC1:SYNC or DDS0:SYNC_OUT" to DDS0:SYNC_IN-DDS3:SYNC_IN
-  * delay-matched fan-out from REF_CLK to DDS0:REF_CLK-DDS3:REF_CLK.
-
-
 ### (b) Wide bandwidth case for Oxford
 
 Requires 2 IDCs and custom gateware, such as the proposed servo (see below). Allows all DDSs to be programmed simultaneously via a quad SPI bus for maximum update rate, and provides high timing resolution control of the RF switches.
 
-This wiring could allow (with 12 EEM IDC slots, 8 on Kasli and 4 on the backplane) a 16 DDS channel setup:
+This wiring could allow (with 12 EEM IDC slots, 8 on Kasli and 4 on the backplane) a fast 16 DDS channel setup:
 
 * 1 x Kasli
 * 2 x Novogorny
@@ -110,13 +145,13 @@ Quad SPI bus providing control of all 4 DDSs.
 * CLK
 * MOSI0
 * MISO 
-* CS_DDS (all DDS)
+* CS_DDS (all DDS selected at the same time)
 * MOSI1
 * MOSI2
 * MOSI3
 * IO_UPDATE (all DDS)
 
-The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and has high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading.
+The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and is high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading. The datasheet indicates that it is.
 
 #### IDC1
 
@@ -124,18 +159,12 @@ SPI bus provides daisy-chained control of the attenuators, and individual LVDS l
 
 * CLK
 * MOSI
-* RESET (per DDS, gated by SW0-3 for SYNC clock divider reset)
-* CS_ATT (daisy chain of all attenuators)
+* CS0 (the lowest two bits of the CS decoder: [None, SR0, SR1, ATT0-3])
+* CS1
 * SW0
 * SW1
 * SW2
 * SW3
-
-## Phase control
-
-This will have deterministic phase control in the sense that phase jumps are well defined and deterministic.
-
-There may be two non-deterministic features (if we can't get something like [this](https://ez.analog.com/docs/DOC-14472) to work): (a) the absolute phase and (b) the absolute timing of phase/frequency jumps (both w.r.t. to the reference clock/RTIO TSC/other DDS channels) will non-deterministic across power cycles. For the AD9912 there are four different possible values.
 
 ## Amplitude servo
 
