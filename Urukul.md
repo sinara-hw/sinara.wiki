@@ -2,15 +2,17 @@
 
 Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
-## Specification
-
 * Like [Mirny Microwave Synthesiser](Mirny) (VCO/PLL-based) but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
 * For sub-Hz frequency resolution and controlled phase steps (absolute phase control is a goal but not a requirement)
 * External SMA reference frequency input.
 * As many channels as reasonably possible on a 100x160mm Eurocard
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf), [AD9910](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf)
 
-### optIclock requirements
+**[Current Urukul issues](https://github.com/m-labs/sinara/labels/area%3Aurukul)**
+
+## Specification
+
+### OptIclock requirements
 
 * Lowest output frequency: 1 MHz
 * Highest output frequency (first Nyquist zone): 200 MHz
@@ -51,7 +53,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
   * overtemperature/power good.
 
 
-### DDS requirements
+## DDS requirements
 
 ![DDS chart](https://ez.analog.com/servlet/JiveServlet/showImage/102-2891-11-23504/Features+Chart+5.5.png)
 
@@ -68,7 +70,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
   sufficient as the rest of the dynamic range can be handled by the
   digital attenuator. Since the register is not double-buffered and not
   synchronized via IO_UPDATE only the low 8 bits can be adjusted in a "clean"
-  fashion.
+  fashion. [#205](https://github.com/m-labs/sinara/issues/205).
 * Using the digital ramp generator in the AD9910, the FTW can be extended.
   Discussion and test in [#210](https://github.com/m-labs/sinara/issues/210).
   With a strictly power-of-two ramp step, smaller than `2*pi/256` phase steps,
@@ -120,7 +122,7 @@ Operates from 1 or 2 IDCs using standard Kasli gateware, with all DDSs sharing a
 
 #### IDC0:
 
-Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and RF switches (shift register).
+Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and RF switches (shift registers).
 
 * CLK
 * MOSI
@@ -134,7 +136,7 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 CS decoder assignment:
 
 0. None, driven by CS0-2 pull downs
-1. SR0 (4x RF switch XOR, 4x 3 profile pins): 16 bit
+1. SR0 (4x RF switch SW0-3 XOR, 4x3 DDS0-3:PROFILE[2:0]): 16 bit
 2. SR1 (4x front panel LEDs, 1x clock sel, 1x RESET, 1xIO_RESET, 4x EXT_PWR_DOWN, 4x DRCTL, 4x DRHOLD, 4x OSK): 24 bit
 3. ATT0-3 daisy chain
 4. DDS0
@@ -146,8 +148,8 @@ CS decoder assignment:
 
 * SYNC_OUT0 from DDS0
 * SYNC_CLK0 from DDS0
-* SYNC_IN
-* OSK
+* SYNC_IN to DDS0-3
+* OSK (all DDS XOR)
 * SW0
 * SW1
 * SW2
@@ -183,8 +185,8 @@ The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to 
 
 SPI bus provides daisy-chained control of the attenuators, and individual LVDS lines controlling the RF switches.
 
-* CLK
-* MOSI (for ATT0-3 and SR0-1)
+* CLK (independent of IDC0:CLK)
+* MOSI (for ATT0-3 and SR0-1, independent of IDC0:MISO0-3)
 * CS0 (the lowest two bits of the CS decoder: [None, SR0, SR1, ATT0-3])
 * CS1
 * SW0
