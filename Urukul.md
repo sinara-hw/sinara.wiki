@@ -10,6 +10,37 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 * As many channels as reasonably possible on a 100x160mm Eurocard
 * DDS, e.g. [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf), [AD9910](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf)
 
+### optIclock requirements
+
+* Lowest output frequency: 1 MHz
+* Highest output frequency (first Nyquist zone): 200 MHz
+* Reference frequency input: 100 MHz (front panel)
+* Frequency resolution: 1 mHz
+
+* Nominal output power 10 dBm (DDS DAC full scale current 20 mA, attenuators
+  open, switches open)
+* Output power range -20 dBm to 10 dBm
+* Attenuator step resolution 0.5 dB
+* Preferably at least 3 dB well resolved (< 0.01 amplitude step) range from
+  the DDS (ASF, FSC, or VVA+DAC)
+* AM stability: 0.1 dB (from Hz to MHz)
+* AM temperature coefficient: < 0.01 dB/K
+
+* Phase offset resolution: 14 bit
+* 0,90,180,270 deg phases accurate to 0.12 mdeg (~LSB of 14 bit POW)
+* AM-to-PM coefficient: 5 deg/dB (desirable goal) over some reasonable range
+* RF switch turn-on transients: 0.1 deg/s during pulses (excluding the first ~µs)
+* Phase noise floor: -100dBc/Hz
+* SFDR: 50 dB
+
+* Temporal resolution, FTW/POW updates: 100 ns
+* Temporal resolution RF switch: 100 ns
+* Jitter RF switch: 10 ns
+
+* Frequency/phase update rate:
+* Power/amplitude update rate:
+
+
 ## Front panel
 
 * 4xSMA for the RF outputs
