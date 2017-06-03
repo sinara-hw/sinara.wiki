@@ -1,6 +1,14 @@
 # [Novogorny](Novogorny) to [Urukul](Urukul) servo controller
 
-Provisional plans for using Novogorny as a low-bandwidth (up to 100 kHz loop bandwidth) feedback controller, generally servoing a DDS amplitude.
+Provisional plans for using Novogorny as a low-bandwidth (up to 100 kHz loop bandwidth) feedback controller, generally servoing a Urukul DDS amplitude.
+
+This wiring could allow (with 12 EEM IDC slots, 8 on Kasli and 4 on the backplane) a fast 16 DDS channel setup:
+
+* 1 x Kasli
+* 2 x Novogorny
+* 4 x Urukul
+* 2 x other EEM, such as BNC or Zotino
+
 
 ## Simple approach: software
 

@@ -14,7 +14,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
 ### OptIclock requirements
 
-* Lowest output frequency: 1 MHz
+* Lowest output frequency: 1 MHz (goal, notify/discuss when not achieved)
 * Highest output frequency (first Nyquist zone): 200 MHz
 * Reference frequency input: 100 MHz (front panel)
 * Frequency resolution: 1 mHz
@@ -25,11 +25,12 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 * Attenuator step resolution 0.5 dB
 * Preferably at least 3 dB well resolved (< 0.01 amplitude step) range from
   the DDS (ASF, FSC, or VVA+DAC)
-* AM stability: 0.1 dB (from Hz to MHz)
+* AM stability: 0.1 dB (from Hz to MHz) (goal, notify/discuss when not
+  achieved)
 * AM temperature coefficient: < 0.01 dB/K
 
 * Phase offset resolution: 14 bit
-* 0,90,180,270 deg phases accurate to 0.12 mdeg (~LSB of 14 bit POW)
+* 0,90,180,270 deg phases symmetric to 0.12 mdeg (~LSB of 14 bit POW)
 * AM-to-PM coefficient: 5 deg/dB (desirable goal) over some reasonable range
 * RF switch turn-on transients: 0.1 deg/s during pulses (excluding the first ~µs)
 * Phase noise floor: -100dBc/Hz
@@ -158,13 +159,6 @@ CS decoder assignment:
 ### (b) Wide bandwidth case for Oxford
 
 Requires 2 IDCs and custom gateware, such as the proposed servo (see below). Allows all DDSs to be programmed simultaneously via a quad SPI bus for maximum update rate, and provides high timing resolution control of the RF switches.
-
-This wiring could allow (with 12 EEM IDC slots, 8 on Kasli and 4 on the backplane) a fast 16 DDS channel setup:
-
-* 1 x Kasli
-* 2 x Novogorny
-* 4 x Urukul
-* 2 x other EEM, such as BNC or Zotino
 
 #### IDC0
 
