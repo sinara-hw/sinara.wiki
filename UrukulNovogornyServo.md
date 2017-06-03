@@ -2,14 +2,6 @@
 
 Provisional plans for using Novogorny as a low-bandwidth (up to 100 kHz loop bandwidth) feedback controller, generally servoing a Urukul DDS amplitude.
 
-This wiring could allow (with 12 EEM IDC slots, 8 on Kasli and 4 on the backplane) a fast 16 DDS channel setup:
-
-* 1 x Kasli
-* 2 x Novogorny
-* 4 x Urukul
-* 2 x other EEM, such as BNC or Zotino
-
-
 ## Simple approach: software
 
 The first iteration will use the standard EEM PHYs, i.e. TTL and simple SPI. The
@@ -47,10 +39,8 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - DDS updates occur at deterministic times, but do not all need to occur at the same time. 
 - Synchronous reset via DRTIO allow synchronisation of DDS update cycle with global RTIO clock.
 - Precise timing resolution provided by RF switches (assume switches closed when switching active profile or updating the profile registers)
-- Should we support POW, or can we ditch it to increase the update speed?
-  - **AD9910 packages FTW/POW/ASF in one 64 bit profile register, need to update all three**
-- Should we do FTW + ASF updates in a single transaction (IO_UPDATE), or have an IO_UPDATE for each (gap between IO_UPDATES set by FTW write time as ASF is shorter)? The latter allows a faster servo time (as the servo only updates the ASF), but makes changing profiles (requires FTW + ASF reprogramming) slightly slower.
-  - **AD9910 packages FTW/POW/ASF in one 64 bit profile register, need to update all three**
+- Do FTW+ASF+POW updates in a single transaction (IO_UPDATE). Can not ditch POW for speed. AD9910 packages FTW/POW/ASF in one 64 bit profile register, need to update all three.
+- RF switch timing resolution: 10ns (RTIO coarse).
 - Estimate update interval for QSPI and 125 MHz RTIO coarse:
   `16 ns*(8 instruction + 64 FTW/POW/ASF) = 1.168 µs` plus some overhead.
 
@@ -77,7 +67,7 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - Smart linkage of Urukul RF switches and IIR action: servo for active channel/profile enabled when the RF switch is open. Configurable/fixed (~1-10 µs) delay between switch opening and servo activating to allow for transients, AOM propagation, photodiode settling etc.
 - No modulation/demodulation or auto-lock (assuming this is for intensity servos, rather than cavity locks etc)
 - No "integrator reset"
-- "Integrator hold" logic is: integrator active if profile active AND RF switch open AND (per-channel) integrator enabled bit set. Integrator enabled bit can be non-real-time.
+- "Integrator hold" logic is: integrator active if profile active AND RF switch has been open for channel-specific delay AND (per-channel) integrator enabled bit set. Integrator enabled bit can be non-real-time.
 - Non-real time readout and (less important) override of IIR filter output. Use cases for this and the integrator enable bit: diagnostics/debugging; setting the DDS output to a particular power for aligning AOMs/fibre coupling/etc.
 - Setpoint, output/accumulator: 16 bit min, 18 bit internal
 - Coefficient dynamic range: 32 bit min, 35 bit internal
@@ -93,31 +83,36 @@ There would be no need to write custom gateware or firmware to accelerate the fe
   skip them.
 - Since speed is allocated to support 16 concurrent channels per Kasli, we can do a single first order IIR engine with three double-width multipliers (25x(2x18)) and BRAMs for coefficients/states. There are about 8 coarse RTIO cycles left per IIR iteration.
 - The IIR could even time-share a single multiplier and do each multiplication in two cycles, in a typical MAC architecture... Optimal structure TBD.
-- For 125 MHz RTIO, the minimum pipeline delays will be 0.768 µs for ADC readout, 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates. The pipeline will have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. Latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters. **If resources/timing allow, we would prefer it if the IIR and ADC were both done within the same 1.168us DDS update slot. This would increase the bandwidth by a third, at the expense of reducing the possibilities for IIR resource sharing.***
+- Timing quirk: if the ADC channels are read out 0-7 and the DDS are updated 0-7,then, if DDS0 uses ADC7 as input, it can only iterate its IIR after all ADCs have been read. Also, if all DDS channels use ADC7, then we have to wait for the complete read-out before doing any IIR iterations and before doing any DDS update.
+- For 125 MHz RTIO, the minimum delays will be 0.768 µs for ADC readout, 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates. The pipeline will have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. Latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters.
+- If resources/timing allow, pack the IIR and ADC into one pipeline stage and the DDS update into the other. This would increase the bandwidth by a third.
 - Beating between the pipeline stages (if they are run at different rates) should be avoided.
 
 #### RTIO
 
-Per DDS channel:
-  - Active profile (or none): fast/independent RTIO per channel, can drive the RF switch directly
-  - Per profile (4x, serialized on one RTIO per profile/channel/Urukul/Kasli?):
+Per DDS channel (all serialized on one RTIO per channel?):
+  - Active profile.
+  - RF switch.
+  - Per profile (4x)
     * ADC setpoint: 16 bit
-    * IIR coefficients: a0, a1, b0, b1: 35 bit, 32 bit?
+    * Raw ASF: 16 bit (used if IIR not active)
     * FTW: 32 bit
     * POW: 16 bit
 
-* Global and serialized across all profiles/channels:
+Global and serialized across all channels:
   - Urukul SRs for misc DDS pins, leds, attenuator settings
   - Novogorny SRs for PGIA
   - ADC to IIR-DDS map
   - DDS RF switch to IIR activation delay map
+  - Per profile:
+    - IIR active
+    - IIR coefficients: a0, a1, b0, b1: 35 bit, 32 bit?
 
 ### TBD
 
 - Which changes/actions need to be supported as synchronized/coincident updates across profiles and/or channels? FTW/POW/setpoint/config/profile/IIR. I.e. which parameters can be grouped onto the same RTIO channels?
 - Coefficient dynamic range?
-- RF switch timing resolution? What is easy to achieve here? Shortest pulse will be 1us, so 10ns is 1% accuracy, which is better than we need (better pulse area resolution available by tuning DDS amplitude if it's ever required).
-- Timing quirk: if the ADC channels are read out 0-7 and the DDS are updated 0-7,then, if DDS0 uses ADC7 as input, it can only iterate its IIR after all ADCs have been read. Also, if all DDS channels use ADC7, then we have to wait for the complete read-out before doing any IIR iterations and before doing any DDS update.
+
 - Initial configuration machinery (registers, SYNC) for the DDS?
 - RTIO readback of current ADC values, DDS ASFs. Not part of the basic servo proposal: when input DMA lands, use this to implement "scope" functionality for tuning gains.
 - Moninj support.
