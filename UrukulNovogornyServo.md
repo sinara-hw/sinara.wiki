@@ -70,6 +70,7 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - No modulation/demodulation or auto-lock (assuming this is for intensity servos, rather than cavity locks etc)
 - No "integrator reset"
 - "Integrator hold" is implicitly "profile deactivated or RF switch closed"
+- Non-real time integrator hold functionality (integrator enabled if switch open AND integrator enabled bit set). Non-real time readout and (less important) override of IIR filter output. Use case for these features: diagnostics/debugging; setting the DDS output to a particular power for aligning AOMs/fibre coupling/etc.
 - Setpoint, output/accumulator: 16 bit min, 18 bit internal
 - Coefficient dynamic range: 32 bit min, 35 bit internal
 
