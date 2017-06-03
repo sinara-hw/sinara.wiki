@@ -86,7 +86,7 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - Since speed is allocated to support 16 concurrent channels per Kasli, we can do a single first order IIR engine with three double-width multipliers (25x(2x18)) and BRAMs for coefficients/states. There are about 8 coarse RTIO cycles left per IIR iteration.
 - The IIR could even time-share a single multiplier and do each multiplication in two cycles, in a typical MAC architecture... Optimal structure TBD.
 - For 125 MHz RTIO, the minimum pipeline delays will be 0.768 µs for ADC readout, 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates. The pipeline will have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. Latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters. **If resources/timing allow, we would prefer it if the IIR and ADC were both done within the same 1.168us DDS update slot. This would increase the bandwidth by a third, at the expense of reducing the possibilities for IIR resource sharing.***
-Beating between the pipeline stages (if they are run at different rates) should be avoided.
+- Beating between the pipeline stages (if they are run at different rates) should be avoided.
 
 #### RTIO
 
