@@ -108,7 +108,7 @@ Per DDS channel:
 
 - Which changes/actions need to be supported as synchronized/coincident updates across profiles and/or channels? FTW/POW/setpoint/config/profile/IIR. I.e. which parameters can be grouped onto the same RTIO channels?
 - Coefficient dynamic range?
-- RF switch timing resolution?
+- RF switch timing resolution? What is easy to achieve here? Shortest pulse will be 1us, so 10ns is 1% accuracy, which is better than we need (better pulse area resolution available by tuning DDS amplitude if it's ever required).
 - Timing quirk: if the ADC channels are read out 0-7 and the DDS are updated 0-7,then, if DDS0 uses ADC7 as input, it can only iterate its IIR after all ADCs have been read. Also, if all DDS channels use ADC7, then we have to wait for the complete read-out before doing any IIR iterations and before doing any DDS update.
 - Initial configuration machinery (registers, SYNC) for the DDS?
 - RTIO readback of current ADC values, DDS ASFs. Not part of the basic servo proposal: when input DMA lands, use this to implement "scope" functionality for tuning gains.
