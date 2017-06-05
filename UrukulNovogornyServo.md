@@ -67,7 +67,7 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - Smart linkage of Urukul RF switches and IIR action: servo for active channel/profile enabled when the RF switch is open. Configurable/fixed (~1-10 µs) delay between switch opening and servo activating to allow for transients, AOM propagation, photodiode settling etc.
 - No modulation/demodulation or auto-lock (assuming this is for intensity servos, rather than cavity locks etc)
 - No "integrator reset"
-- "Integrator hold" logic is: integrator active if profile active AND RF switch has been open for channel-specific delay AND (per-channel) integrator enabled bit set. Integrator enabled bit can be non-real-time.
+- "Integrator hold" logic is: integrator active if profile active AND RF switch has been open for channel-specific delay AND (per-channel) integrator enabled bit set. **Integrator enabled bit must be settable in real time. Use case for this is lasers which must be on at the same time, and also share a photodiode. Need to servo one, then the other. **
 - Non-real time readout and (less important) override of IIR filter output. Use cases for this and the integrator enable bit: diagnostics/debugging; setting the DDS output to a particular power for aligning AOMs/fibre coupling/etc.
 - Setpoint, output/accumulator: 16 bit min, 18 bit internal
 - Coefficient dynamic range: 32 bit min, 35 bit internal
