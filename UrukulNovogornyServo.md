@@ -70,7 +70,7 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - "Integrator hold" logic is: integrator active if profile active AND RF switch has been open for channel-specific delay AND (per-channel) integrator enabled bit set. **Integrator enabled bit must be settable in real time. Use case for this is lasers which must be on at the same time, and also share a photodiode. Need to servo one, then the other.**
 - Non-real time readout and (less important) override of IIR filter output. Use cases for this and the integrator enable bit: diagnostics/debugging; setting the DDS output to a particular power for aligning AOMs/fibre coupling/etc.
 - Setpoint, output/accumulator: 16 bit min, 18 bit internal
-- Coefficient dynamic range: 32 bit min, 35 bit internal
+- Coefficient dynamic range: 24 bit min, 25 bit internal (to resolve minimum 1e-3 relative integrator corner frequency and 1e-3 proportional gain)
 
 ### Interface/gateware implementation
 
@@ -87,41 +87,39 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - For 125 MHz RTIO, the minimum delays will be 0.768 µs for ADC readout, 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates. The pipeline will have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. Latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters.
 - If resources/timing allow, pack the IIR and ADC into one pipeline stage and the DDS update into the other. This would increase the bandwidth by a third.
 - Beating between the pipeline stages (if they are run at different rates) should be avoided.
+- To "adjust lasers with PI filter off": set gain=1, integrator corner=0
 
-#### RTIO
+#### RTIO channels
 
-Per DDS channel (all serialized on one RTIO per channel?):
-  - Active profile.
-  - RF switch.
-  - Per profile (4x)
-    * ADC setpoint: 16 bit
-    * Raw ASF: 16 bit (used if IIR not active)
-    * FTW: 32 bit
-    * POW: 16 bit
+Per DDS channel:
+  - RF switch
 
-Global and serialized across all channels:
+System channels:
   - Urukul SRs for misc DDS pins, leds, attenuator settings
   - Novogorny SRs for PGIA
-  - ADC to IIR-DDS map
-  - DDS RF switch to IIR activation delay map
+
+Global and serialized configuration channel across all channels (max one RTIO event
+per 2 coarse RTIO cycles ~ 1/16ns, but ultimately all synchronized by IO_UPDATE)
+  - Per channel:
+    - Active profile: 4b
   - Per profile:
-    - IIR active
-    - IIR coefficients: a0, a1, b0, b1: 35 bit, 32 bit?
+    - ADC source: 4b
+    - IIR active: 1b
+    - DDS RF switch to IIR activation delay (250 µs max, resolution 1 µs): 8b
+    - ADC setpoint: 16 bit
+    - IIR coefficients: a1, b0, b1: 3x24 bit
+    - FTW: 32 bit
+    - POW: 16 bit
 
 ### TBD
-
-- Which changes/actions need to be supported as synchronized/coincident updates across profiles and/or channels? FTW/POW/setpoint/config/profile/IIR. I.e. which parameters can be grouped onto the same RTIO channels?
-- Coefficient dynamic range?
 
 - Initial configuration machinery (registers, SYNC) for the DDS?
 - RTIO readback of current ADC values, DDS ASFs. Not part of the basic servo proposal: when input DMA lands, use this to implement "scope" functionality for tuning gains.
 - Moninj support.
 
-
 ### Work plan
 
 1. Resource usage and feasibility (without hardware, ASAP)
-
   * Sketch and prototype filter: first order IIR core with coefficients, anti-windup, saturation behavior, as per specification above.
     * Demonstrate in simulation, testbench.
     * Demonstrate PI coefficient dynamic range.
@@ -143,7 +141,7 @@ Global and serialized across all channels:
     * Determine resource usage, synthesize mock-up for XC7A50T, including ARTIQ
       core device gateware.
 
-2. With Novogorny: implement gateware to stream per channel over quad-LVDS: demonstrate with explicit and independent read-out of streamed samples via input-RTIO or moninj.
+2. With Novogorny: implement gateware to stream per channel over quad-LVDS: demonstrate with explicit and independent read-out of streamed samples via input-RTIO.
 3. With Urukul: implement gateware to stream FTW+POW+ASF updates over QSPI: demonstrate via RTIO.
 4. Single profile/single channel/fixed parameters PI loop: Demonstrate on hardware.
   Test-bench with HITL.
