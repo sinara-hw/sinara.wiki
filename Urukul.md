@@ -105,7 +105,7 @@ There may be two non-deterministic features (a) the absolute phase and (b) the a
 
 For the AD9912 we will implement [this](https://ez.analog.com/docs/DOC-14472) mechanism to reset the internal SYNC_CLK dividers w.r.t. RTIO. The RESET should be gated by SW0-3 and thus be per DDS.
 
-For the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched (passive?) fan-out from "IDC1:SYNC or DDS0:SYNC_OUT" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN. Provide test-points for SYNC_SMP_ERR.
+for the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched fan-out, e.g. CDCLVC1106, from "IDC1:SYNC_OUT or DDS0:SYNC_OUT0" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN and IDC1:SYNC_IN. Provide test-points for SYNC_SMP_ERR. [#213](https://github.com/m-labs/sinara/issues/213)
 
 ## RF switches
 
@@ -147,10 +147,10 @@ CS decoder assignment:
 
 #### IDC1 (optional)
 
-* SYNC_OUT0 from DDS0
 * SYNC_CLK0 from DDS0
+* SYNC_OUT from DDS0
 * SYNC_IN to DDS0-3
-* OSK (all DDS XOR)
+* IO_UPDATE_RET (loopback of IO_UPDATE to Kasli to determine round trip delay)
 * SW0
 * SW1
 * SW2
