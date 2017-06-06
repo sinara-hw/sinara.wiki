@@ -23,13 +23,13 @@ There would be no need to write custom gateware or firmware to accelerate the fe
   * 2 x Novogorny
   * 4 x Urukul
   * 2 x other EEM, such as BNC or Zotino
-- There will be cusstim gateware optimized for maximum data rate out of
+- There will be custom gateware optimized for maximum data rate out of
   Novogorny (8 channel synchronous sampling, source-synchronous data clock) and maximum update rate into Urukul (the (b) configuration with two
   IDC and quad-SPI)
 
 ### Profiles
 
-- For each ADC-DDS channel, we have a fixed number (4 is plenty) of "profiles" on Kasli each with a user-programmed frequency, phase and amplitude as well as individual filter gains, set points and accumulators. 
+- For each ADC-DDS channel, we have a fixed number (at least 4, up to 16 if "conveniently possible") of "profiles" on Kasli each with a user-programmed frequency, phase and amplitude as well as individual filter gains, set points and accumulators. 
 - Active profile for each channel is set via DRTIO.
 
 ### DDS (Urukul)
