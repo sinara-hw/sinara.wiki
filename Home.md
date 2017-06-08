@@ -43,8 +43,8 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 
 ### Carriers
 
-* [Kasli](Kasli)
 * [VHDCI carrier](VHDCICarrier)
+* [Kasli](Kasli)
 
 ### Extension modules
 
@@ -53,9 +53,9 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [RJ45 LVDS breakout](EEM_RJ45_LVDS)
 * [_Zotino_](Zotino): 32-channel DAC
 * [_Novogorny_](Novogorny): 8-channel ADC
+* [_Urukul_](Urukul): DDS
 * [_Koster_](Koster): Camera Link
 * [_Mirny_](Mirny): microwave synthesiser
-* [_Urukul_](Urukul): DDS
 * [_Sary_](Sary): SPI hub
 * [_Berdenish_](Berdenish): I2C hub
 

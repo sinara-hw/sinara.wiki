@@ -1,4 +1,4 @@
-__[m-labs](/m-labs)__
+__[M-Labs](/m-labs) [QUARTIQ](/quartiq)__
 
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)

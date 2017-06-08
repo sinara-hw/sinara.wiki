@@ -17,7 +17,7 @@ Front panel connections:
 * Remaining transceivers:
   * SATA1 ("host" pinout, not "disk"/"reversed"): DRTIO downstream or special purpose
 * 1 micro USB for JTAG and serial console.
-* 1 SMA to/from the clock recovery chip, function selectable by jumpers and on-board mux:
+* 1 SMA to/from the clock recovery chip, function selectable by jumpers and/or on-board mux:
   * RTIO reference clock input in master/stand-alone mode (10 dBm sine/square)
   * recovered DRTIO clock output in slave mode (10 dBm square)
 * 1 SMA:
@@ -33,18 +33,15 @@ EEM connectivity depending on pin count:
   * EXT8-...: backplane
 
 Rear connections:
-* Barrel connector for +12V power, used for Kasli and passed through to the
-  EEM IDCs. 12V power should be dimensioned to the EEMs (0.5 A for a
-  single [Zotino](Zotino) and Kasli should not be a bottle neck.
+* Barrel connector for +12V power, used for Kasli and passed through to the EEM IDCs. 12V power should be dimensioned to the EEMs (0.5 A for a single [Zotino](Zotino) and Kasli should not be a bottle neck). Preferrably a locking barrel connector.
 * DIN 41612 96 position connector to backplane.
 * DIN 41612/Barrel mechanical conlficts to be resolved.
 
-Internal connections:
+Rack-internal connections:
 * Hosts 8 EEMs using standard EEM headers
-* Up to 4 EEMs via backplane (+ clocks). Either as an alternative connectivity to the
-  first four EEM IDC connectors, or as an additional four EEMs (numbers 8-12)
+* Up to 4 EEMs via backplane (+ clocks). Either as an alternative connectivity to the first four EEM IDC connectors, or as an additional four EEMs (numbers 8-12)
 * 1 SATA (wired as master/host) connected to a transciever
-* Several SMA connectors from the clock fan-out if there is space.
+* Several SMA (or smaller) connectors from the clock fan-out if there is space. Single-ended.
 
 General:
 * FPGA: 7 Series Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in FGG484
@@ -55,8 +52,7 @@ Mechanical:
 * Kasli should be 4HP wide.
 * Two mechanical use-cases:
   * Kasli and a bunch of EEMs in a 3Ux19" Sub-Rack. Power supply in the back.
-  * Kasli and a one (or a few) EEMs in some small enclosure. DIstributed over
-    the lab, small external wall-wart power supply.
+  * Kasli and a one (or a few) EEMs in some small enclosure. Distributed over the lab, small external wall-wart power supply.
 
 Screening:
 * TBD
