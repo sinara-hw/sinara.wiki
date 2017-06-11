@@ -34,7 +34,7 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 
 ### DDS (Urukul)
 
-- DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW+ASF(+POW) in gateware and round-robbing streaming them to the DDSs.
+- DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW+ASF(+POW) in gateware and perform continuous update of the DDSs.
 - This restricts the configuration and usage of the DDS to fixed profile pins (single DDS register profile), no OSK (?), fixed IO_UPDATE schedule, no DDS accu clear, "relative phase offset mode", no DRG (?), no DDS RAM (?)...
 - DDS updates occur at deterministic times, but do not all need to occur at the same time. 
 - Synchronous reset via DRTIO allow synchronisation of DDS update cycle with global RTIO clock.
