@@ -37,6 +37,9 @@ IDC2:
   * unused
   * unused
 
+We need to make sure that CLKOUT+- lands on a clock-capable pin on
+Kasli/Sayma/Novogorny. Preferrably on all IDC connectors. Or at least every
+second.
 
 # [Novogorny](Novogorny) to [Urukul](Urukul) servo
 
