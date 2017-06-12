@@ -13,6 +13,31 @@ Draft specification below, based on the discussion at [#153](../issues/153):
 - **Grounding**: 10k between input grounds and circuit ground. Either keep grounds for all inputs isolated from each other (preferred) or tie input grounds together, and add suitable common mode chokes.
 - **Input termination**: 10k to input grounds. This is a low speed board, so 50R termination not required.
 
+## Fast Novogorny
+
+- **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
+
+IDC1:
+  * SCK-LVDS to ADC
+  * unused
+  * SDOA+- LVDS ADC
+  * CNV+- LVDS ADC
+  * SCK to PGIA-SR
+  * MOSI to PGIA-SR
+  * MISO from PGIA-SR
+  * CS just PGIA-SR
+
+IDC2:
+  * CLKOUT+- LVDS
+  * SDOB+- LVDS
+  * SDOC+- LVDS
+  * SDOC+- LVDS
+  * unused
+  * unused
+  * unused
+  * unused
+
+
 # [Novogorny](Novogorny) to [Urukul](Urukul) servo
 
 See [UrukulNovogornyServo](UrukulNovogornyServo).
