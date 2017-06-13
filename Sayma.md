@@ -18,7 +18,7 @@ Sayma RTM
 * Flexible feedback to SAWG parameters planned. Specification [here](Servo).
 
 ## Key AMC Components
-* **FPGA**: XCKU040 Kintex Ultrascale, 520 I/O, 530K Logic Cells, Speed Grade 1, 20 GTH transceivers (up to 16.3 Gb/s)
+* **FPGA**: XCKU040 Kintex Ultrascale, 520 I/O, 530K Logic Cells, Speed Grade 1, 20 GTH transceivers (up to 16.3 Gb/s) -- motivation for this FPGA choice is [here](https://github.com/m-labs/sinara/wiki/artiq_hardware#recommendation)
 * **DRAM**: MT41K256M16TW-107:P, DDR3, 32 MB x 16 x 8 banks = 4 GB
 * **clock recovery**: Si5324 is a precision clock multiplier and jitter attenuator
 
