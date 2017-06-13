@@ -44,7 +44,8 @@ Rack-internal connections:
 * Several SMA (or smaller) connectors from the clock fan-out if there is space. Single-ended.
 
 General:
-* FPGA: 7 Series Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in FGG484
+* FPGA: 7 Series Artix, a handful of transcievers, big enough to run a CPU, DRAM controller and a bunch of ARTIQ RTIO PHYs, maybe a 50T in [FGGA484](https://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf#page=3)
+* If we run out of logic/DSP/BRAM, there are the 75T and 100T in the same pin compatible package.
 * Some DDR3, 64-bit wide, SPI flash, a few (2-4) LEDs, USB FTDI JTAG + UART
 * Same clocking/clock recovery/jitter cleaning as Sinara Metlino (SI5324 + oscillator + bootstrap oscillator)
 
