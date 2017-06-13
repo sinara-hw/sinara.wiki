@@ -9,7 +9,7 @@ Metlino provides 64 LVDS IOs, accessible through 2 VHDCI connectors, as well as 
 The design files are located in [ARTIQ_EE/PCB_Metlino](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Metlino), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Metlino_MCH.pdf).
 
 ## Specification
-* FPGA is Kintex UltraScale KU040 speed grade -1 (p/n XCKU040-1FFVA1156C)
+* FPGA is Kintex UltraScale KU040 speed grade -1 (p/n XCKU040-1FFVA1156C) -- motivation for this FPGA choice is [here](https://github.com/m-labs/sinara/wiki/artiq_hardware#recommendation)
 * Connectors
 * RAM
 * Etc
