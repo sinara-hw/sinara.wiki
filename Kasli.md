@@ -32,6 +32,9 @@ EEM connectivity depending on pin count:
   * EXT4-7: IDC
   * EXT8-...: backplane
 
+* **A 50T in FFG484 has enough pins for 10 extension modules**
+* **A 75T or 100T in FFG484 has enough pins to support 12 extensions modules.**
+
 Rear connections:
 * Barrel connector for +12V power, used for Kasli and passed through to the EEM IDCs. 12V power should be dimensioned to the EEMs (0.5 A for a single [Zotino](Zotino) and Kasli should not be a bottle neck). Preferrably a locking barrel connector.
 * DIN 41612 96 position connector to backplane.
