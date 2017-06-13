@@ -29,15 +29,15 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 
 ### Profiles
 
-- For each ADC-DDS channel, we have a fixed number (at least 4, up to 16 if "conveniently possible") of "profiles" on Kasli each with a user-programmed frequency, phase and amplitude as well as individual filter gains, set points and accumulators. 
+- For each ADC-DDS channel, we have a fixed number (at least 4, up to 16 if "conveniently possible") of "profiles" on Kasli each with a user-programmed frequency, phase and amplitude as well as individual filter gains, set points and accumulators.
 - Active profile for each channel is set via DRTIO.
 
 ### DDS (Urukul)
 
 - DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW+ASF(+POW) in gateware and perform continuous update of the DDSs.
 - This restricts the configuration and usage of the DDS to **only** FTW/POW/ASF: fixed profile pins (single DDS register profile), no OSK (?), fixed IO_UPDATE schedule, no configurable DDS accu clear, "relative phase offset mode", no DRG (?), no DDS RAM (?), no fiddling with the DDS PLL, cos/sin...
-- DDS updates occur at deterministic times, but do not all need to occur at the same time. 
-- Synchronous reset via DRTIO allow synchronisation of DDS update cycle with global RTIO clock.
+- DDS updates occur at deterministic times, but do not all need to occur at the same time.
+- Synchronous reset via DRTIO (AD9912) or specific SYNC sicruitry (AD9910) allow synchronisation of DDS update cycle with global RTIO clock.
 - Precise timing resolution provided by RF switches (assume switches closed when switching active profile or updating the profile registers)
 - Do FTW+ASF+POW updates in a single transaction (IO_UPDATE). Can not ditch POW for speed. AD9910 packages FTW/POW/ASF in one 64 bit profile register, need to update all three.
 - RF switch timing resolution: 10ns (RTIO coarse).
@@ -65,9 +65,9 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - Saturating behavior, no integer overflows/wrap-arounds.
 - Limited to ASF [0, 1] -- no programmable limiters required, users can set the attenuators appropriately to do that.
 - Non-real time "railed" indicator that alerts the user when a limit is reached.
-- Smart linkage of Urukul RF switches and IIR action: servo for active channel/profile enabled when the RF switch is open. Configurable/fixed (~1-10 µs) delay between switch opening and servo activating to allow for transients, AOM propagation, photodiode settling etc.
 - No modulation/demodulation or auto-lock (assuming this is for intensity servos, rather than cavity locks etc)
 - No "integrator reset"
+- Smart linkage of Urukul RF switches and IIR action: servo for active channel/profile enabled when the RF switch is open. Configurable/fixed (~1-10 µs) delay between switch opening and servo activating to allow for transients, AOM propagation, photodiode settling etc.
 - "Integrator hold" logic is: integrator active if profile active AND RF switch has been open for channel-specific delay AND (per-channel) integrator enabled bit set. **Integrator enabled bit must be settable in real time. Use case for this is lasers which must be on at the same time, and also share a photodiode. Need to servo one, then the other.**
 - Non-real time readout and (less important) override of IIR filter output. Use cases for this and the integrator enable bit: diagnostics/debugging; setting the DDS output to a particular power for aligning AOMs/fibre coupling/etc.
 - Setpoint, output/accumulator: 16 bit min, 18 bit internal
@@ -79,17 +79,15 @@ There would be no need to write custom gateware or firmware to accelerate the fe
   * Can clock the multipliers at half rate for timing
   * 4 BRAMs `16 channels * 4 profiles x 36 bit`: FTW and IIR a1,b0,b1
   * 6 BRAMs `16 * 4 x 18 bit`: POW, setpoint, measured, IIR x1,y0,y1
-- Timing should be constant and there should be no timing cross-talk. Disabled
-  channels will not allow the others to run faster. The sequencer will just
-  skip them.
+- Timing should be constant and there should be no timing cross-talk. Disabled channels will not allow the others to run faster. The sequencer will just skip them.
 - Since speed is allocated to support 16 concurrent channels per Kasli, we can do a single first order IIR engine with three double-width multipliers (25x(2x18)) and BRAMs for coefficients/states. There would be 8 coarse RTIO cycles left to do one IIR iteration.
 - The IIR could even time-share a single multiplier and do each multiplication in two cycles, in a typical MAC architecture... Optimal structure TBD.
 - Timing quirk: if the ADC channels are read out 0,2,4,6 and then 1,3,5,7 and the DDS are updated 0-7 in parallel, then, if DDS0 uses ADC7 as input, it can only run its IIR iteration after all ADCs have been read. I.e. **within one ADC-to-DDS cycle** there can be no overlap/pipeline accross channels. Also, if all DDS channels use ADC7, then we have to wait for the complete read-out before doing any IIR iterations and before doing any DDS update.
-- For 125 MHz RTIO, the minimum delays will be 0.768 µs for ADC readout, 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates. The pipeline will have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. If ADC,IIR,DDS are done in sequencer, the latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters.
+- For 125 MHz RTIO, the minimum delays will be 0.768 µs for ADC readout, 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates. The pipeline would have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. If ADC,IIR,DDS are done in sequence, the latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters.
 - If resources/timing allow, pack the IIR and ADC into one pipeline stage and the DDS update into the other. This would increase the bandwidth by a third.
 - Beating between the pipeline stages (if they are run at different rates) should be avoided.
 - Since the ASF occupies the MSB of the 64 bit profile register on the AD9910, we could do LSB first, and overlap both ADC sample+transfer and IIR for all channels with the transfer of the previous ASF, IO_UPDATE, new FTW and new POW. In that case latency could be comparable to just one DDS update cycle. But this requires some serious pipeline and BRAM access planning.
-- To "adjust lasers with PI filter off": set gain=1, integrator corner=0
+- To "adjust lasers with PI filter off": use a profile with zero proportional gain, zero integrator corner and the IIR offset seed.
 
 #### RTIO channels
 
@@ -116,9 +114,9 @@ Over an out-of-band, slow, non-RT, configuration channel
     - DDS RF switch to IIR activation delay (250 µs max, resolution 1 µs): 8b
     - IIR coefficients: a1, b0, b1: 3x24 bit
 
-There needs to be a mechanism/API/information that allows the targeted scheduling of RTIO events over the global configuration channel into the same IO_UPDATE interval.
+There needs to be a mechanism/API/information that allows the targeted scheduling of RTIO events over the global configuration channel to hit the same IO_UPDATE interval.
 
-### API/UI
+### API/UI/GUI
 
 Provide an API for playing with/monitoring the IIR coefficients, ADC source, integrator enable, active profile, setpoint, output setting/readback, monitoring. FTW, POW. Implement and use [scalable moninj](https://github.com/m-labs/artiq/issues/676).
 
