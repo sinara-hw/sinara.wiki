@@ -164,9 +164,11 @@ Provide an API for playing with/monitoring the IIR coefficients, ADC source, int
 6. UI/applet for Servo tweaking and monitoring.
 
 
-### Loop filter
+### Case study: laser intensity servo
 
-![simplified continuous-time system model](images/servo.png)
+![system block diagram](images/servo.png)
+Block diagram, illustrating the servo's use as a laser intensity stabiliser.
+
 * loop filter transfer function: H(s) = kp + Ki/s
 * We treat the set-point/ADC value and DDS ASF as numbers in the range [0, 1]
 * For unipolar signals, the closed-loop voltage at the ADC's input should be between [+1V, +10V] (otherwise the user is expected to change the PGIA gain). The ADC offset from mid-range (0.5) is thus between [0.05, 0.5]
