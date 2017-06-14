@@ -43,7 +43,7 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - RF switch timing resolution: 10ns (RTIO coarse).
 - Estimate update interval for QSPI and 125 MHz RTIO coarse:
   `16 ns*(8 instruction + 64 FTW/POW/ASF) = 1.168 µs` plus some overhead.
-- Expose FTW/POW/ASF on moninj.
+- Expose FTW/ASF on moninj.
 
 ### ADC (Novogorny)
 
@@ -71,7 +71,8 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - "Integrator hold" logic is: integrator active if profile active AND RF switch has been open for channel-specific delay AND (per-channel) integrator enabled bit set. **Integrator enabled bit must be settable in real time. Use case for this is lasers which must be on at the same time, and also share a photodiode. Need to servo one, then the other.**
 - Non-real time readout and (less important) override of IIR filter output. Use cases for this and the integrator enable bit: diagnostics/debugging; setting the DDS output to a particular power for aligning AOMs/fibre coupling/etc.
 - Setpoint, output/accumulator: 16 bit min, 18 bit internal
-- Coefficient dynamic range: 24 bit min, 25 bit internal (to resolve minimum 1e-3 relative integrator corner frequency and 1e-3 proportional gain)
+- Coefficient dynamic range: 16 bit min, 25 bit internal (to resolve minimum `k*f = 1e-4` (k: proportional gain; f: integrator corner divided by data rate)
+- Expose setpoint, coefficients, active profile, ADC source, output on moninj.
 
 ### Interface/gateware implementation
 
