@@ -167,6 +167,7 @@ Provide an API for playing with/monitoring the IIR coefficients, ADC source, int
 ### Case study: laser intensity servo
 
 ![system block diagram](images/servo.png)
+
 Block diagram, illustrating the servo's use as a laser intensity stabiliser.
 
 * loop filter transfer function: H(s) = kp + Ki/s
