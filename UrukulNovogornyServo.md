@@ -170,3 +170,13 @@ Provide an API for playing with/monitoring the IIR coefficients, ADC source, int
 
 Block diagram, illustrating the servo's use as a laser intensity stabiliser.
 
+* loop filter transfer function: H(s) = kp + Ki/s
+* We treat the set-point/ADC value and DDS ASF as numbers in the range [0, 1]
+* For unipolar signals, the closed-loop voltage at the ADC's input should be between [+1V, +10V] (otherwise the user is expected to change the PGIA gain). The ADC offset from mid-range (0.5) is thus between [0.05, 0.5]
+* The closed-loop DDS ASF should be between [0.01, 1] (otherwise the user is expected to change the attenuator setting)
+* Make the approximation that the system in linear in DDS amplitude. This is slightly dodgy because: AOMs non-linear, and often operated in saturation to maximise diffraction efficiency; and, even ignoring that, single-pass AOMs are linear in DDS power. However, in practice the assumption of linearity is usually good to a factor of a few.
+* the DC open-loop (no loop filter) gain, G_ol, is typically in the range [0.05, 50]
+* Assume that the system (modulator etc) is "fast", so that the only significant phase shifts are due to the ADC input filters, PGIA and servo latency. This is typically fine, since the digital delay (ADC reading + DDS programming) is ~2.4us, which should be large compared with factors like AOM propagation delay (<~500ns for a well setup AOM). To do: add a troubleshooting note in the documentation, reminding users to check the rise-time on their photodiodes in case of problems with loop stability.
+* Assume that we always want to run the servo as fast as possible (e.g. we're not worried about noise due to the servo etc). > 10kHz is easily achievable with current Novogorny filters, even assuming 1us of time delay in the AOM and max PGIA gain. With a fast AOM, and assuming we move the second Novogorny filter to 1MHz cut-off, 50kHz should be achievable with 45deg of phase margin.
+* G_ol * ki/(2*pi*f0) = 1 => ki=2*pi*f0/G_ol => ki between [1e3, 1e7]
+* Assume that the P gain is used to add a zero near f0 to improve the phase margin => kp = ki/(2*pi*f0) = 1/G_ol => kp between [0.05, 50]
