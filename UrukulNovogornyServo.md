@@ -170,12 +170,3 @@ Provide an API for playing with/monitoring the IIR coefficients, ADC source, int
 
 Block diagram, illustrating the servo's use as a laser intensity stabiliser.
 
-* loop filter transfer function: H(s) = kp + Ki/s
-* We treat the set-point/ADC value and DDS ASF as numbers in the range [0, 1]
-* For unipolar signals, the closed-loop voltage at the ADC's input should be between [+1V, +10V] (otherwise the user is expected to change the PGIA gain). The ADC offset from mid-range (0.5) is thus between [0.05, 0.5]
-* The closed-loop DDS ASF should be between [0.01, 1] (otherwise the user is expected to change the attenuator setting)
-* the DC open-loop (no loop filter) gain, G_ol, is between [0.05, 50]
-* Assume that the system (modulator etc) is "fast", so that the only significant phase shifts are due to the ADC input filters, PGIA and servo latency. 
-* Assume that we always want to run the servo as fast as possible (e.g. we're not worried about noise due to the servo etc). The unity-gain crossover, f0, will generally be between roughly 10kHz and 200kHz depending on PGIA gain etc
-* G_ol * ki/(2*pi*f0) = 1 => ki=2*pi*f0/G_ol => ki between [1e3, 1e7]
-* Assume that the P gain is used to add a zero near f0 to improve the phase margin => kp = ki/(2*pi*f0) = 1/G_ol => kp between [0.05, 50]
