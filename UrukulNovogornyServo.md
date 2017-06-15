@@ -180,3 +180,4 @@ Block diagram, illustrating the servo's use as a laser intensity stabiliser.
 * Assume that we always want to run the servo as fast as possible (e.g. we're not worried about noise due to the servo etc). > 10kHz is easily achievable with current Novogorny filters, even assuming 1us of time delay in the AOM and max PGIA gain. With a fast AOM, and assuming we move the second Novogorny filter to 1MHz cut-off, 50kHz should be achievable with 45deg of phase margin.
 * G_ol * ki/(2*pi*f0) = 1 => ki=2*pi*f0/G_ol => ki between [1e3, 1e7]
 * Assume that the P gain is used to add a zero near f0 to improve the phase margin => kp = ki/(2*pi*f0) = 1/G_ol => kp between [0.05, 50]. This assumption is generally good to a factor of ~5 or so.
+* kp*fz/fs = kp*ki/(2*pi*kp*fs) = ki/(2*pi*fs). For the parameters I investigated, this was always above 10kHz/(1MSPS*G_ol) = 0.01/G_ol >~ 2e-4
