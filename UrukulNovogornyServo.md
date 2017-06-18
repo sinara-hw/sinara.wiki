@@ -22,7 +22,6 @@ There would be no need to write custom gateware or firmware to accelerate the fe
   * 1 x Kasli
   * 2 x Novogorny
   * 4 x Urukul
-  * 2 x other EEM, such as BNC or Zotino
 - There will be custom gateware optimized for maximum data rate out of
   Novogorny (8 channel synchronous sampling, source-synchronous data clock) and maximum update rate into Urukul (the (b) configuration with two
   IDC and quad-SPI)
@@ -31,19 +30,21 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 
 - For each ADC-DDS channel, we have a fixed number (at least 4, up to 16 if "conveniently possible") of "profiles" on Kasli each with a user-programmed frequency, phase and amplitude as well as individual filter gains, set points and accumulators.
 - Active profile for each channel is set via DRTIO.
+- Expose active profile on moninj.
 
 ### DDS (Urukul)
 
 - DDSs are reprogrammed with settings from the active profile at a constant rate of ~1MSPS. Double buffer FTW+ASF(+POW) in gateware and perform continuous update of the DDSs.
 - This restricts the configuration and usage of the DDS to **only** FTW/POW/ASF: fixed profile pins (single DDS register profile), no OSK (?), fixed IO_UPDATE schedule, no configurable DDS accu clear, "relative phase offset mode", no DRG (?), no DDS RAM (?), no fiddling with the DDS PLL, cos/sin...
 - DDS updates occur at deterministic times, but do not all need to occur at the same time.
-- Synchronous reset via DRTIO (AD9912) or specific SYNC sicruitry (AD9910) allow synchronisation of DDS update cycle with global RTIO clock.
+- Synchronous reset via DRTIO (AD9912) or specific SYNC circuitry (AD9910) allow synchronization of DDS update cycle with global RTIO clock.
 - Precise timing resolution provided by RF switches (assume switches closed when switching active profile or updating the profile registers)
 - Do FTW+ASF+POW updates in a single transaction (IO_UPDATE). Can not ditch POW for speed. AD9910 packages FTW/POW/ASF in one 64 bit profile register, need to update all three.
 - RF switch timing resolution: 10ns (RTIO coarse).
 - Estimate update interval for QSPI and 125 MHz RTIO coarse:
   `16 ns*(8 instruction + 64 FTW/POW/ASF) = 1.168 µs` plus some overhead.
 - Expose FTW/ASF on moninj.
+- Initial configuration machinery (SYNC, PLL) for the DDS. Hard-coded set-up.
 
 ### ADC (Novogorny)
 
@@ -53,12 +54,13 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - Oversampling is not a requirement of this design.
 - Novogorny PGIA gain and attenuators not touched by servo
 - Expose data on moninj.
+- Hard-coded CONV timing, LVDS frequency for simplicity.
 
 ### Filter
 
 - PI loop-filter (first order IIR) used to steer the programmed profile amplitude using ASF so that the ADC reaches the setpoint.
 - Python support to generate IIR coefficients from PI "physicist parameters".
-- Tie the IIRs to the DDS amplitude channels, then route the ADC matrix to their inputs. If the crossbar fabric for the routing from ADCs to the IIRs/DDSs is to costly then do fixed routing, with fixed EEM-IDC and ADC:IIR:DDS assignment.
+- Tie the IIRs to the DDS ASF channels and route the ADC matrix to the filter inputs. If the crossbar fabric for the routing from ADCs to the IIRs/DDSs is too costly then do fixed routing, with fixed EEM-IDC and ADC:IIR:DDS assignment.
 - Support multiple DDS channels sharing the same ADC input.
 - Adjustable gains and set-points and independent accumulators (integrators) for each channel and each profile.
 - Anti-wind-up functionality (don't integrate further when output railed).
@@ -70,8 +72,9 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - Smart linkage of Urukul RF switches and IIR action: servo for active channel/profile enabled when the RF switch is open. Configurable/fixed (~1-10 µs) delay between switch opening and servo activating to allow for transients, AOM propagation, photodiode settling etc.
 - "Integrator hold" logic is: integrator active if profile active AND RF switch has been open for channel-specific delay AND (per-channel) integrator enabled bit set. **Integrator enabled bit must be settable in real time. Use case for this is lasers which must be on at the same time, and also share a photodiode. Need to servo one, then the other.**
 - Non-real time readout and (less important) override of IIR filter output. Use cases for this and the integrator enable bit: diagnostics/debugging; setting the DDS output to a particular power for aligning AOMs/fibre coupling/etc.
-- Setpoint, output/accumulator: 16 bit min, 18 bit internal
-- Coefficient dynamic range: 16 bit min, 25 bit internal (to resolve minimum `k*f = 1e-4` (k: proportional gain; f: integrator corner divided by data rate)
+- Setpoint, output: 16 bit min
+- Coefficient dynamic range: 19 bit min (to cover the use case below)
+- Single width multipliers (18x25).
 - Expose setpoint, coefficients, active profile, ADC source, output on moninj.
 
 ### Interface/gateware implementation
@@ -82,13 +85,13 @@ There would be no need to write custom gateware or firmware to accelerate the fe
   * 6 BRAMs `16 * 4 x 18 bit`: POW, setpoint, measured, IIR x1,y0,y1
 - Timing should be constant and there should be no timing cross-talk. Disabled channels will not allow the others to run faster. The sequencer will just skip them.
 - Since speed is allocated to support 16 concurrent channels per Kasli, we can do a single first order IIR engine with three double-width multipliers (25x(2x18)) and BRAMs for coefficients/states. There would be 8 coarse RTIO cycles left to do one IIR iteration.
-- The IIR could even time-share a single multiplier and do each multiplication in two cycles, in a typical MAC architecture... Optimal structure TBD.
-- Timing quirk: if the ADC channels are read out 0,2,4,6 and then 1,3,5,7 and the DDS are updated 0-7 in parallel, then, if DDS0 uses ADC7 as input, it can only run its IIR iteration after all ADCs have been read. I.e. **within one ADC-to-DDS cycle** there can be no overlap/pipeline accross channels. Also, if all DDS channels use ADC7, then we have to wait for the complete read-out before doing any IIR iterations and before doing any DDS update.
-- For 125 MHz RTIO, the minimum delays will be 0.768 µs for ADC readout, 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates. The pipeline would have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. If ADC,IIR,DDS are done in sequence, the latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters.
+- The IIR could even time-share a single multiplier and do each multiplication in two cycles, in a typical MAC architecture... Optimal structure to be chosen for simple and rapid implementation.
+- Timing quirk: if the ADC channels are read out 0,2,4,6 and then 1,3,5,7 and the DDS are updated 0-7 in parallel, then, if DDS0 uses ADC7 as input, it can only run its IIR iteration after all ADCs have been read. I.e. an ADC-IID-DDS cycle needs to be completely sequential. (If all DDS channels use ADC7, then we have to wait for the complete read-out before doing any IIR iterations and before doing any DDS update.)
+- For 125 MHz RTIO, the minimum delays will be 0.768 µs for ADC readout (250 MHz LVDS data clock), 0.896 µs for all 16 IIR computations (with maximum sharing), and 1.168 µs for DDS updates (62.5 MHz SPI data clock). The pipeline would have three stages (ADC, IIR, DDS) and therefore the sample rate and throughput will be limited by DDS updates to ~0.856 MSPS. If ADC,IIR,DDS are done in sequence, the latency from input to output will be three times the stage latency (3.5 µs), resulting in a loop bandwidth of about 100 kHz (pi phase shift at 142 kHz). This does not include any delays in the analog filters.
 - If resources/timing allow, pack the IIR and ADC into one pipeline stage and the DDS update into the other. This would increase the bandwidth by a third.
 - Beating between the pipeline stages (if they are run at different rates) should be avoided.
 - Since the ASF occupies the MSB of the 64 bit profile register on the AD9910, we could do LSB first, and overlap both ADC sample+transfer and IIR for all channels with the transfer of the previous ASF, IO_UPDATE, new FTW and new POW. In that case latency could be comparable to just one DDS update cycle. But this requires some serious pipeline and BRAM access planning.
-- To "adjust lasers with PI filter off": use a profile with zero proportional gain, zero integrator corner and the IIR offset seed.
+- To "adjust lasers with PI filter off": use a profile with unit proportional gain, zero integrator corner and fixed-0 as the ADC input.
 
 #### RTIO channels
 
@@ -119,49 +122,51 @@ There needs to be a mechanism/API/information that allows the targeted schedulin
 
 ### API/UI/GUI
 
-Provide an API for playing with/monitoring the IIR coefficients, ADC source, integrator enable, active profile, setpoint, output setting/readback, monitoring. FTW, POW. Implement and use [scalable moninj](https://github.com/m-labs/artiq/issues/676).
+Provide an API for playing with/monitoring the IIR coefficients, ADC source, integrator enable, active profile, setpoint, output, FTW.
+
+Needs [scalable moninj](https://github.com/m-labs/artiq/issues/676).
 
 ### TBD
 
-- Initial configuration machinery (registers, SYNC) for the DDS?
 - RTIO readback of current ADC values, DDS ASFs. Not part of the basic servo proposal: when input DMA lands, use this to implement "scope" functionality for tuning gains.
-- Moninj support.
 
 ### Work plan
 
-1. Resource usage and feasibility (without hardware, ASAP)
-  * Sketch and prototype filter: first order IIR core with coefficients, anti-windup, saturation behavior, as per specification above.
-    * Demonstrate in simulation, testbench.
-    * Demonstrate PI coefficient dynamic range.
-    * Demonstrate PI transfer function with testbench.
-    * Demonstrate sufficiently small loop delay.
-    * Synthesize mock-up for XC7A50T.
-  * Profile and channel sequencer, IIR time-sharer, setpoint/coefficient/state
-    storage.
-    * Demonstrate full-rate, all channels, any profile in simulation.
-    * Demonstrate sufficiently small loop delay.
-    * Synthesize mock-up for XC7A50T.
-  * Urukul QSPI interface, FTW/POW storage.
-    * Demonstrate serializer in simulation, synthesize mock-up for XC7A50T.
-    * Demonstrate sufficiently small delay.
-  * Novogorny quad-LVDS interface.
-    * Demonstrate deserializer in simulation, synthesize mock-up for XC7A50T.
-    * Demonstrate sufficiently small delay.
-  * Design RTIO interface to profiles/channels/sequencer/globals.
-    * Determine resource usage, synthesize mock-up for XC7A50T, including ARTIQ
-      core device gateware.
+#### Design
 
-2. With Novogorny: implement gateware to stream per channel over quad-LVDS, moninj support.
-  * Demonstrate with explicit and independent read-out of streamed samples via input-RTIO.
-3. With Urukul: implement gateware to stream FTW+POW+ASF updates over QSPI, moninj support.
+Initial design, resource usage, and feasibility (without hardware, ASAP)
+
+1. Sketch and prototype filter: first order IIR core with coefficients, anti-windup, saturation behavior.
+  * Demonstrate in simulation, testbench.
+  * Demonstrate PI coefficient dynamic range.
+  * Demonstrate PI transfer function with testbench.
+  * Demonstrate sufficiently small loop delay.
+  * Synthesize mock-up for XC7A50T.
+2. Profile and channel sequencer, IIR time-sharer, setpoint/coefficient/state
+  storage.
+  * Demonstrate full-rate, all channels, any profile in simulation.
+  * Demonstrate sufficiently small loop delay.
+  * Synthesize mock-up for XC7A50T.
+3. Urukul QSPI interface, FTW/POW/ASF storage.
+  * Demonstrate serializer in simulation, synthesize mock-up for XC7A50T.
+  * Demonstrate sufficiently small delay.
+4. Novogorny quad-LVDS interface.
+  * Demonstrate deserializer in simulation, synthesize mock-up for XC7A50T.
+  * Demonstrate sufficiently small delay.
+5. Design RTIO interface to profiles/channels/sequencer/globals.
+  * Determine resource usage, synthesize mock-up for XC7A50T, including ARTIQ
+    core device gateware.
+
+#### Implementation
+
+1. With Novogorny: stream samples over quad-LVDS into servo, sample monitoring.
+  * Demonstrate channel monitoring.
+2. With Urukul: stream FTW+POW+ASF updates from servo/RTIO over QSPI, monitoring and injection.
   * Demonstrate RTIO functionality.
-4. Single profile/single channel/fixed parameters PI loop.
+  * Demonstrate monitoring and injection.
+3. Multichannel/multiprofile/RTIO-controlled servo, ADC/DDS system integration, servo monitoring and injection.
   * Demonstrate on hardware.
   * Test-bench with HITL.
-5. Complete multichannel/multiprofile/RTIO full integration.
-  * Demonstrate on hardware.
-  * Test-bench with HITL.
-6. UI/applet for Servo tweaking and monitoring.
 
 
 ### Case study: laser intensity servo

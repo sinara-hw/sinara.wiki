@@ -132,7 +132,7 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 
 CS decoder assignment:
 
-0. None, driven by CS0-2 pull downs
+0. None (also activated by CS0-2 pull downs)
 1. SR0 (4x RF switch SW0-3 XOR, 4x3 DDS0-3:PROFILE[2:0]): 16 bit
 2. SR1 (4x front panel LEDs, 1x clock sel, 1x RESET, 1xIO_RESET, 4x EXT_PWR_DOWN, 4x DRCTL, 4x DRHOLD, 4x OSK): 24 bit
 3. ATT0-3 daisy chain
