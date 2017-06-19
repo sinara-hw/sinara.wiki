@@ -44,7 +44,12 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 - Estimate update interval for QSPI and 125 MHz RTIO coarse:
   `16 ns*(8 instruction + 64 FTW/POW/ASF) = 1.168 µs` plus some overhead.
 - Expose FTW/ASF on moninj.
-- Initial configuration machinery (SYNC, PLL) for the DDS. Hard-coded set-up.
+- Initial configuration machinery (SYNC, PLL) for the DDS. Hard-coded set-up. Initial suggestion for DDS register values:
+| Register | Value | Comment |
+| :---        |     :---:      |          ---: |
+| 0x00 (CFR1) | 0x00 40 00 02 | inverse sinc enabled,  no autoclear phase accumulator, 3-wire SPI |
+| 0x01 (CFR2) | 0x       |  |
+
 
 ### ADC (Novogorny)
 
