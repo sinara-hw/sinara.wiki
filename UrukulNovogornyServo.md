@@ -195,3 +195,20 @@ Block diagram, illustrating the servo's use as a laser intensity stabiliser.
 * `G_ol * ki/(2*pi*f0) = 1 => ki=2*pi*f0/G_ol => ki` between [1e3, 1e7]
 * Assume that the P gain is used to add a zero near f0 to improve the phase margin => `kp = ki/(2*pi*f0) = 1/G_ol => kp` between [0.05, 50]. This assumption is generally good to a factor of ~5 or so.
 * `kp*fz/fs = kp*ki/(2*pi*kp*fs) = ki/(2*pi*fs)`. For the parameters I investigated, this was always above `20kHz/(1MSPS*G_ol) = 0.02/G_ol >~ 4e-4`
+
+
+### Set-up/troubleshooting guide
+
+WIP/to do...
+
+1. Calibrate the ADC + photodiode
+  - Using laser power meter....
+2. Measure the open-loop gain
+3. Set P and I gains
+4. Check step response and optimise
+
+Troubleshooting:
+- The main causes of problems are slow components in the feedback loop, or having an extremely high open-loop gain.
+- Is open-loop gain too high? Change DDS attenuator
+- Is AOM latency too high? Do a better job of aligning
+- Is photodiode slow? Check on scope
