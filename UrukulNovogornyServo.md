@@ -51,7 +51,9 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 | 0x00 (CFR1) | 0x00 40 00 02 | inverse sinc enabled,  no autoclear phase accumulator, 3-wire SPI |
 | 0x01 (CFR2) | 0x01 40 00 00 | ASF, SYNC_CLK, SYNC_SMP_ERR enabled |
 | 0x02 (CFR3) | 0x35 38 81 14 | REF_CLK high current drive, VCO 5 (1GHz), Icp=387uA (not optimised), PLL enabled N=10 (100MHz REF_CLK), REF_CLK divider disabled |
-
+| 0x03 (AUX_DAC) | 0x00 00 00 7F | 20.07mA |
+| 0x04 (IO_UPDATE) | don't care | ineffective |
+| 0x0A (multi-chip sync) | TBD | ? |
 
 ### ADC (Novogorny)
 
