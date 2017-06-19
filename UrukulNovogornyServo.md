@@ -135,9 +135,13 @@ Provide an API for playing with/monitoring the IIR coefficients, ADC source, int
 
 Needs [scalable moninj](https://github.com/m-labs/artiq/issues/676).
 
-### TBD
+### 'scope functionality:
 
-- RTIO readback of current ADC values, DDS ASFs. Not part of the basic servo proposal: when input DMA lands, use this to implement "scope" functionality for tuning gains.
+Beyond the scope of the initial contract, but would be a nice feature to have in the future.
+
+Use cases:
+- **Tuning up loop filters**: record the ADC values in real time while stepping the set-point. Use input DMA?
+- **Diagnostics**: it would be great to be able to record the ADC values during an experiment to help identify/track down issues (noise eater ringing/railing DDS glitches/etc). Trigger-able recording of all ADC values to something like 4k samples deep, for later non-real-time readout. Potentially allow the acquisition rate to be a programmable fraction of the ADC sample rate.
 
 ### Work plan
 
