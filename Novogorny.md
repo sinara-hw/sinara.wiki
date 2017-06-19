@@ -4,7 +4,7 @@ Multi-channel ADC, codenamed *Novogorny*. This is intended to be a medium-perfor
 
 Draft specification below, based on the discussion at [#153](../issues/153):
 - **ADC**: [LTC2335-16](http://www.linear.com/docs/47653)
-- **Channel-count**: 8-channel 
+- **Channel-count**: 8-channel
 - **Connectors**: insulated BNCs, front panel layout based on 3U_BNC module
 - **Resolution**: 16-bit, with RMS noise and drift in a +-1K "typical lab environment" <~ a few LSB.
 - **Sample rate**: >100kSPS for a single channel (aiming at 1 MSPS)
@@ -28,7 +28,7 @@ IDC1:
   * CS just PGIA-SR
 
 IDC2:
-  * CLKOUT+- LVDS
+  * CLKOUT+- LVDS (on a clock capable Kasli pin)
   * SDOB+- LVDS
   * SDOC+- LVDS
   * SDOC+- LVDS

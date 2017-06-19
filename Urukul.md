@@ -143,7 +143,7 @@ CS decoder assignment:
 
 #### IDC1 (optional)
 
-* SYNC_CLK0 from DDS0
+* SYNC_CLK0 from DDS0 (on a clock-capable Kasli pin)
 * SYNC_OUT from DDS0
 * SYNC_IN to DDS0-3
 * IO_UPDATE_RET (loopback of IO_UPDATE to Kasli to determine round trip delay)
@@ -162,7 +162,7 @@ Quad SPI bus providing control of all 4 DDSs.
 
 * CLK
 * MOSI0
-* MISO 
+* MISO
 * CS_DDS (all DDS selected at the same time)
 * MOSI1
 * MOSI2
