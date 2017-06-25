@@ -9,20 +9,20 @@
 | 2. | Sayma RTM | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| [testing #224](https://github.com/m-labs/sinara/issues/224) |  May 2017 | assembly of remaining 8 |
 | 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA|  routing  |  June 2017 | review |
 | 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| schematics done, funding in preparation | May 2017  | review |
-| 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | tested [#187](https://github.com/m-labs/sinara/issues/187) | May 2017 | thermal tests |
-| 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | proto production | June 2017 | tests |
-| 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  tested [#187](https://github.com/m-labs/sinara/issues/187) | March 2017 | thermal tests |
-| 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | Proto production | June 2017 | tests |
-| 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | 90% tested [#187](https://github.com/m-labs/sinara/issues/187) | March 2017 | tests |
-| 10. | PCB_3U_ADC |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | proto production | May 2017 | tests |
+| 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
+| 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | proto delivered | June 2017 | tests |
+| 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
+| 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | proto delivered | June 2017 | tests |
+| 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | 100% tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
+| 10. | PCB_3U_ADC |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | proto delivered | June 2017 | tests |
 | 11. | PCB_3U_DDS | 3U extension module for Kasli/VHDCI breakout with single channel 1 GS/s DDS |   schematic review |  | review |
 | 12. | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch |  |  | review |
-| 13. | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | 90% tested | March 2017 | tests |
+| 13. | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | 95% tested | June 2017 | tests |
 | 14. | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done | May 2017 | review |
-| 15. | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | March 2017 | delivery |
-| 16. | PCB_mezzanine_ analog_allaki | AFE for Sayma RTM | schematics and layout done | May2017 | review|
-| 17. | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | May 2017 | tests |
+| 15. | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | August 2017 | tests |
+| 16. | PCB_mezzanine_ analog_allaki | AFE for Sayma RTM | schematics and layout done | August 2017 | proto production|
+| 17. | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | June 2017 | tests |
 | 18. | PCB_mezzanine_ clock | clock module for Sayma RTM | not started | ?? | review |
-| 19. | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | May 2017 | tests |
+| 19. | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | June 2017 | tests |
 | 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | proto delivered | May 2017 | tests |
-| 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | schematics done, firmware development | May 2017 | layout|
+| 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | schematics done, firmware development, mechincal design | June 2017 | layout|
