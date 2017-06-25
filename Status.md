@@ -18,7 +18,7 @@
 | 11. | PCB_3U_DDS | 3U extension module for Kasli/VHDCI breakout with single channel 1 GS/s DDS |   schematic review |  | review |
 | 12. | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch |  |  | review |
 | 13. | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | 95% tested | June 2017 | tests |
-| 14. | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done | May 2017 | review |
+| 14. | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done | August 2017 | proto production |
 | 15. | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | August 2017 | tests |
 | 16. | PCB_mezzanine_ analog_allaki | AFE for Sayma RTM | schematics and layout done | August 2017 | proto production|
 | 17. | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | June 2017 | tests |
