@@ -8,7 +8,7 @@
 | 1. | Sayma AMC | AMC module with Kintex US FPGA, FMC, RTM and 2 SFPs | [testing #224](https://github.com/m-labs/sinara/issues/224) |   June 2017 | assembly of remaining 8|
 | 2. | Sayma RTM | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| [testing #224](https://github.com/m-labs/sinara/issues/224) |  August 2017 | assembly of remaining 8 |
 | 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA|  routing  |  June 2017 | review |
-| 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| schematics done, funding in preparation | May 2017  | review |
+| 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| schematics done, funding in preparation | August 2017  | review |
 | 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
 | 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | proto delivered | June 2017 | tests |
 | 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
