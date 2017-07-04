@@ -38,7 +38,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 * Temporal resolution, FTW/POW updates: 100 ns
 * Temporal resolution RF switch: 100 ns
 * Jitter RF switch: 10 ns
-
+* Some AD9912 measurements: http://www.rubiola.org/pdf-slides/2012C-IFCS-DDS.pdf
 
 ## Front panel
 
