@@ -10,7 +10,7 @@
 | 3. | Metlino | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA|  routing  |  June 2017 | review |
 | 4. | Kasli | 3U stand-alone board with Artix FPGA and up to 8 extension modules| schematics done, funding in preparation | August 2017  | review |
 | 5. | PCB_3U_BNC | 3U extension module for Kasli/VHDCI breakout with 8 BNC and LVTTL@50Ohm | tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
-| 6. | PCB_3U_DAC | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | proto delivered | June 2017 | tests |
+| 6. | PCB_3U_DAC Zotino) | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | testing [#227] | June 2017 | tests |
 | 7. | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
 | 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | proto delivered | June 2017 | tests |
 | 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | 100% tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
