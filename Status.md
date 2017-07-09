@@ -15,14 +15,14 @@
 | 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | proto delivered | June 2017 | tests |
 | 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | 100% tested [#187](https://github.com/m-labs/sinara/issues/187) | June 2017 | production |
 | 10. | PCB_3U_ADC (Novogorny) |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | testing [#226](https://github.com/m-labs/sinara/issues/226) | June 2017 | tests |
-| 11. | PCB_3U_DDS | 3U extension module for Kasli/VHDCI breakout with single channel 1 GS/s DDS |   schematic review |  | review |
+| 11. | PCB_3U_DDS (Urukul) | 3U extension module for Kasli/VHDCI breakout with single channel 1 GS/s DDS |   schematic review |  | review |
 | 12. | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch |  |  | review |
 | 13. | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | 95% tested | June 2017 | tests |
 | 14. | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done | August 2017 | proto production |
 | 15. | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | August 2017 | tests |
 | 16. | PCB_mezzanine_ analog_allaki | AFE for Sayma RTM | schematics and layout done | August 2017 | proto production|
-| 17. | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | June 2017 | tests |
-| 18. | PCB_mezzanine_ clock | clock module for Sayma RTM | not started | ?? | review |
+| 17. | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | testing [#216](https://github.com/m-labs/sinara/issues/216) | June 2017 | tests |
+| 18. | PCB_mezzanine_ clock | clock module for Sayma RTM | Oxford project completed | September 2017 | layout |
 | 19. | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | June 2017 | tests |
 | 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | proto delivered | May 2017 | tests |
 | 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | schematics done, firmware development, mechincal design | June 2017 | layout|
