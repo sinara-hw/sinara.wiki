@@ -12,32 +12,32 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 # R1 Quantities
 
 ## ARTIQ Master
-|                  | OptIClock | Freiburg | Oxford | ARL | NIST |
-|------------------|-----------|----------|--------|-----|------|
-[Kasli](Kasli)     | 2         | 1        |   6    | 2   |      |
-[Metlino](Metlino) |           |          |   3    | 2   |      |
+|                  | QUARTIQ | Freiburg | Oxford | ARL | NIST |
+|------------------|---------|----------|--------|-----|------|
+[Kasli](Kasli)     | 4       | 1        |   6    | 2   |      |
+[Metlino](Metlino) |         |          |   3    | 2   |      |
 
 ## Sayma
-|                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
-|-----------------------------------|-----------|----------|--------|-----|------|
-[Sayma](Sayma)                      |           |          |   14   | 4   |      |
-[clock mezzanine](ClockMezzanines)  |           |          |    5   | 4   |      |
-[Baikal](Baikal)                    |           |          |    3   | 1   |      |
-[Allaki AFE](SaymaAFE)              |           |          |    56  | 8   |      |
-[Nanoga AFE](SaymaAFE)              |           |          |     5  |     |      |
+|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST |
+|-----------------------------------|---------|----------|--------|-----|------|
+[Sayma](Sayma)                      |         |          |   14   | 4   |      |
+[clock mezzanine](ClockMezzanines)  |         |          |    5   | 4   |      |
+[Baikal](Baikal)                    |         |          |    3   | 1   |      |
+[Allaki AFE](SaymaAFE)              |         |          |    56  | 8   |      |
+[Nanoga AFE](SaymaAFE)              |         |          |     5  |     |      |
 
 
 ## Eurocard Extension Modules (EEMs) and Accessories
-|                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
-|-----------------------------------|-----------|----------|--------|-----|------|
-[VHDCI](VHDCICarrier)               |           |          | 5      | 2   | 1    |
-[Urukul DDS](Urukul)                | 2         | 1-2      | 6      |     |      |
-[Novogorny ADC](Novogorny)          |           |          | 5      | 2   | 1    |
-[Zotino DAC](Zotino)                | 2         | 1        | 10     | 4   | 1    |
-[BNC](EEM_BNC)                      | 4         |          | 15     | 6   |      |
-[SMA](EEM_SMA)                      |           | 1        |        | 6   | 3    |
-[RJ45](EEM_RJ45_LVDS)               |           |          | 6      | 2   | 2    |
-[RFPA](RFPA)                        |           |          |  15    | 1   |      |
+|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST |
+|-----------------------------------|---------|----------|--------|-----|------|
+[VHDCI](VHDCICarrier)               |         |          | 5      | 2   | 1    |
+[Urukul DDS](Urukul)                | 4       | 1-2      | 6      |     |      |
+[Novogorny ADC](Novogorny)          | 4       |          | 5      | 2   | 1    |
+[Zotino DAC](Zotino)                | 2       | 1        | 10     | 4   | 1    |
+[BNC](EEM_BNC)                      | 8       |          | 15     | 6   |      |
+[SMA](EEM_SMA)                      | 1       | 1        |        | 6   | 3    |
+[RJ45](EEM_RJ45_LVDS)               |         |          | 6      | 2   | 2    |
+[RFPA](RFPA)                        |         |          |  15    | 1   |      |
 
 # R0 Quantities
 - "Closed" indicates date R0 order took place
