@@ -138,3 +138,9 @@ If e.g. Kasli is plugged into slot 0, it drives all four groups from there.
 Then if e.g. a single-link EEM is pliugged into slot 1, it will claim only
 link 1. A double-link EEM plugged into slot 6 would claim links 2 and 3.
 An N-link EEM requires that the N-1 slots to the right of it are empty.
+
+
+## IDC-to-DIN mezzanine
+
+To clean up the wiring in the rack, one could design a simple mezzanine for Kasli (or the VHDCI carrier) that plugs into its IDC-EEM connectors (four or 8) and then routes them through another (or two) DIN connectors to the backplane.
+The backplane would then do all the wiring for EEMs significantly reducing the ribbon rats nest.
