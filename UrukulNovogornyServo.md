@@ -149,6 +149,8 @@ Use cases:
 
 Initial design, resource usage, and feasibility (without hardware, ASAP)
 
+The initial design is developed outside Sinara or Artiq. It is hosted at https://github.com/m-labs/nu-servo.
+
 1. Sketch and prototype filter: first order IIR core with coefficients, anti-windup, saturation behavior.
   * Demonstrate in simulation, testbench.
   * Demonstrate PI coefficient dynamic range.
