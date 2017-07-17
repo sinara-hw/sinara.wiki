@@ -22,24 +22,27 @@ Carrier PCBs expose several IDC Electrical Interfaces (see below) that supply po
 
 # EEM IDC Electrical Interface
 
-Extension modules connect to the Carrier via an IDC ribbon cable (2x15 100 mil). Cable pitch is 1.27mm, connector pitch is 2.54. 
+Extension modules connect to the Carrier via an IDC ribbon cable (2x15 with 100 mil pin-to-pin spacing and 50 mils wire-to-wire spacing). 
 
 Pin header:
 
-| Function | Comment    | Pin(s) |
+| Function | Comment    | Pin(s) | pin designation if used for SPI |
 | -------- | ---------- | ------ |
 | GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 |
 | +12V     | 500mA max  | 28, 29 |
 | +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 |
 | I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) |
-| LDVS_0    | LVDS, bi-directional (SCLK0, clock-capable) | 2 (P), 3 (N) |
-| LDVS_1    | LVDS, bi-directional (MOSI0) | 5 (P), 6 (N) |
-| LDVS_2    | LVDS, bi-directional (MISO0) | 8 (P), 9 (N) |
-| LDVS_3    | LVDS, bi-directional (CS0) | 11 (P), 12 (N) |
-| LDVS_4    | LVDS, bi-directional (SCLK1) | 14 (P), 15 (N) |
-| LDVS_5    | LVDS, bi-directional (MOSI1) | 17 (P), 18 (N) |
-| LDVS_6    | LVDS, bi-directional (MISO1) | 20 (P), 21 (N) |
-| LDVS_7    | LVDS, bi-directional (CS1) | 23 (P), 24 (N) |
+| LDVS_0    | LVDS, bi-directional | 2 (P), 3 (N) | SCLK0, clock-capable |
+| LDVS_1    | LVDS, bi-directional  | 5 (P), 6 (N) | MOSI0 |
+| LDVS_2    | LVDS, bi-directional  | 8 (P), 9 (N) | MISO0 |
+| LDVS_3    | LVDS, bi-directional  | 11 (P), 12 (N) | CS0 |
+| LDVS_4    | LVDS, bi-directional | 14 (P), 15 (N) | CS1 |
+| LDVS_5    | LVDS, bi-directional | 17 (P), 18 (N) | |
+| LDVS_6    | LVDS, bi-directional | 20 (P), 21 (N) | |
+| LDVS_7    | LVDS, bi-directional | 23 (P), 24 (N) | |
+
+LVDS is compatible with 1.8V, 2.5 and 3.3V bank supply.
+Metlino and Kasli utilise 1.8V FPGA bank supply.
 
 Each EEM peripheral has an EEPROM on its I2C bus for identification.
 
@@ -87,7 +90,7 @@ Following is a summary of a proposed backplane. Note that presently there is no 
  * [Backplane design discussion, issue #129](https://github.com/m-labs/sinara/issues/129)
  * [Second backplane discussion, issue #168](https://github.com/m-labs/sinara/issues/168)
 
-The 96 position DIN 41612 connector from Kasli should be used to supply
+The 96 position DIN 41612 or 170(stacked 340) position AMC connector from Kasli  should be used to supply
 backplane-compatible EEMs. Supporting the backplane from an EEM is optional.
 Depending on electrical simplicity an EEM could opt to support IDC _and_
 backplane signaling as a runtime alternative, or as a fixed design choice.
