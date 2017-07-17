@@ -26,20 +26,20 @@ Extension modules connect to the Carrier via an IDC ribbon cable (2x15 with 100 
 
 Pin header:
 
-| Function | Comment    | Pin(s) | pin designation if used for SPI |
-| -------- | ---------- | ------ | ------- |
-| GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 | |
-| +12V     | 500mA max  | 28, 29 | |
-| +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 | |
-| I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) | |
-| LDVS_0    | LVDS, bi-directional | 2 (P), 3 (N) | SCLK0, clock-capable |
-| LDVS_1    | LVDS, bi-directional  | 5 (P), 6 (N) | MOSI |
-| LDVS_2    | LVDS, bi-directional  | 8 (P), 9 (N) | MISO |
-| LDVS_3    | LVDS, bi-directional  | 11 (P), 12 (N) | CS0 |
-| LDVS_4    | LVDS, bi-directional | 14 (P), 15 (N) | CS1 |
-| LDVS_5    | LVDS, bi-directional | 17 (P), 18 (N) | |
-| LDVS_6    | LVDS, bi-directional | 20 (P), 21 (N) | |
-| LDVS_7    | LVDS, bi-directional | 23 (P), 24 (N) | |
+| Function | Comment    | Pin(s) | pin designation if used for SPI | RJ45 SPI |
+| -------- | ---------- | ------ | ------- | ----- |
+| GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 | | |
+| +12V     | 500mA max  | 28, 29 | | |
+| +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 | | |
+| I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) | | |
+| LDVS_0    | LVDS, bi-directional | 2 (P), 3 (N) | SCLK0, clock-capable | SCLK0, clock-capable |
+| LDVS_1    | LVDS, bi-directional  | 5 (P), 6 (N) | MOSI | MOSI0 |
+| LDVS_2    | LVDS, bi-directional  | 8 (P), 9 (N) | MISO | MISO0 |
+| LDVS_3    | LVDS, bi-directional  | 11 (P), 12 (N) | CS0 | CS0 |
+| LDVS_4    | LVDS, bi-directional | 14 (P), 15 (N) | CS1 | SCLK1 |
+| LDVS_5    | LVDS, bi-directional | 17 (P), 18 (N) | | MOSI1 |
+| LDVS_6    | LVDS, bi-directional | 20 (P), 21 (N) | |MISO1 |
+| LDVS_7    | LVDS, bi-directional | 23 (P), 24 (N) | | CS1 | 
 
 LVDS is compatible with 1.8V, 2.5 and 3.3V bank supply.
 Metlino and Kasli utilise 1.8V FPGA bank supply.
