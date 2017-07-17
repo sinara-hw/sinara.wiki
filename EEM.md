@@ -27,14 +27,14 @@ Extension modules connect to the Carrier via an IDC ribbon cable (2x15 with 100 
 Pin header:
 
 | Function | Comment    | Pin(s) | pin designation if used for SPI |
-| -------- | ---------- | ------ |
-| GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 |
-| +12V     | 500mA max  | 28, 29 |
-| +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 |
-| I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) |
+| -------- | ---------- | ------ | ------- |
+| GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 | |
+| +12V     | 500mA max  | 28, 29 | |
+| +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 | |
+| I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) | |
 | LDVS_0    | LVDS, bi-directional | 2 (P), 3 (N) | SCLK0, clock-capable |
-| LDVS_1    | LVDS, bi-directional  | 5 (P), 6 (N) | MOSI0 |
-| LDVS_2    | LVDS, bi-directional  | 8 (P), 9 (N) | MISO0 |
+| LDVS_1    | LVDS, bi-directional  | 5 (P), 6 (N) | MOSI |
+| LDVS_2    | LVDS, bi-directional  | 8 (P), 9 (N) | MISO |
 | LDVS_3    | LVDS, bi-directional  | 11 (P), 12 (N) | CS0 |
 | LDVS_4    | LVDS, bi-directional | 14 (P), 15 (N) | CS1 |
 | LDVS_5    | LVDS, bi-directional | 17 (P), 18 (N) | |
