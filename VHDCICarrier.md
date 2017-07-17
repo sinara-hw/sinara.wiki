@@ -14,13 +14,13 @@ This carrier is compatible with Sinara [EEM](https://github.com/m-labs/sinara/wi
 
 Front panel connections:
 * Two VHDCI connectors, each routed to 4 extension headers. One VHDCI additionally routes to the backplane connector (?TODO?) 
-* I2C from each VHDCI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to an EEPROM
+* I2C from each VHDCI routed to TCA9548 8-ch multiplexer - one channel to each of the 4 extension headers and one to and EEPROM
 
 Rear connections:
-* EEM Carriers require a +12 V supply (60 W); power barrel connector is 2.50 mm ID (0.098"), 5.50 mm OD (0.217") (p/n CUI PJ-102BH), positive potential on center conductor. 
+* EEM Carriers require a +12 V supply (60 W); power barrel connector is 2.50 mm ID (0.098"), 5.50 mm OD (0.217") (p/n CUI PJ-102BH), positive potential on center conductor. The same type of connector is installed on front and rear side.
 
 Internal connections:
 * 8 IDC connectors for [EEM](https://github.com/m-labs/sinara/wiki/EEM)
 
-## Mockup:
-![obraz](https://cloud.githubusercontent.com/assets/4325054/21063737/7fe97eba-be57-11e6-9f20-85538f8e58cf.png)
+
+![obraz](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20VHDCI.PNG)
