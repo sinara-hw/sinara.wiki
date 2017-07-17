@@ -6,6 +6,7 @@ Features:
 - min pulse width 3ns, 
 - max 150MHz toggle rate with 50% duty cycle
 - IO direction switched in groups of 4 channels
+- panel width: 8HP
 
 
 Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_BNC).
