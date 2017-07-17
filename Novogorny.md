@@ -44,3 +44,6 @@ second.
 # [Novogorny](Novogorny) to [Urukul](Urukul) servo
 
 See [UrukulNovogornyServo](UrukulNovogornyServo).
+
+![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20ADC%20top.jpg)
+![PCB with shields](https://user-images.githubusercontent.com/4325054/27971587-87c2d018-6353-11e7-93d5-d11cb0cf230c.jpg)
