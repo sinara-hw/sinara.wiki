@@ -3,6 +3,8 @@
 An 8-channel RF power amplifier in a 2U 19'' rack chassis, designed for low power consumption. 
 
 ![Design mock up](images/RF_PA.png)
+![mechanical design](https://github.com/m-labs/sinara/blob/master/Drawings/8CHPA..JPG)
+
 ## Specification
 
 - **Bandwidth**: 40MHz to 500MHz
