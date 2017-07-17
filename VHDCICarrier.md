@@ -23,4 +23,4 @@ Internal connections:
 * 8 IDC connectors for [EEM](https://github.com/m-labs/sinara/wiki/EEM)
 
 
-![obraz](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20VHDCI.PNG)
+![obraz](https://github.com/m-labs/sinara/blob/master/Drawings/VHDCI%20carrier.png)
