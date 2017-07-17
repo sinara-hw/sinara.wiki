@@ -42,7 +42,7 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 
 ## Kasli and extensions
 
-Information about the Eurocard Extension Module (EEM) standard can be found [here](EEMs).
+Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM).
 
 ### Carriers
 
