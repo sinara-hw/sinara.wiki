@@ -10,31 +10,31 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 # R2 Quantities
 
 ## ARTIQ Master
-|                  | QUARTIQ | Freiburg | Oxford | ARL | NIST |
-|------------------|---------|----------|--------|-----|------|
-[Kasli](Kasli)     | 4       | 1        |   6    | 2   |      |
-[Metlino](Metlino) |         |          |   3    | 2   |      |
+|                  | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
+|------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
+[Kasli](Kasli)     | 4       | 1        |   6    | 2   |      |      |        |           |
+[Metlino](Metlino) |         |          |   3    | 2   |      |      |        |           |
 
 ## Sayma
-|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST |
-|-----------------------------------|---------|----------|--------|-----|------|
-[Sayma](Sayma)                      |         |          |   14   | 4   |      |
-[clock mezzanine](ClockMezzanines)  |         |          |    5   | 4   |      |
-[Baikal](Baikal)                    |         |          |    3   | 1   |      |
-[Allaki AFE](SaymaAFE)              |         |          |    56  | 8   |      |
-[Nanoga AFE](SaymaAFE)              |         |          |     5  | 1   |      |
+|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
+|-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
+[Sayma](Sayma)                      |         |          |   14   | 4   |      |      |        |           |
+[clock mezzanine](ClockMezzanines)  |         |          |    5   | 4   |      |      |        |           |
+[Baikal](Baikal)                    |         |          |    3   | 1   |      |      |        |           |
+[Allaki AFE](SaymaAFE)              |         |          |    56  | 8   |      |      |        |           |
+[Nanoga AFE](SaymaAFE)              |         |          |     5  | 1   |      |      |        |           |
 
 ## Eurocard Extension Modules (EEMs) and Accessories
-|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST |
-|-----------------------------------|---------|----------|--------|-----|------|
-[VHDCI](VHDCICarrier)               |         |          | 5      | 2   | 1    |
-[Urukul DDS](Urukul)                | 4       | 1-2      | 6      |     |      |
-[Novogorny ADC](Novogorny)          | 4       |          | 5      | 2   | 1    |
-[Zotino DAC](Zotino)                | 2       | 1        | 10     | 4   | 1    |
-[BNC](EEM_BNC)                      | 8       |          | 15     | 6   |      |
-[SMA](EEM_SMA)                      | 1       | 1        |        | 6   | 3    |
-[RJ45](EEM_RJ45_LVDS)               |         |          | 6      | 2   | 2    |
-[RFPA](RFPA)                        |         |          |  15    | 1   |      |
+|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
+|-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
+[VHDCI](VHDCICarrier)               |         |          |        |     |      |      |        |           |
+[Urukul DDS](Urukul)                | 4       | 1-2      | 6      |     |      |      |        |           |
+[Novogorny ADC](Novogorny)          | 4       |          | 5      | 2   | 1    |      |        |           |
+[Zotino DAC](Zotino)                | 2       | 1        | 10     | 4   | 1    |      |        |           |
+[BNC](EEM_BNC)                      |         |          |        |     |      |      |        |           |
+[SMA](EEM_SMA)                      |         |          |        |     |      |      |        |           |
+[RJ45](EEM_RJ45_LVDS)               |         |          |        |     |      |      |        |           |
+[RFPA](RFPA)                        |         |          |        |     |      |      |        |           |
 
 # R1 Quantities -- open until ___
 
@@ -44,7 +44,7 @@ Available PCB types are limited to those which have completed prototype testing 
 |                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
 |-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
 [VHDCI](VHDCICarrier)               |         |          | 6      | 2   |      |      |        |           | 
-[BNC](EEM_BNC)                      |         |          | 15     | 6   |      |      | 6      |           |
+[BNC](EEM_BNC)                      |         |          | 15     | 8   |      |      | 6      |           |
 [SMA](EEM_SMA)                      |         |          |        | 2   |      |      |        |           |
 [RJ45](EEM_RJ45_LVDS)               |         |          | 6      | 2   |      |      |        |           |
 
