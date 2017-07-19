@@ -1,15 +1,13 @@
 Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. To improve the economics of fabrication we are planning joint manufacturing/purchasing round soon. In the long run, we intend to find a commercial partner to manufacture and supply the hardware more conveniently.
 
-R0) prototype production round -- depending on PCB it may be too late to participate
-
-R1) First production round (v1.0). Summer 2017. 
-
-R2) Second production round. Maybe Winter 2017. 
+R0) prototype production round -- closed
+R1) First production round. 
+R2) Second production round. 
 
 
 Below are quantities for the various production rounds. Edit this wiki page to indicate your intentions. Note that to edit this page you need a github account and to join the sinara github project.
 
-# R1 Quantities
+# R2 Quantities
 
 ## ARTIQ Master
 |                  | QUARTIQ | Freiburg | Oxford | ARL | NIST |
@@ -26,7 +24,6 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 [Allaki AFE](SaymaAFE)              |         |          |    56  | 8   |      |
 [Nanoga AFE](SaymaAFE)              |         |          |     5  | 1   |      |
 
-
 ## Eurocard Extension Modules (EEMs) and Accessories
 |                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST |
 |-----------------------------------|---------|----------|--------|-----|------|
@@ -39,8 +36,20 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 [RJ45](EEM_RJ45_LVDS)               |         |          | 6      | 2   | 2    |
 [RFPA](RFPA)                        |         |          |  15    | 1   |      |
 
-# R0 Quantities
-- "Closed" indicates date R0 order took place
+# R1 Quantities -- open until ___
+
+Available PCB types are limited to those which have completed prototype testing as of 7/19/2017. 
+
+## Eurocard Extension Modules (EEMs) and Accessories
+|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
+|-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
+[VHDCI](VHDCICarrier)               |         |          | 6      | 2   |      |      |        |           | 
+[BNC](EEM_BNC)                      |         |          | 15     | 6   |      |      | 6      |           |
+[SMA](EEM_SMA)                      |         |          |        | 2   |      |      |        |           |
+[RJ45](EEM_RJ45_LVDS)               |         |          | 6      | 2   |      |      |        |           |
+
+
+# R0 Quantities -- closed
 
 |                                  | Closed | OptIClock | Freiburg | Oxford | ARL | NIST |
 |----------------------------------|--------|-----------|----------|--------|-----|------|
