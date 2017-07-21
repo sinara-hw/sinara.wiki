@@ -73,4 +73,5 @@ Nanoga's two inputs can either be operated in baseband or downconversion mode (s
 - Connectors
 
 ## Electrical
+* Suggest [ADL5375](http://www.analog.com/en/products/rf-microwave/iq-modulators-demodulators/iq-modulators/adl5375.html) IQ modulator.  Good intrinsic carrier/sideband rejection, relatively low temp coefficients, sufficient IF bandwidth, good I/Q linearity.  This is the chip used in the NIST Magtrap drive system.
 * Signal levels etc
