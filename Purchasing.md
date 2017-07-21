@@ -12,7 +12,7 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 ## ARTIQ Master
 |                  | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
 |------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
-[Kasli](Kasli)     | 4       | 1        |   6    | 2   |      |      |        |           |
+[Kasli](Kasli)     | 4       | 1        |   6    | 2   |  1   |      |        |           |
 [Metlino](Metlino) |         |          |   3    | 2   |      |      |        |           |
 
 ## Sayma
@@ -28,7 +28,7 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 |                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
 |-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
 [VHDCI](VHDCICarrier)               |         |          |        |     |      |      |        |           |
-[Urukul DDS](Urukul)                | 4       | 1-2      | 6      |     |      |      |        |           |
+[Urukul DDS](Urukul)                | 4       | 1-2      | 6      |     | 1    |      |        |           |
 [Novogorny ADC](Novogorny)          | 4       |          | 5      | 2   | 1    |      |  1     |           |
 [Zotino DAC](Zotino)                | 2       | 1        | 10     | 4   | 1    |      |  1     |           |
 [BNC](EEM_BNC)                      |         |          |        |     |      |      |        |           |
