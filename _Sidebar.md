@@ -20,7 +20,7 @@
 [Misc uTCA hardware](uTCAMisc)  
 [Planned uTCA hardware](uTCAPlanned)  
 
-## Eurocard Ecosystem
+## Eurocard Extension Modules [EEM](EEM)
 
 [Overview](EEM)
 
