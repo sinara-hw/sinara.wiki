@@ -35,6 +35,7 @@
 [_Koster_](Koster): Camera Link  
 [_Mirny_](Mirny): microwave synthesiser  
 [_Urukul_](Urukul): DDS  
+[_UrukulNovogornyServo_](UrukulNovogornyServo): Servo
 [_Sary_](Sary): SPI hub  
 [_Berdenish_](Berdenish): I2C hub  
 
