@@ -1,6 +1,6 @@
 #  Urukul DDS extension
 
-![](https://cloud.githubusercontent.com/assets/4325054/26056705/c54f1178-3976-11e7-8d4b-84065c1de8b6.png)
+![Urukul Sketch Rendering](images/urukul_sketch_v0.png)
 
 Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
