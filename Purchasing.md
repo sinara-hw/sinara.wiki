@@ -44,8 +44,8 @@ Available PCB types are limited to those which have completed prototype testing 
 |                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
 |-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
 [VHDCI](VHDCICarrier)               |         |          | 6      | 2   |      |      |        |           | 
-[BNC](EEM_BNC)                      |         |          | 15     | 8   |      |      | 6      |           |
-[SMA](EEM_SMA)                      |         |          |        | 2   |      |      |        |           |
+[BNC](EEM_BNC)                      | 8       |          | 15     | 8   |      |      | 6      |           |
+[SMA](EEM_SMA)                      | 2       |          |        | 2   |      |      |        |           |
 [RJ45](EEM_RJ45_LVDS)               |         |          | 6      | 2   |      |      |        |           |
 
 
