@@ -1,5 +1,5 @@
-![Sayma AMC](https://m-labs.hk/artiq/sayma_amc.jpg)
-![Sayma RTM](https://m-labs.hk/artiq/sayma_rtm.jpg)
+![Sayma AMC](images/Sayma_AMC_rev1.0_front_small.jpg)
+![Sayma AMC](images/Sayma_RTM_rev1.0_front_small.jpg)
 
 Sinara is an open-source hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software. It is licensed under CERN OHL v1.2.
 
