@@ -1,13 +1,10 @@
-Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. To improve the economics of fabrication we are planning joint manufacturing/purchasing round soon. In the long run, we intend to find a commercial partner to manufacture and supply the hardware more conveniently.
+Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. We are at the state of starting to work with a commercial partner to manufacture and stock the hardware for convenience.
 
-R0) prototype production round -- closed
-R1) First production round. 
-R2) Second production round. 
+Below are quantities for the various production rounds. Edit this wiki page to indicate your group's level of interest. Note that to edit this page you need a github account and to join the sinara github project.
 
+# Future production 
 
-Below are quantities for the various production rounds. Edit this wiki page to indicate your intentions. Note that to edit this page you need a github account and to join the sinara github project.
-
-# R2 Quantities
+The hardware in this section is still in the prototype stage. Production schedule varies with part number. See wiki page for each part for details. 
 
 ## ARTIQ Master
 |                  | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
@@ -27,27 +24,23 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 ## Eurocard Extension Modules (EEMs) and Accessories
 |                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
 |-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
-[VHDCI](VHDCICarrier)               |         |          |        |     |      |      |        |           |
-[Urukul DDS](Urukul)                | 4       | 1-2      | 6      |     | 1    |      |        |           |
+[Urukul DDS](Urukul)                | 4       | 1-2      | 6      | 1   | 1    |      |        |           |
 [Novogorny ADC](Novogorny)          | 4       |          | 5      | 2   | 1    |      |  1     |           |
 [Zotino DAC](Zotino)                | 2       | 1        | 10     | 4   | 1    |      |  1     |           |
-[BNC](EEM_BNC)                      |         |          |        |     |      |      |        |           |
-[SMA](EEM_SMA)                      |         |          |        |     |      |      |        |           |
-[RJ45](EEM_RJ45_LVDS)               |         |          |        |     |      |      |        |           |
-[RFPA](RFPA)                        |         |          |        |     |      |      |        |           |
+[RFPA](RFPA)                        |         |          |        | 1   |      |      |        |           |
 
-# R1 Quantities -- open until ___
+# R2 Quantities -- open for purchase
 
-Available PCB types are limited to those which have completed prototype testing as of 7/19/2017. 
+You can now buy the following boards (fully populated and tested, complete with aluminium front panels):
 
-## Eurocard Extension Modules (EEMs) and Accessories
-|                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
-|-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
-[VHDCI](VHDCICarrier)               |         |          | 6      | 2   |      |      |        |           | 
-[BNC](EEM_BNC)                      | 8       |          | 15     | 8   |      |      | 6      |           |
-[SMA](EEM_SMA)                      | 2       |          |        | 2   |      |      |        |           |
-[RJ45](EEM_RJ45_LVDS)               |         |          | 6      | 2   |      |      |        |           |
+- VHDCI_carrier
+- BNC_DIO
+- SMA_DIO
+- RJ45_DIO
 
+Note that all hardware is currently in the v2 prototype stage, so (hopefully minor) changes are expected for the final revision. Changes are tracked on the Sinara GitHub project.
+
+Currently, the supplier is TechnoSystem, who accept PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. In future, there will be an online webshop to make purchasing easier. Lead time is currently around 3 weeks, but should get quicker when everyone’s back from their August holidays.
 
 # R0 Quantities -- closed
 
