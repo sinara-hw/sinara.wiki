@@ -1,6 +1,6 @@
 # Planned uTCA hardware
 
-MicroTCA hardware planned for the future, but not currently funded.
+Several other MicroTCA boards have been discussed but are not currently funded.
 
 * 100MSPS DACs for shuttling
 
