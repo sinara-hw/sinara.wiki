@@ -41,26 +41,3 @@ You can now buy the following boards (fully populated and tested, complete with 
 Note that all hardware is currently in the v2 prototype stage, so (hopefully minor) changes are expected for the final revision. Changes are tracked on the Sinara GitHub project.
 
 Currently, the supplier is TechnoSystem, who accept PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. In future, there will be an online webshop to make purchasing easier. Lead time is currently around 3 weeks, but should get quicker when everyone’s back from their August holidays.
-
-# R0 Quantities -- closed
-
-|                                  | Closed | OptIClock | Freiburg | Oxford | ARL | NIST |
-|----------------------------------|--------|-----------|----------|--------|-----|------|
-[Kasli](Kasli)                     |        |           |          |        |     |      |
-[Metlino](Metlino)                 |        |           |          |        |     |      |
-[Sayma](Sayma)                     | 2/2017 |           |          |        |     |      |
-PCB_MCH_ mordovia                  | 2/2017 |           |          |        |     |      |
-[clock mezzanine](ClockMezzanines) |        |           |          |        |     |      |
-[Baikal](Baikal)                   | 2/2017 |           |          |        |     |      |
-[Allaki AFE](SaymaAFE)             |        |           |          |        |     |      | 
-[VHDCI](VHDCICarrier)              | 2/2017 |           |          |        |     |      |
-[Urukul DDS](Urukul)               |        |           |          |        |     |      |
-[Mirny VCO](Mirny)                 |        |           |          |        |     |      |
-[Novogorny DAC](Novogorny)         |        |           |          |        |     |      |
-[Zotino ADC](Zotino)               |        |           |          |        |     |      |
-[BNC](EEM_BNC)                     | 2/2017 |           |          |        |     |      |
-[SMA](EEM_SMA)                     |        |           |          |        |     |      |
-[RJ45](EEM_RJ45_LVDS)              | 2/2017 |           |          |        |     |      |
-[Berdenish I2C](Berdenish)         |        |           |          |        |     |      |
-[Sary SPI](Sary)                   |        |           |          |        |     |      |
-[RFPA](RFPA)                       |        |           |          |        |     |      |
