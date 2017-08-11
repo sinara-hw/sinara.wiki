@@ -18,7 +18,7 @@
 [Clock generation mezzanines](ClockMezzanines)  
 [Sayma analogue front ends](SaymaAFE)  
 [Misc uTCA hardware](uTCAMisc)  
-[Planned uTCA hardware](uTCAPlanned)  
+[Possible future uTCA hardware](uTCAPlanned)  
 
 ## Eurocard Extension Modules [EEM](EEM)
 
