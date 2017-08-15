@@ -2,6 +2,10 @@ WPI...
 
 High-speed, precision multi-channel DAC. Used for e.g. fast shuttling/separation of ion chains.
 
+Initial plan is to put the analog front-end (filters and amplifiers) on a separate board to the DACs. This board can be placed close to the load (ion trap). The DAC output will be a differential low-voltage (order 1V), probably directly from the output of the DAC. 
+
+The motivation for this decision is that it's probably not practical to drive +-10V signals into a few meters of unterminated cabling capacitance. The main disadvantage is of this approach is likely to be the space and power consumed by the AFE (we don't want to dissipate too much power near our trap)...
+
 Specification/thoughts:
 - **Form-factor**: Ideally, an AMC. Maybe an AMC + RTM if necessary.
 - **Output**: something like +-10mA FS differential current output into 100Ohm load (~+-1V)?
