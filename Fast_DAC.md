@@ -4,7 +4,7 @@ High-speed, precision multi-channel DAC. Used for e.g. fast shuttling/separation
 
 Specification/thoughts:
 - **Form-factor**: Ideally, an AMC. Maybe an AMC + RTM if necessary.
-- **Output**: ~+-10mA FS differential current output into 100Ohm load (~+-1V)?
+- **Output**: something like +-10mA FS differential current output into 100Ohm load (~+-1V)?
 - **Noise floor**: close to ~1.5nV/rtHz Johnson noise floor for 100Ohm system.
 - **Analog BW** >1MHz (>5MSPS, ideally more like 50MSPS)
 - **Low-frequency noise/drift** - <10ppm rms (as Zotino)
