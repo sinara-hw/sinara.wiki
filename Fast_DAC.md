@@ -14,7 +14,7 @@ DAC board specification/thoughts:
 - **Analog BW** >1MHz (>5MSPS, ideally more like 50MSPS)
 - **Low-frequency noise/drift** - <10ppm rms (as Zotino)
 
-We'll design a receiver board as well. Specification/thoughts:
+AFE board specification/thoughts:
 - **Input**: 100Ohm differential receiver
 - **Output connector**: pin header for board-to-board connection?
 - **Gain**: up to +-10V outputs
