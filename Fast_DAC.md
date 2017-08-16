@@ -6,7 +6,7 @@ Initial plan is to put the analog front-end (filters and amplifiers) on a separa
 
 The motivation for this decision is that it's probably not a good idea to try to drive +-10V signals into a few meters of unterminated cabling capacitance -- power dissipation/drifts due to self-heating are likely to be a real problem if we do this! The main disadvantage of placing the AFE near the trap is likely to be the space and power consumed by the AFE (we don't want to dissipate too much power near our trap)...
 
-Specification/thoughts:
+DAC board specification/thoughts:
 - **Form-factor**: Ideally, an AMC. Maybe an AMC + RTM if necessary.
 - **Output**: something like +-10mA FS differential current output into 100Ohm load (~+-1V)?
 - **Connector/cable**: Same HD68 pinout as Zotino. If cross-talk is an issue in standard SCSI cables, we can either buy custom cables with per-twisted-pair screening, or switch to something like using a bundle of cat-7 cables.
