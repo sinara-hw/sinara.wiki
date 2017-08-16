@@ -18,6 +18,10 @@ AFE board specification/thoughts:
 - **Input**: 100Ohm differential receiver
 - **Output connector**: pin header for board-to-board connection?
 - **Gain**: up to +-10V outputs
-- **Filter**: order tbd. 1nV/rtHz output in stop band for +-10V outputs. Example: 1MHz pass band, 1nV/rtHz by 4MHz.
+- **Filter**: tbd 3rd/4th order (2-pole active, followed by single-pole RC?)? It's likely that each user will need a different pass/stop band. Default configuration could be something like 1.5MHz 3dB bandwidth, -30dB by 3MHz.
+- **Load**: 10k in parallel with 10s of pF?
+- **Slew-rate**: not slew-rate limited for FS sinusoid at 1MHz?
+- **Drifts/low-frequency noise**: <10ppm rms (n.b. this should include self-heating type effects)
 
-Note that the noise floor for this will be roughly an order of magnitude worse than Zotino (~15nV/rtHz when amplified to give +-10V outputs). Thus, users will need to provide a front-end differential receiver board with high-order filters. This board should also be designed as part of this project. However, probably each user will want different population options for their particular cut-off frequency.
+Notes:
+- The specified stop band noise for Zotino is <5e-11 FS rms (<1nV/rtHz on +-10V). Noise for this DAC before filtering will be more like 1e-9 FS RMS (2nV/rtHz on +-1V). So, to get the same stop-band noise, we will need something like 30dB of filtering...
