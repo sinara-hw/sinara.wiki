@@ -59,15 +59,12 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [_Urukul_](Urukul): DDS
 * [_Koster_](Koster): Camera Link
 * [_Mirny_](Mirny): microwave synthesiser
-* [_Sary_](Sary): SPI hub
-* [_Berdenish_](Berdenish): I2C hub
 
 ## Support hardware
 
 Other supporting hardware, often not requiring real-time control from the ARTIQ master:
 
 * [8-channel RF PA](RFPA)
-* [Digital photodetectors](DigitalPhotodetectors)
 
 # Project structure and development
 
@@ -77,24 +74,3 @@ Development discussions take place on two forums: the GitHub issue tracker for w
 Two main CAD tools are used for PCB design within Sinara: _Mentor Graphics Xpedition Enterprise_ and _Altium Designer_. Xpedition is preferred for more complex designs, such as the uTCA hardware. Altium is used for simpler designs, in particular those intended to be modifiable by the users (physicists). 
 
 To allow easy sharing of dependencies between projects developed with the same CAD tools, projects are organised first by the CAD tool used, and then by the project hierarchy. Projects developed in Xpedition are stored in the ARTIQ_EE directory, while Altium projects are stored in the ARTIQ_ALTIUM directory.
-
-# Administration and Logistics
-
-Can we delete some of this now (e.g. meeting minutes)?
-
-## Meeting Minutes
-* [20160914](Minutes20160914)
-* [20160921](Minutes20160921)
-* [20160928](Minutes20160928)
-* [20161007](Minutes20161007)
-* [20161014](Minutes20161014)
-* [20161021](Minutes20161021)
-* [20170303](Minutes20170303)
-
-## Design Review
-* [Sayma RTM](ReviewSaymaRTM)
-* [Schematics Review Checklist](SchematicsReviewChecklist)
-* [PCB Review Checklist](PCBReviewChecklist)
-
-## Testing/Characterization
-* [HardwareTestCharacterization](HardwareTestCharacterization)
