@@ -11,7 +11,7 @@
 | 8. | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | proto delivered | August 2017 | tests |
 | 9. | PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | 100% tested [#187](https://github.com/m-labs/sinara/issues/187) | August  2017 | rev 1.2 production tests |
 | 10. | PCB_3U_ADC (Novogorny) |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | testing [#226](https://github.com/m-labs/sinara/issues/226) | August  2017 | rev2 design |
-| 11. | PCB_3U_DDS (Urukul) | 3U extension module for Kasli/VHDCI breakout with single channel 1 GS/s DDS |   schematic review | August 2017  | PCB review |
+| 11. | PCB_3U_DDS (Urukul) | 3U extension module for Kasli/VHDCI breakout with multiple 1 GS/s DDS |   schematic review | August 2017  | PCB review |
 | 12. | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch | not funded |  | review |
 | 13. | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | 95% tested | September 2017 | tests |
 | 14. | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done | August 2017 | proto production |
@@ -23,3 +23,4 @@
 | 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | tested | August 2017 | no production foreseen |
 | 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | PCB done, firmware development, mechanical design done | August 2017 | proto production|
 | 22. | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto delivered | August 2017 | tests |
+| 23. | [Koster](Koster) | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | specification | End of 2017 | Schematics |
