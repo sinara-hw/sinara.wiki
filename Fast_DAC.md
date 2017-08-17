@@ -13,6 +13,8 @@ DAC board specification/thoughts:
 - **Noise floor**: close to ~1.5nV/rtHz Johnson noise floor for 100Ohm system.
 - **Analog BW** >1MHz (>5MSPS, ideally more like 50MSPS)
 - **Low-frequency noise/drift** - <10ppm rms (as Zotino)
+- **Clock**: use recovered DRTIO clock by default. Additional SMA for front-panel clock input (e.g. non-ARTIQ use)
+- **Misc**: SFPs for DRTIO inputs when run "stand alone"; front-panel SMA input/output for e.g. use as a trigger line (this should be buffered to protect the FPGA).
 
 AFE board specification/thoughts:
 - **Input**: 100Ohm differential receiver
