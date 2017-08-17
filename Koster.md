@@ -2,6 +2,11 @@
 
 Koster is a Camera Link extension module.
 
+This project is currently being specified.
+
+Lead is with Christian's Hannover/PTB group.
+
+
 ## Specification
 
 Previously discussed in [#156](https://github.com/m-labs/sinara/issues/156) and
