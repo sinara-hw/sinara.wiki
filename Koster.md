@@ -6,6 +6,7 @@ This project is currently being specified.
 
 Lead is with Christian's Hannover/PTB group.
 
+Time frame estimate is January 2018.
 
 ## Specification
 
