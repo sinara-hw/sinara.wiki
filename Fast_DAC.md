@@ -17,7 +17,7 @@ RTM AFE mezzanine 1:
 - **Use case**: to be used with a differential receiver board (see below).
 - **Output**: differential driver to drive +-1V into 100ohm cable.
 - **Filter**: basic anti-aliasing filter
-- **Connector/cable**: Same HD68 pinout as Zotino. If cross-talk is an issue in standard SCSI cables, we can either buy custom cables with per-twisted-pair screening (or, plan B, switch to something like using a bundle of cat-7 cables).
+- **Connector/cable**: Same HD68 pinout as Zotino. If cross-talk is an issue in standard SCSI cables, we can buy custom cables with per-twisted-pair screening (or, plan B, switch to something like using a bundle of cat-7 cables).
 - **Noise floor**: close to ~1.5nV/rtHz Johnson noise floor for 100Ohm system.
 
 Differential receiver board:
