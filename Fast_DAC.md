@@ -25,7 +25,7 @@ Differential receiver board:
 - **Filter**: probably 3rd order (2 order active, 1 order passive). Note that each user will probably want different RC options
 - **Output noise/drift**: should not degrade DAC noise/drift significantly in the pass band
 - **Load**: 10k in parallel with a few 10s of pf, single-ended
-- **Output connector**: simple board-board connector, such as pin-header? (Each user will want to use a different connector). Or, should we pick a sensible connector here?
+- **Output connector**: simple board-board connector, such as pin-header? (Each user will want to use a different connector). Or, should we pick a sensible connector here? Another HD68?
 - **Slew-rate**: sufficient to drive FS sinusoids at 10MHz
 - **Input**: HD68, with differential receiver.
 
