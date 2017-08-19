@@ -2,10 +2,6 @@ WIP...
 
 High-speed, precision multi-channel DAC. Used for e.g. fast shuttling/splitting of ion chains.
 
-Initial plan is to put the analog front-end (filters and amplifiers) on a separate board to the DACs. This board can be placed close to the load (ion trap). The DAC output will be a differential low-voltage (order 1V), probably directly from the output of the DAC. 
-
-The motivation for this decision is that it's probably not a good idea to try to drive +-10V signals into a few meters of unterminated cabling capacitance -- power dissipation/drifts due to self-heating are likely to be a real problem if we do this! The main disadvantage of placing the AFE near the trap is likely to be the space and power consumed by the AFE (we don't want to dissipate too much power near our trap)...
-
 AMC specification/thoughts:
 - Maybe passive/just repeaters (route lines from BP to RTM directly)? Or, better to have a simple AMC with: FPGA, trigger SMA input (buffered, 5V tolerant, to protect FPGA); some SFPs; maybe an FMC?
 
@@ -36,6 +32,7 @@ Differential receiver board:
 
 AFE mezzanine 2:
 - Basically, this will just be the differential receiver board, mounted as an AFE mezzanine on the RTM. i.e. amplifies and filters DAC signal, and produces a single-ended output. Probably still use an HD68 connector, and use CMCs to make it somewhat differential (e.g. as Zotino).
+- NB cabling will have to be very short to avoid excessive capacitive loading (will cause degradation of BW, and increased heating of the board).
 
 Notes:
 - The specified stop band noise for Zotino is <5e-11 FS rms (<1nV/rtHz on +-10V). Noise for this DAC before filtering will be more like 1e-9 FS RMS (2nV/rtHz on +-1V). So, to get the same stop-band noise, we will need something like 30dB of filtering...
