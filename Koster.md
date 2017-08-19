@@ -27,7 +27,7 @@ Access](http://www.andor.com/LearningPdf.aspx?id=133).
 A **Base** CamerLink has a clock, four data, four control and two serial
 communications lines. The clock and data lines carry the frame data. They also
 carry FVAL/DVAL/LVAL (frame, data, line valid flags to describe the shape of
-the frame and validity of the data). Maximum clock frequency is 85 MHz, line rate on the data lines is 85 MHz * 7 = 595 MHz. We expect that this will survive at least 20 cm of ribbon wire and two IDC connectors.
+the frame and validity of the data). Maximum clock frequency is 85 MHz, line rate on the data lines is 85 MHz * 7 = 595 MHz. Andor cameras only run at 40 MHz clock. We expect that this will survive at least 20 cm of ribbon wire and two IDC connectors.
 
 The control lines can be used for various purposes (e.g. triggering) and the serial
 communication link can configure and monitor the camera.
