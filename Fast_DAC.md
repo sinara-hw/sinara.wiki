@@ -14,12 +14,14 @@ RTM specification/thoughts:
 - **Front end**: mounted as a mezzanine (with an optional receiver board).
 
 RTM AFE mezzanine 1:
+- **Bandwidth**: >10MHz
 - **Use case**: to be used with a differential receiver board (see below).
 - **Output**: differential driver to drive +-1V into 100ohm cable.
 - **Filter**: basic anti-aliasing filter
 - **Connector/cable**: Same HD68 pinout as Zotino. If cross-talk is an issue in standard SCSI cables, we can buy custom cables with per-twisted-pair screening (or, plan B, switch to something like using a bundle of cat-7 cables).
 
 Differential receiver board:
+- **Bandwidth**: pass band up to 10MHz
 - **Use case**: designed to be located as close to trap as possible
 - **Output voltage range**: +-10V (ideally, +-20V)
 - **Filter**: probably 3rd order (2 order active, 1 order passive). Note that each user will probably want different RC options
