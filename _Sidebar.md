@@ -14,7 +14,8 @@
 [_uTCA Chassis_](uTCA_Chassis)  
 [_Metlino_](Metlino): uTCA MCH  
 [_Sayma_](Sayma): SAWG  
-[_Shuttler_](Shuttler): DAC  
+[_Shuttler_](Shuttler): DAC
+[_Blaster_](Blaster): Fast AWG  
 [_Baikal_](Baikal): clock distribution module  
 [Clock generation mezzanines](ClockMezzanines)  
 [Sayma analogue front ends](SaymaAFE)  
