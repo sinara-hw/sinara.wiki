@@ -10,11 +10,11 @@ Simple mezzanine designed for thermal and connectivity testing, and to serve as 
 
 To do: add image and description of functionality.
 
-Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki/Project%20Outputs%20for%20allaki_mezzanine/allaki_mezzanine.PDF).
-
+Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF).
 ## Allaki
 
-Allaki is a base-band input/output mezzanine. Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF)
+Allaki is a base-band input/output mezzanine. Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki/Project%20Outputs%20for%20allaki_mezzanine/allaki_mezzanine.PDF).
+
 
 To do: add image
 
