@@ -1,6 +1,6 @@
 # Zotino 32 channel DAC extension
 
-Multi-channel DAC, codenamed *Zotino*. 
+Multi-channel DAC, codenamed *Zotino*. PCB design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC).
 
 ## Specification
 
