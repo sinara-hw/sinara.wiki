@@ -43,4 +43,4 @@
 
 [8-channel RF Power Amplifier (RFPA)](RFPA)
 
-[Community-contributed hardware designs](CommunityHardware)
+[Community-contributed hardware](CommunityHardware)
