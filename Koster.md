@@ -25,7 +25,7 @@ Access](http://www.andor.com/LearningPdf.aspx?id=133).
 
 [CameraLink](https://en.wikipedia.org/wiki/Camera_Link) is an output of digital cameras that emits the already digitized pixel data at high speed and low latency before it is transferred over USB or Ethernet.
 
-A **Base** CamerLink has a clock, four data, four control and two serial
+A **Base** CameraLink has a clock, four data, four control and two serial
 communications lines. The clock and data lines carry the frame data. They also
 carry FVAL/DVAL/LVAL (frame, data, line valid flags to describe the shape of
 the frame and validity of the data). Maximum clock frequency is 85 MHz, line rate on the data lines is 85 MHz * 7 = 595 MHz. Andor cameras only run at 40 MHz clock. We expect that this will survive at least 20 cm of ribbon wire and two IDC connectors.
