@@ -1,6 +1,6 @@
-# [Novogorny](Novogorny) to [Urukul](Urukul) servo controller
+# [Novo](Novo) to [Urukul](Urukul) servo controller
 
-Provisional plans for using Novogorny as a low-bandwidth (up to 100 kHz loop bandwidth) feedback controller, generally servoing a Urukul DDS amplitude.
+Provisional plans for using Novo as a low-bandwidth (up to 100 kHz loop bandwidth) feedback controller, generally servoing a Urukul DDS amplitude.
 
 ## Simple approach: software
 
@@ -17,13 +17,13 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 
 ### Goal and scope
 
-- Kasli connected to Novogorny and Urukul to provide as many RF channels as possible given the IDCs (inc backplane) and FPGA resources available. Any unused IDCs should be configured in a sensible arrangement of our "standard" configurations (SPI/TTL or SERDES).
+- Kasli connected to Novo and Urukul to provide as many RF channels as possible given the IDCs (inc backplane) and FPGA resources available. Any unused IDCs should be configured in a sensible arrangement of our "standard" configurations (SPI/TTL or SERDES).
 - This wiring could allow (with 12 EEM IDC slots, 8 on Kasli and 4 on the backplane) a fast 16 DDS channel setup:
   * 1 x Kasli
-  * 2 x Novogorny
+  * 2 x Novo
   * 4 x Urukul
 - There will be custom gateware optimized for maximum data rate out of
-  Novogorny (8 channel synchronous sampling, source-synchronous data clock) and maximum update rate into Urukul (the (b) configuration with two
+  Novo (8 channel synchronous sampling, source-synchronous data clock) and maximum update rate into Urukul (the (b) configuration with two
   IDC and quad-SPI)
 
 ### Profiles
@@ -55,13 +55,13 @@ There would be no need to write custom gateware or firmware to accelerate the fe
 | 0x04 (IO_UPDATE) | don't care | ineffective |
 | 0x0A (multi-chip sync) | TBD | ? |
 
-### ADC (Novogorny)
+### ADC (Novo)
 
 - ADCs sampled at same rate as DDS updates.
 - Throttle the ADC sampling to the DDS updates.
 - Deterministic ADC-sample to DDS-update delay should be possible. It is **not** required. The ADC inputs have a 2-pole low-pass filter at 250kHz to remove high-frequency signals, so small levels of timing jitter will not be a problem as long as they are (much) less than the loop bandwidth.
 - Oversampling is not a requirement of this design.
-- Novogorny PGIA gain and attenuators not touched by servo
+- Novo PGIA gain and attenuators not touched by servo
 - Expose data on moninj.
 - Hard-coded CONV timing, LVDS frequency for simplicity.
 
@@ -109,7 +109,7 @@ Per DDS channel:
 
 System channels:
   - Urukul SRs for misc DDS pins, leds, attenuator settings
-  - Novogorny SRs for PGIA
+  - Novo SRs for PGIA
 
 Global and serialized configuration channel across all channels (max one RTIO event
 per 2 coarse RTIO cycles ~ 1/16ns, but ultimately all synchronized by IO_UPDATE)
@@ -165,7 +165,7 @@ The initial design is developed outside Sinara or Artiq. It is hosted at https:/
 3. Urukul QSPI interface, FTW/POW/ASF storage.
   * Demonstrate serializer in simulation, synthesize mock-up for XC7A50T.
   * Demonstrate sufficiently small delay.
-4. Novogorny quad-LVDS interface.
+4. Novo quad-LVDS interface.
   * Demonstrate deserializer in simulation, synthesize mock-up for XC7A50T.
   * Demonstrate sufficiently small delay.
 5. Design RTIO interface to profiles/channels/sequencer/globals.
@@ -174,7 +174,7 @@ The initial design is developed outside Sinara or Artiq. It is hosted at https:/
 
 #### Implementation
 
-1. With Novogorny: stream samples over quad-LVDS into servo, sample monitoring.
+1. With Novo: stream samples over quad-LVDS into servo, sample monitoring.
   * Demonstrate channel monitoring.
 2. With Urukul: stream FTW+POW+ASF updates from servo/RTIO over QSPI, monitoring and injection.
   * Demonstrate RTIO functionality.
@@ -197,7 +197,7 @@ Block diagram, illustrating the servo's use as a laser intensity stabiliser.
 * Make the approximation that the system in linear in DDS amplitude. This is slightly dodgy because: AOMs non-linear, and often operated in saturation to maximise diffraction efficiency; and, even ignoring that, single-pass AOMs are linear in DDS power. However, in practice the assumption of linearity is usually good to a factor of a few.
 * the DC open-loop (no loop filter) gain, G_ol, is typically in the range [0.05, 50]
 * Assume that the system (modulator etc) is "fast", so that the only significant phase shifts are due to the ADC input filters, PGIA and servo latency. This is typically fine, since the digital delay (ADC reading + DDS programming) is ~2.4us, which should be large compared with factors like AOM propagation delay (<~500ns for a well setup AOM). To do: add a troubleshooting note in the documentation, reminding users to check the rise-time on their photodiodes in case of problems with loop stability.
-* Assume that we always want to run the servo as fast as possible (e.g. we're not worried about noise due to the servo etc). > 20kHz unity-gain loop bandwidth is easily achievable (>~65deg phase margin) with current Novogorny filters, even assuming 1us of time delay in the AOM and max PGIA gain. With a fast AOM, and assuming we move the second Novogorny filter to 1MHz cut-off, 50kHz should be achievable with 45deg of phase margin.
+* Assume that we always want to run the servo as fast as possible (e.g. we're not worried about noise due to the servo etc). > 20kHz unity-gain loop bandwidth is easily achievable (>~65deg phase margin) with current Novo filters, even assuming 1us of time delay in the AOM and max PGIA gain. With a fast AOM, and assuming we move the second Novo filter to 1MHz cut-off, 50kHz should be achievable with 45deg of phase margin.
 * `G_ol * ki/(2*pi*f0) = 1 => ki=2*pi*f0/G_ol => ki` between [1e3, 1e7]
 * Assume that the P gain is used to add a zero near f0 to improve the phase margin => `kp = ki/(2*pi*f0) = 1/G_ol => kp` between [0.05, 50]. This assumption is generally good to a factor of ~5 or so.
 * `kp*fz/fs = kp*ki/(2*pi*kp*fs) = ki/(2*pi*fs)`. For the parameters I investigated, this was always above `20kHz/(1MSPS*G_ol) = 0.02/G_ol >~ 4e-4`

@@ -25,14 +25,14 @@ The hardware in this section is still in the prototype stage. Production schedul
 |                                   | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
 |-----------------------------------|---------|----------|--------|-----|------|------| -------|  -------- |
 [Urukul DDS](Urukul)                | 4       | 1-2      | 6      | 1   | 1    |      |        |           |
-[Novogorny ADC](Novogorny)          | 4       |          | 5      | 2   | 1    |      |  1     |           |
+[Novo ADC](Novo)          | 4       |          | 5      | 2   | 1    |      |  1     |           |
 [Zotino DAC](Zotino)                | 2       | 1        | 10     | 4   | 1    |      |  1     |           |
 [RFPA](RFPA)                        |         |          |        | 1   |      |      |        |           |
 
 ## The Optionals
 
 There are a few groups who should be contacted with short notice when there is a
-batch of Kasli/Urukul/Novogorny/Zotino being made so they can join
+batch of Kasli/Urukul/Novo/Zotino being made so they can join
 spontaneously:
 
 * PTB: Piet Schmidt

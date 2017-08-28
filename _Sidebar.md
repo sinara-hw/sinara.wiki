@@ -32,12 +32,12 @@
 [SMA DIO breakout](EEM_SMA)  
 [RJ45 LVDS breakout](EEM_RJ45_LVDS)  
 [_Zotino_](Zotino): 32-channel DAC  
-[_Novogorny_](Novogorny): 8-channel ADC  
+[_Novo_](Novo): 8-channel ADC  
 [_Grabber_](Grabber): Camera Link  
 [_Mirny_](Mirny): microwave synthesiser  
 [_Urukul_](Urukul): DDS  
 
-[_UrukulNovogornyServo_](UrukulNovogornyServo): Servo
+[_UrukulNovoServo_](UrukulNovoServo): Servo
 
 ## Support hardware
 

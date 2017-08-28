@@ -186,6 +186,6 @@ SPI bus provides daisy-chained control of the attenuators, and individual LVDS l
 * SW2
 * SW3
 
-# [Novogorny](Novogorny) to [Urukul](Urukul) servo
+# [Novo](Novo) to [Urukul](Urukul) servo
 
-See [UrukulNovogornyServo](UrukulNovogornyServo).
+See [UrukulNovoServo](UrukulNovoServo).

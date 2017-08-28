@@ -62,7 +62,7 @@ SPI Phys have the pin assignment: SCLK, MOSI, MISO, CS in that order.
 Likely configuration:
 - Metlino: 8 EEMs all 8x SERDES-TTL
 - Sayma: 4 EEMs with 4x TTL/SPI + 4x SERDES-TTL each on the FMC-VHDCI 
-  - sufficient to support Novogorny, Zotino, Mirni, and Urukut
+  - sufficient to support Novo, Zotino, Mirni, and Urukul
 - Kasli: 4 EEMs with 8x SERDES-TTL and 4 EEMs with 4x TTL/SPI + 4x SERDES-TTL
 
 # EEM Chassis/Enclosures

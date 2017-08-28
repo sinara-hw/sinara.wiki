@@ -1,6 +1,6 @@
-# Novogorny ADC extension
+# Novo ADC extension
 
-Multi-channel ADC, codenamed *Novogorny*. This is intended to be a medium-performance design, targeting slow feedback loops and data-logging applications. It will not aim for anything particularly ambitious in terms of noise/drift/speed/channel count; "cheap and simple" is the goal here.
+Multi-channel ADC, codenamed *Novo*. This is intended to be a medium-performance design, targeting slow feedback loops and data-logging applications. It will not aim for anything particularly ambitious in terms of noise/drift/speed/channel count; "cheap and simple" is the goal here.
 
 Draft specification below, based on the discussion at [#153](../issues/153):
 - **ADC**: [LTC2335-16](http://www.linear.com/docs/47653)
@@ -16,7 +16,7 @@ Draft specification below, based on the discussion at [#153](../issues/153):
 ### Testing/Performance
 - [rev1](../issues/226)
 
-## Fast Novogorny
+## Fast Novo
 
 - **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
 
@@ -41,12 +41,12 @@ IDC2:
   * unused
 
 We need to make sure that CLKOUT+- lands on a clock-capable pin on
-Kasli/Sayma/Novogorny. Preferrably on all IDC connectors. Or at least every
+Kasli/Sayma/Novo. Preferrably on all IDC connectors. Or at least every
 second.
 
-# [Novogorny](Novogorny) to [Urukul](Urukul) servo
+# [Novo](Novo) to [Urukul](Urukul) servo
 
-See [UrukulNovogornyServo](UrukulNovogornyServo).
+See [UrukulNovoServo](UrukulNovoServo).
 
 ![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20ADC%20top.jpg)
 ![PCB with shields](https://user-images.githubusercontent.com/4325054/27971587-87c2d018-6353-11e7-93d5-d11cb0cf230c.jpg)
