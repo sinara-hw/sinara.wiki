@@ -27,6 +27,11 @@ To do: add diagrams showing example hardware configurations to give prospective 
 2. Simple uTCA rack
 3. More complex system with uTCA + Kasli. 
 
+## Talks and Posters
+
+* [Greg's NACTI poster](talks/poster_NACTI.pdf)
+* [Paweł's master thesis proposal talk](talks/pawel_kasli_mgr2.pdf)
+
 ## MicroTCA hardware
 
 An overview of uTCA in Sinara can be found [here](uTCA), for more detailed information on specific topics, see the links below.
