@@ -13,7 +13,7 @@ Kasli is compatible with the Sinara [EEM standard](EEM). Its design is based on 
 
 Front panel connections:
 * 3 SFP connectors for Ethernet (if Kasli is the master) and DRTIO (one upstream, two downstream).
-  * SFP1: Ethernet in stand-alone (if Kasli is master), DRTIO upstream otherwise
+  * SFP1: [Ethernet](https://github.com/m-labs/misoc/issues/54) in stand-alone (if Kasli is master), DRTIO upstream otherwise
   * SFP2: DRTIO downstream
   * SFP3: DRTIO downstream or special purpose.
 * Remaining transceivers:
