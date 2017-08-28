@@ -57,7 +57,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [_Zotino_](Zotino): 32-channel DAC
 * [_Novogorny_](Novogorny): 8-channel ADC
 * [_Urukul_](Urukul): DDS
-* [_Koster_](Koster): Camera Link
+* [_Grabber_](Grabber): Camera Link
 * [_Mirny_](Mirny): microwave synthesiser
 
 ## Support hardware

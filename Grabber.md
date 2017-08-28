@@ -1,6 +1,6 @@
-# Koster camera link extension
+# Grabber camera link extension
 
-Koster is a Camera Link extension module.
+Grabber is a Camera Link extension module.
 
 This project is currently being specified.
 

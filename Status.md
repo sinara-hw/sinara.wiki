@@ -23,4 +23,4 @@
 | 20. | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | tested | August 2017 | no production foreseen |
 | 21. | 8 CH PA | 8 channel power amplifier with Ethernet interface | PCB done, firmware development, mechanical design done | August 2017 | proto production|
 | 22. | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto delivered | August 2017 | tests |
-| 23. | [Koster](Koster) | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | specification | End of 2017 | Schematics |
+| 23. | [Grabber](Grabber) | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | specification | End of 2017 | Schematics |
