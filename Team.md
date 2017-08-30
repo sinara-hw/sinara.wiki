@@ -11,7 +11,7 @@ __[NIST Boulder](/nist-ionstorage)__
 __UMD__
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
 - physicist, Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)
-- physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)
+- <s>physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)</s> has left UMD
 
 __ARL/UMD__
 - physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
@@ -19,7 +19,7 @@ __ARL/UMD__
 __Warsaw WUT__
 - team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  gkasprow
 - analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, sbouhabib 
-- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab
+<s>- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
 - project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, michallgaska 
 - documentation and schematic review, Filip Świtakowski, switakowski.filip ((at)) gmail.com, filipswit
 - Kasli schematic+layout, Pawel Kulik, P.P.Kulik((at))stud.elka.pw.edu.pl , marmeladapk 
