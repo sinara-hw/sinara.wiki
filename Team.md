@@ -36,3 +36,6 @@ __Oxford__
 - physicist, Tom Harty, hartytp
 - physicist, Chris Ballance, cjbe
 - electrical engineer, Weida Zhang, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
+
+__Uni Hannover/PTB__
+- Team leader, Christian Ospelkaus, chanlists
