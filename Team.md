@@ -15,7 +15,7 @@ __UMD__
 
 __ARL/UMD__
 - physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
-- physics graduate student, Arpit arpit23 ((atters)) terpmail.umd.edu, [xx](/xx)
+- physics graduate student, Arpit arpit23 ((atters)) terpmail.umd.edu, [arpitagrawal23](/arpitagrawal23)
 
 __Warsaw WUT__
 - team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  gkasprow
