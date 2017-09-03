@@ -132,7 +132,7 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 * RESET
 * IO_UPDATE (all DDS)
 
-CS decoder assignment:
+CS decoder assignment (this assumes that chips are not bothered by glitches on the CS line):
 
 0. None (also activated by CS0-2 pull downs)
 1. SR0 (4x RF switch SW0-3 XOR, 4x3 DDS0-3:PROFILE[2:0]): 16 bit
@@ -146,8 +146,8 @@ CS decoder assignment:
 #### IDC1 (optional)
 
 * SYNC_CLK0 from DDS0 (on a clock-capable Kasli pin)
-* SYNC_OUT from DDS0
 * SYNC_IN to DDS0-3
+* SYNC_OUT from DDS0
 * IO_UPDATE_RET (loopback of IO_UPDATE to Kasli to determine round trip delay)
 * SW0
 * SW1
