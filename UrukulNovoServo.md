@@ -1,6 +1,6 @@
 # [Novo](Novo) to [Urukul](Urukul) servo controller
 
-Provisional plans for using Novo as a low-bandwidth (up to 100 kHz loop bandwidth) feedback controller, generally servoing a Urukul DDS amplitude.
+Provisional plans for using Novo as a low-bandwidth (>100 kHz loop bandwidth) feedback controller, generally servoing a Urukul DDS amplitude.
 
 ## Simple approach: software
 
