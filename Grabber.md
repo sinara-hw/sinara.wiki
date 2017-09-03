@@ -8,6 +8,9 @@ Lead is with Christian's Hannover/PTB group.
 
 Time frame estimate is January 2018.
 
+## Board drawing
+![](https://github.com/m-labs/sinara/blob/master/Drawings/CamLink.PNG)
+
 ## Specification
 
 Previously discussed in [#156](https://github.com/m-labs/sinara/issues/156) and
@@ -96,3 +99,4 @@ to be little use given that it's dead on the cameras targetted.
   during alignment or cleaning frames.
 * The kernel CPU can use the N values to perform the usual dark frame
   subtraction and otherwise handle the data.
+
