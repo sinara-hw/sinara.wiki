@@ -36,7 +36,7 @@
 [_Grabber_](Grabber): Camera Link  
 [_Mirny_](Mirny): microwave synthesiser  
 [_Urukul_](Urukul): DDS  
-[Clock Distribution](EEM_CLK_DIST): Low noise clock distribution
+[Clock buffer](EEM_CLK_DIST)
 
 [_UrukulNovoServo_](UrukulNovoServo): Servo
 
