@@ -105,8 +105,7 @@ For the AD9912 we will implement [this](https://ez.analog.com/docs/DOC-14472) me
 
 for the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched fan-out, e.g. CDCLVC1106, from "IDC1:SYNC_OUT or DDS0:SYNC_OUT0" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN and IDC1:SYNC_IN. Provide test-points for SYNC_SMP_ERR. [#213](https://github.com/m-labs/sinara/issues/213)
 
-For the usual case of f_RTIO_coarse of 125 MHz and f_LO (to Kasli and Urukul), on Kasli, we want a PLL output 
-(strobe) that has common edges with both 100 MHz and 125 Mhz to place the SYNC_IN pulses on.
+For the usual case of f_RTIO_coarse of 125 MHz and f_LO (to Kasli and Urukul), on Kasli, we want a PLL output (strobe) that has common edges with both 100 MHz and 125 Mhz to place the SYNC_IN pulses on.
 
 ## RF switches
 
@@ -167,7 +166,7 @@ Quad SPI bus providing control of all 4 DDSs.
 
 * CLK
 * MOSI0
-* MISO
+* MISO for debugging, `SYNC_OUT` when `~CS_DDS` or when not debugging
 * CS_DDS (all DDS selected at the same time)
 * MOSI1
 * MOSI2
@@ -189,7 +188,7 @@ SPI bus provides daisy-chained control of the attenuators, and individual LVDS l
 * SW2
 * SW3
 
-IDC1:MOSI would also drive SYNC_IN (like in the standard case) if to synchronize the AD9910s.
+IDC1:MOSI would also drive SYNC_IN (like in the standard case) when nothing is selected on CS1/2 to synchronize the AD9910s.
 
 
 # [Novo](Novo) to [Urukul](Urukul) servo
