@@ -58,9 +58,10 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [RJ45 LVDS breakout](EEM_RJ45_LVDS)
 * [_Zotino_](Zotino): 32-channel DAC
 * [_Novo_](Novo): 8-channel ADC
-* [_Urukul_](Urukul): DDS
 * [_Grabber_](Grabber): Camera Link
+* [_Urukul_](Urukul): DDS
 * [_Mirny_](Mirny): microwave synthesiser
+* [_Clock buffer_)(EEM_CLK_DIST)
 
 ## Support hardware
 
