@@ -62,7 +62,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [_Urukul_](Urukul): DDS
 * [_Mirny_](Mirny): microwave synthesiser
 * [_Clock buffer_](EEM_CLK_DIST)
-
+* [_Stamper_](Stamper): TDC
 ## Support hardware
 
 Other supporting hardware, often not requiring real-time control from the ARTIQ master:
