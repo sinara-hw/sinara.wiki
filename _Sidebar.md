@@ -37,7 +37,7 @@
 [_Mirny_](Mirny): microwave synthesiser  
 [_Urukul_](Urukul): DDS  
 [Clock buffer](EEM_CLK_DIST)
-
+[Stamper](Stamper): TDC  
 [_UrukulNovoServo_](UrukulNovoServo): Servo
 
 ## Support hardware
