@@ -2,11 +2,10 @@
 
 Zotino is a 32 channel 16-bit DAC EEM, with an update rate of 1MSPS divided between the channels. It is based on an
 
-<table class="image">
-<tr><td><img src="https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg" align="left" alt="bare PCB"></td></tr>
-<tr><td class="caption">Zotino PCB with screening cans removed.</td></tr>
-</table>
-<a href="url"><img src="https://user-images.githubusercontent.com/4325054/27971566-744a3ea4-6353-11e7-92e9-8da6a648442a.jpg" align="right" alt="shielded PCB"></a>
+![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg)
+![screened PCB](https://user-images.githubusercontent.com/4325054/27971566-744a3ea4-6353-11e7-92e9-8da6a648442a.jpg)
+
+To do: make these images a sensible size (put them next to each other, rather than one on top of the other). Add a caption. Make a bit smaller?
 
 ## Key info
 
