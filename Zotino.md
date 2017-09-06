@@ -27,7 +27,7 @@ WIP, add details once measurements are complete.
 - **EEM connectors**: power and digital communication supplied by a single EEM connector.
 - **Power consumption**: 3W without load, 8.7W with max load on all channels.
 
-## Detailed measurements
+## Measurements and simulations
 
 - Add image of transfer function from schematics
 - Add image of noise spectrum
