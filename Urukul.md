@@ -1,5 +1,7 @@
 #  Urukul DDS extension
 
+![Urukul Sketch Rendering](images/urukul_sketch_v0.png)
+
 Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
 * Like [Mirny Microwave Synthesiser](Mirny) (VCO/PLL-based) but with a DDS as the synthesizer (same RF signal chain minus the frequency double/tripler)
@@ -38,7 +40,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 * Temporal resolution, FTW/POW updates: 100 ns
 * Temporal resolution RF switch: 100 ns
 * Jitter RF switch: 10 ns
-
+* Some AD9912 measurements: http://www.rubiola.org/pdf-slides/2012C-IFCS-DDS.pdf
 
 ## Front panel
 
@@ -103,6 +105,8 @@ For the AD9912 we will implement [this](https://ez.analog.com/docs/DOC-14472) me
 
 for the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched fan-out, e.g. CDCLVC1106, from "IDC1:SYNC_OUT or DDS0:SYNC_OUT0" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN and IDC1:SYNC_IN. Provide test-points for SYNC_SMP_ERR. [#213](https://github.com/m-labs/sinara/issues/213)
 
+For the usual case of f_RTIO_coarse of 125 MHz and f_LO (to Kasli and Urukul), on Kasli, we want a PLL output (strobe) that has common edges with both 100 MHz and 125 Mhz to place the SYNC_IN pulses on.
+
 ## RF switches
 
 * One LVDS line on IDC1 per RF switch with **defined state** when no IDC1 is plugged in
@@ -113,7 +117,7 @@ for the AD9910 implement the multichip clock synchronization scheme from [AD9910
 
 We envisage two ways of controlling Urukul from Kasli: the "compact" (basic) method and the "high-bandwidth" method. Can these be selected between using a DIP switch and some gates?
 
-### (a) Compact case for optIclock
+### (a) Default operation
 
 Operates from 1 or 2 IDCs using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single IDC operation, or from dedicated LVDS lines on the second (optional) IDC for best timing resolution.
 
@@ -130,9 +134,9 @@ Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and 
 * RESET
 * IO_UPDATE (all DDS)
 
-CS decoder assignment:
+CS decoder assignment (this assumes that chips are not bothered by glitches on the CS line):
 
-0. None, driven by CS0-2 pull downs
+0. None (also activated by CS0-2 pull downs)
 1. SR0 (4x RF switch SW0-3 XOR, 4x3 DDS0-3:PROFILE[2:0]): 16 bit
 2. SR1 (4x front panel LEDs, 1x clock sel, 1x RESET, 1xIO_RESET, 4x EXT_PWR_DOWN, 4x DRCTL, 4x DRHOLD, 4x OSK): 24 bit
 3. ATT0-3 daisy chain
@@ -143,16 +147,16 @@ CS decoder assignment:
 
 #### IDC1 (optional)
 
-* SYNC_CLK0 from DDS0
-* SYNC_OUT from DDS0
+* SYNC_CLK0 from DDS0 (on a clock-capable Kasli pin)
 * SYNC_IN to DDS0-3
+* SYNC_OUT from DDS0
 * IO_UPDATE_RET (loopback of IO_UPDATE to Kasli to determine round trip delay)
 * SW0
 * SW1
 * SW2
 * SW3
 
-### (b) Wide bandwidth case for Oxford
+### (b) NU-Servo (Wide DDS IO bandwidth)
 
 Requires 2 IDCs and custom gateware, such as the proposed servo (see below). Allows all DDSs to be programmed simultaneously via a quad SPI bus for maximum update rate, and provides high timing resolution control of the RF switches.
 
@@ -162,7 +166,7 @@ Quad SPI bus providing control of all 4 DDSs.
 
 * CLK
 * MOSI0
-* MISO 
+* MISO for debugging, `SYNC_OUT` when `~CS_DDS` or when not debugging
 * CS_DDS (all DDS selected at the same time)
 * MOSI1
 * MOSI2
@@ -184,6 +188,9 @@ SPI bus provides daisy-chained control of the attenuators, and individual LVDS l
 * SW2
 * SW3
 
-# [Novogorny](Novogorny) to [Urukul](Urukul) servo
+IDC1:MOSI would also drive SYNC_IN (like in the standard case) when nothing is selected on CS1/2 to synchronize the AD9910s.
 
-See [UrukulNovogornyServo](UrukulNovogornyServo).
+
+# [Novo](Novo) to [Urukul](Urukul) servo
+
+See [UrukulNovoServo](UrukulNovoServo).

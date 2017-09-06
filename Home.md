@@ -1,6 +1,6 @@
 Sinara is an open-source hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software. It is licensed under CERN OHL v1.2.
 
-Sinara is currently developed by a [collaboration](team) including M-Labs, Warsaw University of Technology (WUT), US Army Research Laboratory (ARL), the University of Oxford, the University of Maryland and NIST. The majority of the hardware was designed by WUT. The work was funded by ARL, Duke University, and the University of Oxford.
+Sinara is currently developed by a [collaboration](team) including M-Labs, Warsaw University of Technology (WUT), US Army Research Laboratory (ARL), the University of Oxford, the University of Maryland and NIST. The majority of the hardware was designed by WUT. The work was funded by ARL, Duke University, the University of Oxford, and the University of Freiburg.
 
 _Currently, much of this hardware is at the prototyping stage._ Information about the status of the various hardware projects making up Sinara can be found [here](Status). Advice about purchasing Sinara hardware can be found [here](Purchasing).
 
@@ -24,6 +24,11 @@ To do: add diagrams showing example hardware configurations to give prospective 
 2. Simple uTCA rack
 3. More complex system with uTCA + Kasli. 
 
+## Talks and Posters
+
+* [Greg's NACTI poster](talks/poster_NACTI.pdf)
+* [Paweł's master thesis proposal talk](talks/pawel_kasli_mgr2.pdf)
+
 ## MicroTCA hardware
 
 An overview of uTCA in Sinara can be found [here](uTCA), for more detailed information on specific topics, see the links below.
@@ -39,7 +44,7 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 
 ## Kasli and extensions
 
-Information about the Eurocard Extension Module (EEM) standard can be found [here](EEMs).
+Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM).
 
 ### Carriers
 
@@ -52,19 +57,17 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [SMA DIO breakout](EEM_SMA)
 * [RJ45 LVDS breakout](EEM_RJ45_LVDS)
 * [_Zotino_](Zotino): 32-channel DAC
-* [_Novogorny_](Novogorny): 8-channel ADC
+* [_Novo_](Novo): 8-channel ADC
+* [_Grabber_](Grabber): Camera Link
 * [_Urukul_](Urukul): DDS
-* [_Koster_](Koster): Camera Link
 * [_Mirny_](Mirny): microwave synthesiser
-* [_Sary_](Sary): SPI hub
-* [_Berdenish_](Berdenish): I2C hub
-
+* [_Clock buffer_](EEM_CLK_DIST)
+* [_Stamper_](Stamper): TDC
 ## Support hardware
 
 Other supporting hardware, often not requiring real-time control from the ARTIQ master:
 
 * [8-channel RF PA](RFPA)
-* [Digital photodetectors](DigitalPhotodetectors)
 
 # Project structure and development
 
@@ -74,24 +77,3 @@ Development discussions take place on two forums: the GitHub issue tracker for w
 Two main CAD tools are used for PCB design within Sinara: _Mentor Graphics Xpedition Enterprise_ and _Altium Designer_. Xpedition is preferred for more complex designs, such as the uTCA hardware. Altium is used for simpler designs, in particular those intended to be modifiable by the users (physicists). 
 
 To allow easy sharing of dependencies between projects developed with the same CAD tools, projects are organised first by the CAD tool used, and then by the project hierarchy. Projects developed in Xpedition are stored in the ARTIQ_EE directory, while Altium projects are stored in the ARTIQ_ALTIUM directory.
-
-# Administration and Logistics
-
-Can we delete some of this now (e.g. meeting minutes)?
-
-## Meeting Minutes
-* [20160914](Minutes20160914)
-* [20160921](Minutes20160921)
-* [20160928](Minutes20160928)
-* [20161007](Minutes20161007)
-* [20161014](Minutes20161014)
-* [20161021](Minutes20161021)
-* [20170303](Minutes20170303)
-
-## Design Review
-* [Sayma RTM](ReviewSaymaRTM)
-* [Schematics Review Checklist](SchematicsReviewChecklist)
-* [PCB Review Checklist](PCBReviewChecklist)
-
-## Testing/Characterization
-* [HardwareTestCharacterization](HardwareTestCharacterization)

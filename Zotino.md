@@ -1,10 +1,14 @@
 # Zotino 32 channel DAC extension
 
-Multi-channel DAC, codenamed *Zotino*. 
+Zotino is a 32 channel 16-bit DAC EEM, with an update rate of 1MSPS divided between the channels. It is based on an
 
-## Specification
+<table class="image">
+<tr><td><img src="https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg" align="left" alt="bare PCB"></td></tr>
+<tr><td class="caption">Zotino PCB with screening cans removed.</td></tr>
+</table>
+<a href="url"><img src="https://user-images.githubusercontent.com/4325054/27971566-744a3ea4-6353-11e7-92e9-8da6a648442a.jpg" align="right" alt="shielded PCB"></a>
 
-Based on the discussion at [#142](../issues/142):
+## Key info
 
 - **Channel count**: 32 channels from a single 32 channel DAC
 - **update rate**: 10 channels simultaneously  at >~100kSPS (assume SPI running at 50MHz)
@@ -27,3 +31,7 @@ Based on the discussion at [#142](../issues/142):
 - **Thermal**: ideally, this board should be designed to operate (and meet drift specification) without forced air cooling (e.g. suitable heat-sinks and choice of lowish power OpAmps). If not possible, add suitable fans/etc.
 - **Screening**: as required to ensure noise specifications are met in a realistic EMI environment (e.g. adjacent Kasli etc).
 - **Misc**: EEPROM etc per Kasli extension standard
+
+
+PCB design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC).
+

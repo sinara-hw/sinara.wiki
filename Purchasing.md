@@ -1,64 +1,54 @@
-Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. To improve the economics of fabrication we are planning joint manufacturing/purchasing round soon. In the long run, we intend to find a commercial partner to manufacture and supply the hardware more conveniently.
+Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. We are at the state of starting to work with a commercial partner to manufacture and stock the hardware for convenience.
 
-R0) prototype production round -- depending on PCB it may be too late to participate
+Below are quantities for the various production rounds. Edit this wiki page to indicate your group's level of interest. Note that to edit this page you need a github account and to join the sinara github project.
 
-R1) First production round (v1.0). Summer 2017. 
+# Future production 
 
-R2) Second production round. Maybe Winter 2017. 
-
-
-Below are quantities for the various production rounds. Edit this wiki page to indicate your intentions. Note that to edit this page you need a github account and to join the sinara github project.
-
-# R1 Quantities
+The hardware in this section is still in the prototype stage. Production schedule varies with part number. See wiki page for each part for details. 
 
 ## ARTIQ Master
-|                  | OptIClock | Freiburg | Oxford | ARL | NIST |
-|------------------|-----------|----------|--------|-----|------|
-[Kasli](Kasli)     | 2         | 1        |   6    | 2   |      |
-[Metlino](Metlino) |           |          |   3    | 2   |      |
+|                  | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
+|------------------|---------|----------|--------|-----|------|------| -------|  -------- |
+[Kasli](Kasli)     | 4       | 1        |   6    | 2   |  1   |      |        |           |
+[Metlino](Metlino) |         |          |   3    | 2   |      |      |        |           |
 
 ## Sayma
-|                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
-|-----------------------------------|-----------|----------|--------|-----|------|
-[Sayma](Sayma)                      |           |          |   14   | 4   |      |
-[clock mezzanine](ClockMezzanines)  |           |          |    5   | 4   |      |
-[Baikal](Baikal)                    |           |          |    3   | 1   |      |
-[Allaki AFE](SaymaAFE)              |           |          |    56  | 8   |      |
-[Nanoga AFE](SaymaAFE)              |           |          |     5  |     |      |
-
+|                                  | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
+|----------------------------------|--------|-----|------|------| -------|  -------- | 
+[Sayma](Sayma)                     |   14   | 4   |      |      |        |           |
+[clock mezzanine](ClockMezzanines) |    5   | 4   |      |      |        |           |
+[Baikal](Baikal)                   |    3   | 1   |      |      |        |           |
+[Allaki AFE](SaymaAFE)             |    56  | 8   |      |      |        |           |
+[Nanoga AFE](SaymaAFE)             |     5  | 1   |      |      |        |           |
 
 ## Eurocard Extension Modules (EEMs) and Accessories
-|                                   | OptIClock | Freiburg | Oxford | ARL | NIST |
-|-----------------------------------|-----------|----------|--------|-----|------|
-[VHDCI](VHDCICarrier)               |           |          | 5      | 2   | 1    |
-[Urukul DDS](Urukul)                | 2         | 1-2      | 6      |     |      |
-[Novogorny ADC](Novogorny)          |           |          | 5      | 2   | 1    |
-[Zotino DAC](Zotino)                | 2         | 1        | 10     | 4   | 1    |
-[BNC](EEM_BNC)                      | 4         |          | 15     | 6   |      |
-[SMA](EEM_SMA)                      |           | 1        |        | 6   | 3    |
-[RJ45](EEM_RJ45_LVDS)               |           |          | 6      | 2   | 2    |
-[RFPA](RFPA)                        |           |          |  15    | 1   |      |
+|                    | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
+|--------------------|---------|----------|--------|-----|------|------| -------|  -------- |
+[Urukul DDS](Urukul) | 4       | 1-2      | 6      | 1   | 1    |      |        |           |
+[Novo ADC](Novo)     | 4       |          | 5      | 2   | 1    |      |  1     |           |
+[Zotino DAC](Zotino) | 2       | 1        | 10     | 4   | 1    |      |  1     |           |
+[RFPA](RFPA)         |         |          |        | 1   |      |      |        |           |
 
-# R0 Quantities
-- "Closed" indicates date R0 order took place
+## The Optionals
 
-|                                  | Closed | OptIClock | Freiburg | Oxford | ARL | NIST |
-|----------------------------------|--------|-----------|----------|--------|-----|------|
-[Kasli](Kasli)                     |        |           |          |        |     |      |
-[Metlino](Metlino)                 |        |           |          |        |     |      |
-[Sayma](Sayma)                     | 2/2017 |           |          |        |     |      |
-PCB_MCH_ mordovia                  | 2/2017 |           |          |        |     |      |
-[clock mezzanine](ClockMezzanines) |        |           |          |        |     |      |
-[Baikal](Baikal)                   | 2/2017 |           |          |        |     |      |
-[Allaki AFE](SaymaAFE)             |        |           |          |        |     |      | 
-[VHDCI](VHDCICarrier)              | 2/2017 |           |          |        |     |      |
-[Urukul DDS](Urukul)               |        |           |          |        |     |      |
-[Mirny VCO](Mirny)                 |        |           |          |        |     |      |
-[Novogorny DAC](Novogorny)         |        |           |          |        |     |      |
-[Zotino ADC](Zotino)               |        |           |          |        |     |      |
-[BNC](EEM_BNC)                     | 2/2017 |           |          |        |     |      |
-[SMA](EEM_SMA)                     |        |           |          |        |     |      |
-[RJ45](EEM_RJ45_LVDS)              | 2/2017 |           |          |        |     |      |
-[Berdenish I2C](Berdenish)         |        |           |          |        |     |      |
-[Sary SPI](Sary)                   |        |           |          |        |     |      |
-[RFPA](RFPA)                       |        |           |          |        |     |      |
+There are a few groups who should be contacted with short notice when there is a
+batch of Kasli/Urukul/Novo/Zotino being made so they can join
+spontaneously:
+
+* PTB: Piet Schmidt
+* PTB: Tanja Mehlstäubler
+* Hamburg: Henning Moritz
+* Indiana: Phil Richerme
+
+# R2 Quantities -- open for purchase
+
+You can now buy the following boards (fully populated and tested, complete with aluminium front panels):
+
+- VHDCI_carrier
+- BNC_DIO
+- SMA_DIO
+- RJ45_DIO
+
+Note that all hardware is currently in the v2 prototype stage, so (hopefully minor) changes are expected for the final revision. Changes are tracked on the Sinara GitHub project.
+
+Currently, the supplier is TechnoSystem, who accept PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. In future, there will be an online webshop to make purchasing easier. Lead time is currently around 3 weeks, but should get quicker when everyone’s back from their August holidays.

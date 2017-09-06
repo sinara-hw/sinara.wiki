@@ -35,7 +35,7 @@ Originally from [VolerSystems](http://volersystems.com/v-2010/91-pcb-layout-chec
  - [ ]   SMD pad shapes checked
  - [ ]   tooling holes for automated assembly
  - [ ]   sufficient clearance for socketed ICs
-
+ - [ ]   diodes at output of voltage regulators -- prevents transient reverse biasing of dual-supply ICs (discussed in [#216](https://github.com/m-labs/sinara/issues/216))
 
 ## Routing
 

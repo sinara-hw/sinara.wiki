@@ -57,3 +57,10 @@ Sayma RTM
 * FAT_PIPE2 (FABRICE): not used
 * FMC:
   * LA: FMC DIO32: TTL IO
+
+## Configuration
+
+### MCC
+Module Management Controller is  [Open MCC](https://github.com/lnls-dig/openMMC) is used.
+- Serial console : 115200, 8,n,1 
+- SCANSTA control is automatic - when you unplug RTM, MMC detects it and reconfigures SCANSTA.
