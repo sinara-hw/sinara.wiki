@@ -18,7 +18,7 @@ To do: make these images a sensible size (put them next to each other, rather th
 - **Output impedance**: 470Ohm in parallel with 2.2nF
 - **Noise**: <10ppm RMS integrated noise between 0.1Hz and 1kHz; 1nV/rtHz at 1MHz with 20dB-decade roll-off
 - **Long-term stability**: on-board temperature regulator for low drift. Quantify this.
-- **Power and digital**: supplied by a single EEM connector.
+- **Power and digital**: supplied by a single EEM connector. Power consumption is 3W without load, 8.7W with max load on all channels.
 
 PCB design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC).
 
