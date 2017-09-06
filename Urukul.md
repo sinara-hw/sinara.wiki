@@ -193,4 +193,4 @@ IDC1:MOSI would also drive SYNC_IN (like in the standard case) when nothing is s
 
 # [Novo](Novo) to [Urukul](Urukul) servo
 
-See [UrukulNovoServo](UrukulNovoServo).
+See [NovoUrukulServo](NovoUrukulServo).

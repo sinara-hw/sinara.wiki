@@ -38,7 +38,7 @@
 [_Urukul_](Urukul): DDS  
 [Clock buffer](EEM_CLK_DIST)  
 [Stamper](Stamper): TDC  
-[_UrukulNovoServo_](UrukulNovoServo): Servo
+[_NovoUrukulServo_](NovoUrukulServo): Servo
 
 ## Support hardware
 
