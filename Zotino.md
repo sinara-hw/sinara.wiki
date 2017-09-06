@@ -1,6 +1,8 @@
 # Zotino 32 channel DAC extension
 
-Zotino is a 32 channel 16-bit DAC EEM, with an update rate of 1MSPS divided between the channels. It is based on an
+Zotino is a 32 channel 16-bit DAC EEM, with an update rate of 1MSPS divided between the channels. 
+
+Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC) ([direct link to schematics](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC)). Artiq docs/drivers (add once written!).
 
 ![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg)
 ![screened PCB](https://user-images.githubusercontent.com/4325054/27971566-744a3ea4-6353-11e7-92e9-8da6a648442a.jpg)
@@ -9,6 +11,8 @@ To do: make these images a sensible size (put them next to each other, rather th
 
 ## Key info
 
+- **Cost**: €500 (estimate)
+- **Width**: 4HP
 - **DAC**: [AD5372BCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5372_5373.pdf)
 - **Channel count**: 32
 - **Resolution**: 16-bit
@@ -20,5 +24,5 @@ To do: make these images a sensible size (put them next to each other, rather th
 - **Long-term stability**: on-board temperature regulator for low drift. Quantify this.
 - **Power and digital**: supplied by a single EEM connector. Power consumption is 3W without load, 8.7W with max load on all channels.
 
-PCB design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC).
+
 
