@@ -2,6 +2,10 @@
 
 Zotino is a 32 channel 16-bit DAC EEM, with an update rate of 1MSPS divided between the channels. It is based on an
 
+<a href="url"><img src="https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg" align="left" width="48" alt="bare PCB"></a>
+
+![shielded PCB](https://user-images.githubusercontent.com/4325054/27971566-744a3ea4-6353-11e7-92e9-8da6a648442a.jpg)
+
 ## Key info
 
 - **Channel count**: 32 channels from a single 32 channel DAC
@@ -28,7 +32,4 @@ Zotino is a 32 channel 16-bit DAC EEM, with an update rate of 1MSPS divided betw
 
 
 PCB design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC).
-
-![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg)
-![shielded PCB](https://user-images.githubusercontent.com/4325054/27971566-744a3ea4-6353-11e7-92e9-8da6a648442a.jpg)
 
