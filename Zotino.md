@@ -18,7 +18,7 @@ WIP, add details once measurements are complete.
 - **DAC**: [AD5372BCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5372_5373.pdf)
 - **Channel count**: 32
 - **Resolution**: 16-bit
-- **Update rate**: 1MSPS divided between all channels
+- **Update rate**: 1MSPS, which can be divided arbitrarily between channels
 - **Output voltage**: ±10V
 - **Analogue bandwidth**: 3rd-order Butterworth response with 75kHz cut-off; ?V/s slew-rate
 - **Output impedance**: 470Ohm in parallel with 2.2nF
