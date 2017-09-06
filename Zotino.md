@@ -24,7 +24,8 @@ WIP, add details once measurements are complete.
 - **Output impedance**: 470Ohm in parallel with 2.2nF
 - **Noise**: <10ppm RMS integrated noise between 0.1Hz and 1kHz; 1nV/rtHz at 1MHz with 20dB-decade roll-off
 - **Long-term stability**: on-board temperature regulator for low drift. Quantify this.
-- **Power and digital**: supplied by a single EEM connector. Power consumption is 3W without load, 8.7W with max load on all channels.
+- **EEM connectors**: power and digital communication supplied by a single EEM connector.
+- **Power consumption**: 3W without load, 8.7W with max load on all channels.
 
 ## Detailed measurements
 
