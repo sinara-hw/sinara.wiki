@@ -127,15 +127,18 @@ A3  | CS0 | CS0 | MOSI2
 A4  | CS1 | CS1 | MOSI3
 A5  | CS2 | CS2 | CS
 A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE
-A7  | DDS_RESET | SYNC_IN | SYNC_IN
-B0  | | SYNC_CLK | SR_CLK
-B1  | | SYNC_OUT | SR_MOSI
+A7  | DDS_RESET | SYNC_OUT | SYNC_OUT
+B0  | | (SYNC_CLK) | SR_CLK
+B1  | | (SYNC_IN) | SR_MOSI
 B2  | | | SR_MISO
-B3  | | | SR_CS0
+B3  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | SR_CS
 B4  | SW0 | SW0 | SW0
 B5  | SW1 | SW1 | SW1
 B6  | SW2 | SW2 | SW2
 B7  | SW3 | SW3 | SW3
+
+Signals in parenthesis should be scrapped after the first prototype round if
+they are not needed.
 
 ### (a) Default operation
 
