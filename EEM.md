@@ -29,7 +29,7 @@ Pin header:
 | Function | Comment    | Pin(s) | pin designation if used for SPI | RJ45 SPI |
 | -------- | ---------- | ------ | ------- | ----- |
 | GND      |            | 1, 4, 7, 10, 13, 16, 19, 22, 25 | | |
-| +12V     | 500mA max  | 28, 29 | | |
+| +12V     | 2A max (5A max for all EEM+Kasli/VHDCI together) | 28, 29 | | |
 | +3V3     | 20mA max, managmenet power for EEPROMs etc | 30 | | |
 | I2C      | 3V3 LVCMOS | 26 (SDA), 27 (SCL) | | |
 | LDVS_1    | LVDS, bi-directional | 2 (P), 3 (N) | SCLK0, clock-capable | SCLK0, clock-capable |
