@@ -81,7 +81,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
   using the DAC FSC in the AD9912, and using the DRG to extend the FTW in the
   AD9910. Urukul will be built for both chips.
 * OSK, the profile pins, DRCTL, DRHOLD for the AD9910 should be supported.
-  There are no wires on the IDC but even exposing them via the hardware shift registers is beneficial.
+  There are no wires on the EEM connectors but even exposing them via the hardware shift registers is beneficial.
 
 ## Clock/phases
 
@@ -103,40 +103,54 @@ There may be two non-deterministic features (a) the absolute phase and (b) the a
 
 For the AD9912 we will implement [this](https://ez.analog.com/docs/DOC-14472) mechanism to reset the internal SYNC_CLK dividers w.r.t. RTIO. The RESET should be gated by SW0-3 and thus be per DDS.
 
-for the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched fan-out, e.g. CDCLVC1106, from "IDC1:SYNC_OUT or DDS0:SYNC_OUT0" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN and IDC1:SYNC_IN. Provide test-points for SYNC_SMP_ERR. [#213](https://github.com/m-labs/sinara/issues/213)
-
-For the usual case of f_RTIO_coarse of 125 MHz and f_LO (to Kasli and Urukul), on Kasli, we want a PLL output (strobe) that has common edges with both 100 MHz and 125 Mhz to place the SYNC_IN pulses on.
+for the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched fan-out, e.g. CDCLVC1106, from "EEMA:SYNC_OUT or DDS0:SYNC_OUT0" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN and EEMB:SYNC_IN. Provide test-points or shift register monitoring for SYNC_SMP_ERR. [#213](https://github.com/m-labs/sinara/issues/213)
 
 ## RF switches
 
-* One LVDS line on IDC1 per RF switch with **defined state** when no IDC1 is plugged in
+* One LVDS line on EEMB per RF switch with **defined state** when no EEMB is plugged in
 * XORs the SW0-3 with the corresponding shift register outputs to control the RF switches
 
+## EEM connector usage
 
-## IDC usage
+We envisage two ways of controlling Urukul from Kasli: the "compact" (basic) method (a) and the "high-bandwidth" method (b). Selection is a DIP switch.
 
-We envisage two ways of controlling Urukul from Kasli: the "compact" (basic) method and the "high-bandwidth" method. Can these be selected between using a DIP switch and some gates?
+Also for the (a) method we have to distinguish the AD9912 which can only be
+synchronized using its master reset (DDS_RESET) and the AD9910 which is
+synchronized using SYNC_IN pulses.
+
+IDC | (a) AD9912 | (a) AD9910 | (b) AD9910
+--- | ---------- | ---------- | ----------
+A0  | CLK | CLK | CLK
+A1  | MOSI | MOSI | MOSI0
+A2  | MISO | MISO | MOSI1
+A3  | CS0 | CS0 | MOSI2
+A4  | CS1 | CS1 | MOSI3
+A5  | CS2 | CS2 | CS
+A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE
+A7  | DDS_RESET | SYNC_IN | SYNC_IN
+B0  | | SYNC_CLK | SR_CLK
+B1  | | SYNC_OUT | SR_MOSI
+B2  | | | SR_MISO
+B3  | | | SR_CS0
+B4  | SW0 | SW0 | SW0
+B5  | SW1 | SW1 | SW1
+B6  | SW2 | SW2 | SW2
+B7  | SW3 | SW3 | SW3
 
 ### (a) Default operation
 
-Operates from 1 or 2 IDCs using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single IDC operation, or from dedicated LVDS lines on the second (optional) IDC for best timing resolution.
+Operates from 1 or 2 EEM connectors (IDC) using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single EEM operation, or from dedicated LVDS lines on the second (optional) EEM for best timing resolution. The second EEM
 
-#### IDC0:
+#### EEMA
 
 Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and RF switches (shift registers).
 
-* CLK
-* MOSI
-* MISO
-* CS0
-* CS1
-* CS2
-* RESET
-* IO_UPDATE (all DDS)
+Also lines for synchronization (SYNC_OUT to DDS0-3 for AD9910, DDS_RESET for
+AD9912) and IO_UPDATE.
 
 CS decoder assignment (this assumes that chips are not bothered by glitches on the CS line):
 
-0. None (also activated by CS0-2 pull downs)
+0. None (also activated by CS0-2 pull downs/defined state of the LVDS lines)
 1. SR0 (4x RF switch SW0-3 XOR, 4x3 DDS0-3:PROFILE[2:0]): 16 bit
 2. SR1 (4x front panel LEDs, 1x clock sel, 1x RESET, 1xIO_RESET, 4x EXT_PWR_DOWN, 4x DRCTL, 4x DRHOLD, 4x OSK): 24 bit
 3. ATT0-3 daisy chain
@@ -145,50 +159,27 @@ CS decoder assignment (this assumes that chips are not bothered by glitches on t
 6. DDS2
 7. DDS3
 
-#### IDC1 (optional)
+#### EEMB
 
 * SYNC_CLK0 from DDS0 (on a clock-capable Kasli pin)
-* SYNC_IN to DDS0-3
-* SYNC_OUT from DDS0
-* IO_UPDATE_RET (loopback of IO_UPDATE to Kasli to determine round trip delay)
-* SW0
-* SW1
-* SW2
-* SW3
+* SYNC_IN from DDS0
 
 ### (b) NU-Servo (Wide DDS IO bandwidth)
 
 Requires 2 IDCs and custom gateware, such as the proposed servo (see below). Allows all DDSs to be programmed simultaneously via a quad SPI bus for maximum update rate, and provides high timing resolution control of the RF switches.
 
-#### IDC0
+#### EEMA
 
 Quad SPI bus providing control of all 4 DDSs.
 
-* CLK
-* MOSI0
-* MISO for debugging, `SYNC_OUT` when `~CS_DDS` or when not debugging
-* CS_DDS (all DDS selected at the same time)
-* MOSI1
-* MOSI2
-* MOSI3
-* IO_UPDATE (all DDS)
+The four DDS SDI are connected to the four MOSI lines.
 
-The four DDS SDI are connected to the four MOSI lines. All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and is high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading. The datasheet indicates that it is.
+No MISO. No register readback no DRG monitoring, no PLL monitoring (only
+through the CPLD). <!-- All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and is high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading. The datasheet indicates that it is. -->
 
-#### IDC1
+#### EEMB
 
-SPI bus provides daisy-chained control of the attenuators, and individual LVDS lines controlling the RF switches.
-
-* CLK (independent of IDC0:CLK)
-* MOSI (for ATT0-3 and SR0-1, independent of IDC0:MISO0-3)
-* CS0 (the lowest two bits of the CS decoder: [None, SR0, SR1, ATT0-3])
-* CS1
-* SW0
-* SW1
-* SW2
-* SW3
-
-IDC1:MOSI would also drive SYNC_IN (like in the standard case) when nothing is selected on CS1/2 to synchronize the AD9910s.
+SPI bus provides daisy-chained control of the attenuators, and individual LVDS lines controlling the RF switches. Would be nice to have a simple "prefix" scheme for the SPI commands, i.e. the first 2 bits to select which shift register (SR0, SR1, ATT, see (a) case) to address.
 
 
 # [Novo](Novo) to [Urukul](Urukul) servo
