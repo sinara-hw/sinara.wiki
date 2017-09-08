@@ -42,7 +42,7 @@ Pin header:
 | LDVS_8    | LVDS, bi-directional | 23 (P), 24 (N) | | CS1 | 
 
 LVDS is compatible with 1.8V, 2.5 and 3.3V bank supply.
-Metlino and Kasli utilise 1.8V FPGA bank supply.
+Metlino utilises 1.8V FPGA bank supply, while Kasli utilises 2.5V supply.
 
 Each EEM peripheral has an EEPROM on its I2C bus for identification.
 
