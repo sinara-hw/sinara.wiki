@@ -48,26 +48,23 @@ Each EEM peripheral has an EEPROM on its I2C bus for identification.
 
 # IDC Connector Protocol
 
-Two digital IO protocols are supported for the LVDS lines on each IDC cable. See [Issue #164](https://github.com/m-labs/sinara/issues/164) for discussion. Protocol choice is baked-in when the ARTIQ Master FPGA's bitstream is compiled. 
-  * SERDES-TTL
-  * TTL or SPI selectable at runtime.
+Multiple digital IO protocols are supported for the LVDS lines on each IDC cable.
+Protocol choice is baked-in when the ARTIQ Master FPGA's bitstream is compiled.
 
-The following extension types are supported for each IDC cable:
-  1. 8x SERDES-TTL
-  2. 4x TTL/SPI + 4x SERDES-TTL
-  3. 4x TTL/SPI + 4x TTL/SPI
+  * TTLs, input, output, bidirectional
+  * SPI
+    * SPI Phys have the pin assignment: SCLK, MOSI, MISO, CS in that order.
+  * NU-Servo fast ADC/DDS/PID
+  * CameraLink
 
-SPI Phys have the pin assignment: SCLK, MOSI, MISO, CS in that order.
+See [ARTIQ #823](https://github.com/m-labs/artiq/issues/823) for the bitstream and `device_db` building infrastructure requirements.
 
-Likely configuration:
-- Metlino: 8 EEMs all 8x SERDES-TTL
-- Sayma: 4 EEMs with 4x TTL/SPI + 4x SERDES-TTL each on the FMC-VHDCI 
-  - sufficient to support Novo, Zotino, Mirni, and Urukul
-- Kasli: 4 EEMs with 8x SERDES-TTL and 4 EEMs with 4x TTL/SPI + 4x SERDES-TTL
+The old idea of having a restricted set of pprotocols that could be chosen at
+runtime (see [issue #164](https://github.com/m-labs/sinara/issues/164) for discussion) has been abandoned.
 
 # EEM Chassis/Enclosures
 EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19'' rack. If in a rack,
-- pitch is 12 HP ("wide") or 4 HP ("narrow") wide. 
+- pitch is 12 HP ("wide") or 4 HP ("narrow"). 
 
 Suitable enclosures:
 * Standard frame enclosures [like this one](http://schroff.pentair.com/en/schroff/plug-in-units---frame-type---kits/3074457345616861429)
@@ -90,8 +87,9 @@ Following is a summary of a proposed backplane. Note that presently there is no 
  * [Backplane design discussion, issue #129](https://github.com/m-labs/sinara/issues/129)
  * [Second backplane discussion, issue #168](https://github.com/m-labs/sinara/issues/168)
 
-The 96 position DIN 41612 or 170(stacked 340) position AMC connector from Kasli  should be used to supply
-backplane-compatible EEMs. Supporting the backplane from an EEM is optional.
+The 96 position DIN 41612 connector from Kasli should be used to supply
+backplane-compatible EEMs or a breakout board for more EEM connectors.
+Supporting the backplane from an EEM is optional.
 Depending on electrical simplicity an EEM could opt to support IDC _and_
 backplane signaling as a runtime alternative, or as a fixed design choice.
 
@@ -125,7 +123,6 @@ link 1 and all slots to the right (2-4) can be used. A double-link EEM plugged i
 An N-link EEM requires that the N-1 slots to the right of it are empty.
 
 ## Flexible backplane link routing
-
 
   * 0: 0, 1, 2, 3
   * 1: 1, 2, 3, 0
