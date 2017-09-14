@@ -61,7 +61,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [_Grabber_](Grabber): Camera Link
 * [_Urukul_](Urukul): DDS
 * [_Mirny_](Mirny): microwave synthesiser
-* [_Clock buffer_](EEM_CLK_DIST)
+* [_Clocker_](Clocker): clock buffer
 * [_Stamper_](Stamper): TDC
 ## Support hardware
 
