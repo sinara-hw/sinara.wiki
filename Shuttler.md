@@ -34,6 +34,7 @@ Differential receiver board:
 AFE mezzanine 2:
 - Basically, this will just be the differential receiver board, mounted as an AFE mezzanine on the RTM. i.e. amplifies and filters DAC signal, and produces a single-ended output. Probably still use an HD68 connector, and use CMCs to make it somewhat differential (e.g. as Zotino).
 - NB cabling will have to be very short to avoid excessive capacitive loading (will cause degradation of BW, and increased heating of the board).
+- One option that would be able to drive a broader variety of loads (at the cost of power dissipation) would be to use the [THS3491](http://www.ti.com/product/THS3491) or similar with gain of 10 to take the DAC outputs to +/- 10V range with high available bandwidth (>100 MHz), low distortion, and low noise (white noise floor ~1.7 nV/rtHz).  Quiescent current dissipation is ~400 mW per channel with +/-15V supplies, so this may be too much.  The [THS3001](http://www.ti.com/product/THS3001) is slightly slower but uses only half the power (~200 mW/channel).
 
 Notes:
 - The specified stop band noise for Zotino is <5e-11 FS rms (<1nV/rtHz on +-10V). Noise for this DAC before filtering will be more like 1e-9 FS RMS (2nV/rtHz on +-1V). So, to get the same stop-band noise, we will need something like 30dB of filtering...
