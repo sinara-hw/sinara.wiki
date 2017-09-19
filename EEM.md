@@ -41,6 +41,25 @@ Pin header:
 | LDVS_7    | LVDS, bi-directional | 20 (P), 21 (N) | |MISO1 |
 | LDVS_8    | LVDS, bi-directional | 23 (P), 24 (N) | | CS1 | 
 
+
+| | odd | even | |
+| ---: | ---: | :--- | :--- |
+| 1 | GND | 0P | 2 |
+| 3 | 0N | GND | 4 |
+| 5 | 1P | 1N | 6 |
+| 7 | GND | 2P | 8 |
+| 9 | 2N | GND | 10 |
+| 11 | 3P | 3N | 12 |
+| 13 | GND | 4P | 14 |
+| 15 | 4N | GND | 16 |
+| 17 | 5P | 5N | 18 |
+| 19 | GND | 6P | 20 |
+| 21 | 6N | GND | 22 |
+| 23 | 7P | 7N | 24 |
+| 25 | GND | SDA | 26 |
+| 27 | SCL | 12V | 28 |
+| 29 | 12V | MP | 30 |
+
 LVDS is compatible with 1.8V, 2.5 and 3.3V bank supply.
 Metlino utilises 1.8V FPGA bank supply, while Kasli utilises 2.5V supply.
 
