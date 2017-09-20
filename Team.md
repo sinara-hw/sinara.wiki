@@ -10,9 +10,9 @@ __[NIST Boulder](/nist-ionstorage)__
 
 __UMD__
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
-- physicist, Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)
+- physicist (LogiQ), Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)
 - <s>physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)</s> has left UMD
-- physicist, Marty Lichtman, lichtman ((at)) umd.edu, [TheCakeIsAPi](/TheCakeIsAPi) 
+- physicist (BaYb), Marty Lichtman, lichtman ((at)) umd.edu, [TheCakeIsAPi](/TheCakeIsAPi) 
 
 __ARL/UMD__
 - physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
