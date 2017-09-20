@@ -1,4 +1,4 @@
-WIP...
+Follow discussion in [Issue 253](https://github.com/m-labs/sinara/issues/253). 
 
 High-speed, precision multi-channel DAC. Used for e.g. fast shuttling/splitting of ion chains.
 
