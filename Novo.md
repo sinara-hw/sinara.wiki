@@ -14,7 +14,7 @@ Draft specification below, based on the discussion at [#153](../issues/153):
 - **Input termination**: ...
 
 Specification to add:
-- Small-signal gain
+- Small-signal bandwidth
 - Step response
 - NSD/integrated noise with terminated inputs
 - cross-talk
