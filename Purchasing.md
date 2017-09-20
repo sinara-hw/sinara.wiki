@@ -22,12 +22,12 @@ The hardware in this section is still in the prototype stage. Production schedul
 [Nanoga AFE](SaymaAFE)             |     5  | 1   |      |      |        |           |
 
 ## Eurocard Extension Modules (EEMs) and Accessories
-|                    | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
-|--------------------|---------|----------|--------|-----|------|------| -------|  -------- |
-[Urukul DDS](Urukul) | 4       | 1-2      | 6      | 1   | 1    |      |        |           |
-[Novo ADC](Novo)     | 4       |          | 5      | 2   | 1    |      |  1     |           |
-[Zotino DAC](Zotino) | 2       | 1        | 10     | 4   | 1    |      |  1     |           |
-[RFPA](RFPA)         |         |          |        | 1   |      |      |        |           |
+|                    | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ | JQI/BaYb |
+|--------------------|---------|----------|--------|-----|------|------| -------|  -------- |----------|
+[Urukul DDS](Urukul) | 4       | 1-2      | 6      | 1   | 1    |      |        |           | 8        |
+[Novo ADC](Novo)     | 4       |          | 5      | 2   | 1    |      |  1     |           |          |
+[Zotino DAC](Zotino) | 2       | 1        | 10     | 4   | 1    |      |  1     |           |          |
+[RFPA](RFPA)         |         |          |        | 1   |      |      |        |           |          |
 
 ## The Optionals
 
@@ -39,6 +39,7 @@ spontaneously:
 * PTB: Tanja Mehlstäubler
 * Hamburg: Henning Moritz
 * Indiana: Phil Richerme
+* JQI: Martin Lichtman
 
 # R2 Quantities -- open for purchase
 
