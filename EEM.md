@@ -20,7 +20,7 @@ EEM Carriers provide [EEM Connectors](# EEM Connectors) to supply EEM peripheral
 - [Kasli Carrier](Kasli) can serve as a stand-alone ARTIQ Master that generates DRTIO signals
 - [VHDCI Carrier](VHDCICarrier) interfaces with Sayma or Metlino boards that generate DRTIO signals
 
-#EEMConnectors
+# EEMConnectors
 
 EEM connectors provide a standardised means of connecting EEM peripherals to a carrier, such as [Kasli](Kasli).
 
