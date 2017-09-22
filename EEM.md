@@ -2,7 +2,7 @@
 
 Eurocard Extension Modules (EEMs) is a Sinara standard for low-cost, low-bandwidth peripherals that are controlled by ARTIQ DRTIO. The design philosophy for EEMs is: _keep things as simple as possible_. 
 
-Power and a digital interface (ARTIQ DRTIO) is supplied to EEM peripherals by IDC ribbon cables driven by an EEM Carrier board. 
+EEM peripherals are supplied with power and a digital interface (ARTIQ DRTIO) from an [EEM Carrier](#EEM Carriers), such as [Kasli](Kasli), via ribbon cables, using the [EEM connector](#EEM Connectors) interface. 
 
 # System mockups:
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064648/48c72d9c-be5c-11e6-8f8c-6f8e0ff250f1.png)
@@ -16,15 +16,17 @@ EEM peripheral PCBs are
 
 # EEM Carriers
 
-Carrier PCBs expose several IDC Electrical Interfaces (see below) that supply power and IO to EEM peripherals. Presently, Sinara includes support for two EEM Carrier boards:
+EEM Carriers provide [EEM Connectors](# EEM Connectors) to supply EEM peripherals with power and digital IO. Presently, Sinara includes two EEM Carriers:
 - [Kasli Carrier](Kasli) can serve as a stand-alone ARTIQ Master that generates DRTIO signals
 - [VHDCI Carrier](VHDCICarrier) interfaces with Sayma or Metlino boards that generate DRTIO signals
 
-# EEM IDC Electrical Interface
+# EEM Connectors
 
-Extension modules connect to the Carrier via an IDC ribbon cable (2x15 with 100 mil pin-to-pin spacing and 50 mils wire-to-wire spacing). 
+EEM connectors provide a standardised means of connecting EEM peripherals to a carrier, such as [Kasli](Kasli).
 
-Pin header:
+Connectors are 2x15 100mil pitch male pin-header (pinout below). Wiring between boards is typically done using ribbon cable (50mil wire pitch).
+
+Connector pinout:
 
 | Function | Comment    | Pin(s) | pin designation if used for SPI | RJ45 SPI |
 | -------- | ---------- | ------ | ------- | ----- |
@@ -65,7 +67,7 @@ Metlino utilises 1.8V FPGA bank supply, while Kasli utilises 2.5V supply.
 
 Each EEM peripheral has an EEPROM on its I2C bus for identification.
 
-# IDC Connector Protocol
+## EEM Connector Protocol
 
 Multiple digital IO protocols are supported for the LVDS lines on each IDC cable.
 Protocol choice is baked-in when the ARTIQ Master FPGA's bitstream is compiled.
