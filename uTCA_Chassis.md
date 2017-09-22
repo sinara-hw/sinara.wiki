@@ -1,3 +1,5 @@
+Clocking of Sinara cards in the uTCA chassis is discussed [here](SinaraClocking). 
+
 # MicroTCA Chassis
 
 List of MicroTCA chassis for use with Sinara hardware. Work in progress...
