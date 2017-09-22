@@ -69,7 +69,7 @@ Each EEM peripheral has an EEPROM on its I2C bus for identification.
 
 ## EEM Connector Protocol
 
-Multiple digital IO protocols are supported for the LVDS lines on each IDC cable.
+Multiple digital IO protocols are supported for the LVDS lines on each EEM Connector.
 Protocol choice is baked-in when the ARTIQ Master FPGA's bitstream is compiled.
 
   * TTLs, input, output, bidirectional
@@ -103,7 +103,7 @@ Suitable racks:
 
 # Backplane
 
-Following is a summary of a proposed backplane. Note that presently there is no officially supported EEM backplane (only the IDC connectors). 
+Following is a summary of a proposed backplane. Note that presently there is no officially supported EEM backplane (only the EEM Connectors). 
 
  * [Backplane design discussion, issue #129](https://github.com/m-labs/sinara/issues/129)
  * [Second backplane discussion, issue #168](https://github.com/m-labs/sinara/issues/168)
@@ -111,11 +111,11 @@ Following is a summary of a proposed backplane. Note that presently there is no 
 The 96 position DIN 41612 connector from Kasli should be used to supply
 backplane-compatible EEMs or a breakout board for more EEM connectors.
 Supporting the backplane from an EEM is optional.
-Depending on electrical simplicity an EEM could opt to support IDC _and_
+Depending on electrical simplicity an EEM could opt to support an EEM Connector interface _and_
 backplane signaling as a runtime alternative, or as a fixed design choice.
 
 The equivalent of four EEMs is supplied from Kasli through the backplane.
-Whether these four backplane EEMs are in addition to the eight IDC EEMs or mutually exclusive with them remains TBD. The backplane is passive.
+Whether these four backplane EEMs are in addition to the eight EEM Connectors s or mutually exclusive with them remains TBD. The backplane is passive.
 
   * 1 pin: 3.3 V management power
   * 2 pins: 12 V
@@ -161,7 +161,7 @@ link 1. A double-link EEM plugged into slot 6 would claim links 2 and 3.
 An N-link EEM requires that the N-1 slots to the right of it are empty.
 
 
-## IDC-to-DIN mezzanine
+## EEM Connector-to-DIN mezzanine
 
-To clean up the wiring in the rack, one could design a simple mezzanine for Kasli (or the VHDCI carrier) that plugs into its IDC-EEM connectors (four or 8) and then routes them through another (or two) DIN connectors to the backplane.
+To clean up the wiring in the rack, one could design a simple mezzanine for Kasli (or the VHDCI carrier) that plugs into its EEM Connectors (four or 8) and then routes them through another (or two) DIN connectors to the backplane.
 The backplane would then do all the wiring for EEMs significantly reducing the ribbon rats nest.
