@@ -14,13 +14,13 @@ EEM peripheral PCBs are
 - 100 mm tall
 - up to 160 mm long
 
-# EEM Carriers
+#EEM Carriers
 
 EEM Carriers provide [EEM Connectors](# EEM Connectors) to supply EEM peripherals with power and digital IO. Presently, Sinara includes two EEM Carriers:
 - [Kasli Carrier](Kasli) can serve as a stand-alone ARTIQ Master that generates DRTIO signals
 - [VHDCI Carrier](VHDCICarrier) interfaces with Sayma or Metlino boards that generate DRTIO signals
 
-# EEM Connectors
+#EEM Connectors
 
 EEM connectors provide a standardised means of connecting EEM peripherals to a carrier, such as [Kasli](Kasli).
 
