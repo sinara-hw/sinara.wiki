@@ -2,7 +2,6 @@
 
 [ARTIQ Hardware Overview](artiq_hardware)
 
-[Time distribution](SinaraClocking)  
 [Project status](Status)  
 [Purchasing hardware](Purchasing)  
 [Team](Team)
