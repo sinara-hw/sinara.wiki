@@ -1,6 +1,6 @@
 # Eurocard Extension Modules
 
-Eurocard Extension Modules (EEMs) is a Sinara standard for low-cost, low-bandwidth peripherals that are controlled by ARTIQ DRTIO. The design philosophy for EEMs is: _keep things as simple as possible_. 
+Eurocard Extension Module (EEM) is a Sinara standard for low-cost, low-bandwidth peripherals that are controlled by ARTIQ DRTIO.
 
 EEM peripherals are supplied with power and a digital interface (ARTIQ DRTIO) from an [EEM Carrier](#eem-carriers), such as [Kasli](Kasli), via ribbon cables, using the [EEM Connector](#eem-connectors) interface. 
 
