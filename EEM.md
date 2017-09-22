@@ -22,7 +22,7 @@ EEM Carriers provide [EEM Connectors](#eem-connectors) to supply EEM peripherals
 
 # EEM Connectors
 
-EEM connectors provide a standardised means of connecting EEM peripherals to a carrier, such as [Kasli](Kasli).
+EEM connectors provide a standardised means of connecting EEM peripherals to a carrier, such as [Kasli](Kasli), which provides power and real-time digital IO (DRTIO).
 
 Connectors are 2x15 100mil pitch male pin-header (pinout below). Wiring between boards is typically done using ribbon cable (50mil wire pitch).
 
