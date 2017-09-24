@@ -39,6 +39,8 @@
 [Stamper](Stamper): TDC  
 [_NovoUrukulServo_](NovoUrukulServo): Servo
 
+[Planned](PlannedEEMs)
+
 ## Support hardware
 
 [8-channel RF Power Amplifier (RFPA)](RFPA)  
