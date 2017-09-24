@@ -47,22 +47,15 @@ In most cases, these boards will be:
 
 ### HV piezo driver
 
-CAD files: https://github.com/JQIamo/hv-piezo-driver
+- Intended use-cases: ?
+- **Should this be an EEM to provide real-time control**?
+- Based on https://github.com/JQIamo/hv-piezo-driver and https://arxiv.org/abs/1609.03607
+- 0-250V output in present design, higher voltages with minor modification.
+- < 100uV RMS (1 Hz - 100kHz)
+- high-bandwidth unity gain analog input (+/- 10V about DC operating value, > 1MHz BW unloaded; 100kHz into 1uF load)
 
-Paper: https://arxiv.org/abs/1609.03607
-
-  * 0-250V output in present design, higher voltages with minor modification.
-  * < 100uV RMS (1 Hz - 100kHz)
-  * high-bandwidth unity gain analog input (+/- 10V about DC operating value, > 1MHz BW unloaded; 100kHz into 1uF load)
-  * Low power; could easily adapt for several channels on single eurocard.
-
-Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane.
-
-Possible modifications for ARTIQ integration:
-
-  * remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
-  * Add onboard fast DAC to drive analog modulation input
-  * Add more channels
-  * ...
-
-[[PICTURE]]
+Possible improvements:
+- Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane. Probably remove all of this and just provide an ethernet interface.
+- remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
+- Add onboard fast DAC to drive analog modulation input
+- Add more channels (how many? what connectors to use?)
