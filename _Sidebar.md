@@ -43,4 +43,4 @@
 
 [8-channel RF Power Amplifier (RFPA)](RFPA)
 [Planned](PlannedSupportHW)  
-[Community-contributed hardware](CommunityHardware)
+[Community-contributed hardware](CommunityHardware)  
