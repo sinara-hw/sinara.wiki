@@ -46,7 +46,7 @@ In most cases, these boards will be:
 - Version of Oxford high-current stabilisation loop, but do loop filter with DSP.
 - Link to paper when published
 
-### HV piezo driver
+# HV piezo driver
 
 - Intended use-cases: ?
 - **Should this be an EEM to provide real-time control**?
@@ -61,7 +61,7 @@ Possible improvements:
 - Add onboard fast DAC to drive analog modulation input
 - Add more channels (how many? what connectors to use?)
 
-### Current controller
+# Current controller
 
 Low-noise current controller for (low-power) laser diodes. This is an iteration of the Libbrecht-Hall design, via Dallan Durfee (https://arxiv.org/abs/0805.0015).
 
