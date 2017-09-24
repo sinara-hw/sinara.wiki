@@ -17,6 +17,7 @@ In most cases, these boards will be:
 - Each channel should have two sensor inputs: 1 for feedback and 1 for diagnostics
 - Must be very robust (e.g. any combination of pins shorted together indefinitely without damage)
 - Firmware may support autotuning
+- Also provide an EEM interface to allow this to be controlled directly from Kasli?
 
 # Temperature Logger
 
@@ -59,3 +60,17 @@ Possible improvements:
 - remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
 - Add onboard fast DAC to drive analog modulation input
 - Add more channels (how many? what connectors to use?)
+
+### Current controller
+
+Low-noise current controller for (low-power) laser diodes. This is an iteration of the Libbrecht-Hall design, via Dallan Durfee (https://arxiv.org/abs/0805.0015).
+
+**Should this also be an EEM?** (Kasli-based EEM laser controller? when combined with TEC and PZT units?)
+
+- Based on https://github.com/jqiamo/current-controller/tree/v2-updates (branch needs to be rolled back into master)
+- Current feed-forward from [piezo driver](#hv-piezo-driver)
+- Existing MOSFET supports 0-180mA; modifications might be necessary depending on diode voltage. Overlapping footprints for higher current MOSFETS (untested, but on the list of things to do).
+- Control via ethernet and/or EEM connector?
+- ~ 10MHz analog modulation bandwidth summed onto output
+- cf https://arxiv.org/abs/1604.00374 (reduce noise when operating near current rail)
+- low-frequency 1/f noise from voltage reference temperature instability -> use different reference.
