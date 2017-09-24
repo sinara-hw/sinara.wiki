@@ -1,50 +1,7 @@
-# Community contributed hardware
+User-developed hardware which might be of interest to others, but which was not (and will not be in the near future) professionally designed/tested/documented.
 
-This page is a stub for community-developed hardware which might be of interest to others. These should be "production-level" designs, ie, boards you are happily using in your lab that have been vetted/tested. The end goal is for easy integration into the ARTIQ ecosystem, but it's understood existing designs won't be fully plug & play.
+These should be "production-level" designs, ie, boards you are happily using in your lab that have been well tested and documented. 
 
-Depending on interest, @gkasprow and colleagues might adopt the design, tweak for improvements/ARTIQ integration, and coordinate purchasing.
-
-General ideas for ARTIQ support, from discussion with @jordens and @sbourdeauducq:
-
-  * expose test pads; method for self-test (ideally implemented in firmware?)
-  * write and document firmware if needed
-  * write ARTIQ drivers
-
-## Hardware list and interest
-
-(to judge potential popularity of a given design, vote for how many you might want to order)
-
-Also, add your designs/descriptions below! Example, @jordens -- I remember you saying PTB(??) had a custom SRS shutter driver they might be willing to contribute?
-
-|                                               | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
-|-----------------------------------------------|---------|----------|--------|-----|------|------| -------|  -------- | 
-[HV Piezo Driver](#hv-piezo-driver)             |         |          |        |     |      |      |        |           |
-[Diode current controller](#current-controller) |         |          |        |     |      |      |        |           |
-
-
-## Detailed hardware descriptions
-
-### HV piezo driver
-
-CAD files: https://github.com/JQIamo/hv-piezo-driver
-
-Paper: https://arxiv.org/abs/1609.03607
-
-  * 0-250V output in present design, higher voltages with minor modification.
-  * < 100uV RMS (1 Hz - 100kHz)
-  * high-bandwidth unity gain analog input (+/- 10V about DC operating value, > 1MHz BW unloaded; 100kHz into 1uF load)
-  * Low power; could easily adapt for several channels on single eurocard.
-
-Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane.
-
-Possible modifications for ARTIQ integration:
-
-  * remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
-  * Add onboard fast DAC to drive analog modulation input
-  * Add more channels
-  * ...
-
-[[PICTURE]]
 
 
 ### Current controller
