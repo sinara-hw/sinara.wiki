@@ -36,7 +36,33 @@ In most cases, these boards will be:
 - Nice GUI
 - Detect lasers starting to go multi-mode?
 
-# Current Stabilisation Loop
+# Coil current stabilisation loop
 
+- External sensor (e.g. [LEM IT-400S ULTRASTAB](http://www.lem.com/docs/products/it_400-s_ultrastab.pdf)) used to measure current flowing through a coil (typically 50A-400A)
+- Feedback loop controls current in small bypass transistor to remove drift/noise in the coil current 
+- Complex loop-filter implemented in DSP to give maximum loop bandwidth: 2 zero-frequency poles to remove low-frequency noise; notch filter to remove flux-gate noise; compensation for power supply output impedance/coil inductance.
+- Bypass transistor also used for feed-forwards to modulate coil current 50Hz/60Hz and harmonics to cancel ambient magnetic field noise in lab
 - Version of Oxford high-current stabilisation loop, but do loop filter with DSP.
 - Link to paper when published
+
+### HV piezo driver
+
+CAD files: https://github.com/JQIamo/hv-piezo-driver
+
+Paper: https://arxiv.org/abs/1609.03607
+
+  * 0-250V output in present design, higher voltages with minor modification.
+  * < 100uV RMS (1 Hz - 100kHz)
+  * high-bandwidth unity gain analog input (+/- 10V about DC operating value, > 1MHz BW unloaded; 100kHz into 1uF load)
+  * Low power; could easily adapt for several channels on single eurocard.
+
+Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane.
+
+Possible modifications for ARTIQ integration:
+
+  * remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
+  * Add onboard fast DAC to drive analog modulation input
+  * Add more channels
+  * ...
+
+[[PICTURE]]
