@@ -1,4 +1,4 @@
-Non-real time hardware projects planned for the future.
+Non-real time hardware projects planned for the future. The plan is to have these boards professionally designed, simulated, tested and documented, for example by WUT, and stocked by a supplier such as Creotech/Technosystem.
 
 In most cases, these boards will be:
 - Eurocard size
@@ -11,10 +11,12 @@ In most cases, these boards will be:
 - Probably two channels
 - Target 1mK stability in standard lab conditions (this will require a sensor front-end with extremely good RFI/CM rejection)
 - Drive standard 10W Peltier or a power resistor
-- Low EMI (so can be in same rack as EEMs)
+- Low EMI (so can be in same rack as EEMs, and so peltier driver/cabling doesn't radiate noise)
 - Sensor probably a 10k thermistor
 - Decent screened connectors for peltier + sensors such as D9 (not screw terminals!)
 - Each channel should have two sensor inputs: 1 for feedback and 1 for diagnostics
+- Must be very robust (e.g. any combination of pins shorted together indefinitely without damage)
+- Firmware may support autotuning
 
 # Temperature Logger
 
