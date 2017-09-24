@@ -25,6 +25,9 @@ __Warsaw WUT__
 - project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, michallgaska 
 - documentation and schematic review, Filip Świtakowski, switakowski.filip ((at)) gmail.com, filipswit
 - Kasli schematic+layout, Pawel Kulik, P.P.Kulik((at))stud.elka.pw.edu.pl , marmeladapk 
+- RF PA , Tomasz Filipek, tfilipek((at))mion.elka.pw.edu.pl , thomasRF 
+- embedded programming, Jakub Jarosinski
+- Schematics & PCB design, Tomasz Przywózki
 
 __Warsaw Creotech__
 - Team leader, Marcin Kiepiela, Marcin.Kiepiela ((at)) creotech.pl, mkiepiela
