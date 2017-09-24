@@ -68,7 +68,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 Other supporting hardware, often not requiring real-time control from the ARTIQ master:
 
 * [8-channel RF PA](RFPA)
-
+* [Planned support hardware](PlannedSupportHW)
 # Project structure and development
 
 Development discussions take place on two forums: the GitHub issue tracker for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth. Project milestones are listed [here](https://github.com/m-labs/sinara/milestones). 
