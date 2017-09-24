@@ -14,6 +14,9 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
 ## Specification
 
+- Power consumption: 
+- Min air flow: 50cm/s
+
 ### OptIclock requirements
 
 * Frequency:
