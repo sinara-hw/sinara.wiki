@@ -14,9 +14,27 @@ In most cases, these boards will be:
 - Low EMI (so can be in same rack as EEMs)
 - Sensor probably a 10k thermistor
 - Decent screened connectors for peltier + sensors such as D9 (not screw terminals!)
+- Each channel should have two sensor inputs: 1 for feedback and 1 for diagnostics
 
 # Temperature Logger
 
+- Maybe combine with temperature controller board
+- what kind of sensor: 10k thermistor? PT100? DS1820
+- What accuracy/stability?
+- 4+ inputs
+
 # Laser diagnostics
 
+- Port Oxford WaND to Kasli. (Old version here https://github.com/ljstephenson/wand/)
+- Multi channel laser diagnostics 
+- Multiple lasers connected via a multi-mode fiberised optical switch (switch controlled via ethernet by Kasli)
+- Digitises Optical Spectrum Analyser outputs (OSA)
+- Logs wavelength on wavemeter
+- Simple feedback loops to lock laser to wavemeter
+- Nice GUI
+- Detect lasers starting to go multi-mode?
+
 # Current Stabilisation Loop
+
+- Version of Oxford high-current stabilisation loop, but do loop filter with DSP.
+- Link to paper when published
