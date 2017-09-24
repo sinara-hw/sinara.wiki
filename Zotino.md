@@ -11,6 +11,7 @@ To do: make these images a sensible size (put them next to each other, rather th
 
 WIP, add details once measurements are complete. 
 
+- **Current hardware revision**: Rev 1.1 (first prototype)
 - **Cost**: €500 (estimate)
 - **Width**: 4HP
 - **DAC**: [AD5372BCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5372_5373.pdf)
@@ -30,4 +31,3 @@ WIP, add details once measurements are complete.
 - Add image of transfer function from schematics
 - Add image of noise spectrum
 - Add images of any measurements
-
