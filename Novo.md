@@ -84,9 +84,9 @@ Input level | to 0.1% (us) | to 1 LSB (us)
 
 ## Noise floor
 
+- Sample rate for this measurement was 16kHz, measurement bin width was 8Hz
 - We measured the noise spectrum both for a terminated input (0V) and (using batteries as a low-noise voltage source) for signals close to full-scale. No significant difference observed between the two cases. Data below are all for terminated (0V) inputs.
 - No spurs seen above the noise floor at any frequency (e.g. no SMPS spurs seen)
-- Measurement bin width was **1.?kHz**
 - Noise spectrum is white once DC offset was subtracted
 - Measure noise floor as a function of gain
 
