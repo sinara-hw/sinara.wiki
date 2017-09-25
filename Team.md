@@ -5,7 +5,7 @@ __[M-Labs](/m-labs) [QUARTIQ](/quartiq)__
 email addresses: (rj, sb) at m-labs.hk
 
 __[NIST Boulder](/nist-ionstorage)__
-- physicist, Daniel Slichter, dslichter ((at)) gmail.com, [dhslichter](/dhslichter)
+- physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
 - physicist, David Allcock, [dtcallcock](/dtcallcock)
 
 __UMD__
