@@ -55,13 +55,43 @@ second.
 
 Tests done using Novo Rev 1.1 prototype hardware. see [issue 226](https://github.com/m-labs/sinara/issues/226) for detail.
 
+Unless stated otherwise, all measurements use:
+- 200kHz ADC clock
+- Input termination ON (50Ohm termination for signal and ground)
+- Programmable-gain instrumentation amplifier (PGIA) gain of 1
+
+## Common-mode rejection ratio (CMMR)
+
+- Short input ground and signal together for one channel
+- Apply sinewave to input signal/ground
+
+### G=1, signal ~2Vpp  (-22dBFS)
+
+Freq [kHz] | input level [dBFS] | CMRR (dB)
+---   | --- | ---
+0.01 | <-120 | <-98
+0.1 | < -120 | <-98
+1 | <-120 | < -98
+10 | -109 | - 87
+100 | -87 | -55
+1000 | -105 | -83
+10000 | -108 | -85
+
+### G=100, signal ~2Vpp  (+18dBFS)
+
+Freq [kHz] | level level [dBFS]  | CMRR (dB)
+---   | --- | ---
+0.01 | <-110 |  <-118 | 
+0.1 |-98 | -116
+1 | -88 | - 106
+10 | -70 | - 88
+100 | -50 | - 68
+1000 | -80 | - 98
+10000 | <-100 | <-118
+
 ## Harmonics
 
-- 200kHz ADC clock
-- Input termination on
-- Apply 25kHz signal
-- Test with PGIA G=1
-- Measure amplitude of second harmonic (50kHz) as a function of input signal level
+25kHz signal applied to one input, measure the level of the second harmonic (50kHz) as a function of input signal level.
 
 Input level | Second harmonic 
 --- | ---
