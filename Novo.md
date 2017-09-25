@@ -79,6 +79,16 @@ gain | LSB RMS | µV RMS | nV/rtHz
 100 | 1.6 | 5 | 14
 1000 | 9.4 | 3 | 8
 
+## Channel-channel cross-talk
+
+DC cross-talk measurement:
+- Input A: apply +-12V DC, termination off
+- Input B: termination on, measure signal level
+- Voltage applied to input A makes <1LSB change in level measured at input B
+
+AC cross-talk measurement:
+- ...
+
 ## Common-mode rejection ratio (CMMR)
 
 - Short input ground and signal together for one channel
