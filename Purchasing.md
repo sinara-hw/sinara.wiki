@@ -7,10 +7,10 @@ Below are quantities for the various production rounds. Edit this wiki page to i
 The hardware in this section is still in the prototype stage. Production schedule varies with part number. See wiki page for each part for details. 
 
 ## ARTIQ Master
-|                  | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ | JQI/BaYb |
-|------------------|---------|----------|--------|-----|------|------| -------|  -------- |----------|
-[Kasli](Kasli)     | 4       | 1        |   6    | 2   |  1   |      |        |           | 1        |
-[Metlino](Metlino) |         |          |   3    | 2   |      |      |        |           |          |
+|                  | QUARTIQ | Freiburg | Oxford | ARL | NIST | JQI/BaYb | PTB/NH
+|------------------|---------|----------|--------|-----|----- |----------| ------
+[Kasli](Kasli)     | 4       | 1        |   6    | 2   |  1   | 1        | 1
+[Metlino](Metlino) |         |          |   3    | 2   |      |          |
 
 ## Sayma
 |                                  | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ |
@@ -22,12 +22,12 @@ The hardware in this section is still in the prototype stage. Production schedul
 [Nanoga AFE](SaymaAFE)             |     5  | 1   |      |      |        |           |
 
 ## Eurocard Extension Modules (EEMs) and Accessories
-|                    | QUARTIQ | Freiburg | Oxford | ARL | NIST | Duke | JQI/NP | JQI/LogiQ | JQI/BaYb |
-|--------------------|---------|----------|--------|-----|------|------| -------|  -------- |----------|
-[Urukul DDS](Urukul) | 4       | 1-2      | 6      | 1   | 1    |      |        |           | 8        |
-[Novo ADC](Novo)     | 4       |          | 5      | 2   | 1    |      |  1     |           |          |
-[Zotino DAC](Zotino) | 2       | 1        | 10     | 4   | 1    |      |  1     |           |          |
-[RFPA](RFPA)         |         |          |        | 1   |      |      |        |           |          |
+|                    | QUARTIQ | Freiburg | Oxford | ARL | NIST | JQI/NP | JQI/BaYb |
+|--------------------|---------|----------|--------|-----|------|--------| ---------|
+[Urukul DDS](Urukul) | 4       | 1-2      | 6      | 1   | 1    |        | 8        |
+[Novo ADC](Novo)     | 4       |          | 5      | 2   | 1    | 1      |          |
+[Zotino DAC](Zotino) | 2       | 1        | 10     | 4   | 1    | 1      |          |
+[RFPA](RFPA)         |         |          |        | 1   |      |        |          |
 
 ## The Optionals
 
