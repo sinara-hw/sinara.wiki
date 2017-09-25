@@ -36,8 +36,8 @@
 [_Grabber_](Grabber): Camera Link  
 [_Mirny_](Mirny): microwave synthesiser  
 [_Urukul_](Urukul): DDS  
-[Clocker](Clocker): Clock buffer  
-[Stamper](Stamper): TDC  
+[_Clocker_](Clocker): Clock buffer  
+[_Stamper_](Stamper): TDC  
 [_NovoUrukulServo_](NovoUrukulServo): Servo
 
 [Planned](PlannedEEMs)
