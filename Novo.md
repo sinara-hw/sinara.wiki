@@ -51,6 +51,23 @@ We need to make sure that CLKOUT+- lands on a clock-capable pin on
 Kasli/Sayma/Novo. Preferrably on all IDC connectors. Or at least every
 second.
 
+#  Tests and characterisation
+
+Tests done using Novo Rev 1.1 prototype hardware. see [issue 226](https://github.com/m-labs/sinara/issues/226) for detail.
+
+## Harmonics
+
+- 200kHz ADC clock
+- Input termination on
+- Apply 25kHz signal
+- Test with PGIA G=1
+- Measure amplitude of second harmonic as a function of input signal level
+Input level | Second harmonic 
+--- | ---
+0.1Vpp (-48dBFs) | -51dBc
+1Vpp (-28dBFs) | -69dBc
+10Vpp | -8dBFs | -58.8dBc
+
 # [Novo](Novo) to [Urukul](Urukul) servo
 
 See [NovoUrukulServo](NovoUrukulServo).
