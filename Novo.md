@@ -20,9 +20,6 @@ Specification to add:
 - NSD/integrated noise with terminated inputs
 - cross-talk
 
-### Testing/Performance
-- [rev1](../issues/226)
-
 ## Fast Novo
 
 - **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
