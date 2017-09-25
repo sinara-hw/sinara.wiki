@@ -61,12 +61,13 @@ Tests done using Novo Rev 1.1 prototype hardware. see [issue 226](https://github
 - Input termination on
 - Apply 25kHz signal
 - Test with PGIA G=1
-- Measure amplitude of second harmonic as a function of input signal level
+- Measure amplitude of second harmonic (50kHz) as a function of input signal level
+
 Input level | Second harmonic 
 --- | ---
 0.1Vpp (-48dBFs) | -51dBc
 1Vpp (-28dBFs) | -69dBc
-10Vpp | -8dBFs | -58.8dBc
+10Vpp (-8dBFs) | -58.8dBc
 
 # [Novo](Novo) to [Urukul](Urukul) servo
 
