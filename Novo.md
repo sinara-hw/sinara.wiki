@@ -66,7 +66,7 @@ Unless stated otherwise, all measurements use:
 
 ## Large-signal settling time
 
-- Apply 1 1kHz, 50% duty-cycle square-wave to input
+- Apply 1kHz, 50% duty-cycle square-wave to input
 - Measure settling time as a function of input signal level
 
 ### G=1
