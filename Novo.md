@@ -60,6 +60,25 @@ Unless stated otherwise, all measurements use:
 - Input termination ON (50Ohm termination for signal and ground)
 - Programmable-gain instrumentation amplifier (PGIA) gain of 1
 
+## Small-signal bandwidth
+
+- Not measured yet!
+
+## Noise floor
+
+- We measured the noise spectrum both for a terminated input (0V) and (using batteries as a low-noise voltage source) for signals close to full-scale. No significant difference observed between the two cases. Data below are all for terminated (0V) inputs.
+- No spurs seen above the noise floor at any frequency (e.g. no SMPS spurs seen)
+- Measurement bin width was 1kHz
+- Noise spectrum is white once DC offset was subtracted
+- Measure noise floor as a function of gain
+
+gain | LSB RMS | µV RMS | nV/rtHz
+-- | -- | -- | --
+1 | 0.3 | 104 | 293
+10 | 0.4 | 11 | 32
+100 | 1.6 | 5 | 14
+1000 | 9.4 | 3 | 8
+
 ## Common-mode rejection ratio (CMMR)
 
 - Short input ground and signal together for one channel
