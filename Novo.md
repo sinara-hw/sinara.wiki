@@ -64,6 +64,19 @@ Unless stated otherwise, all measurements use:
 
 - Not measured yet!
 
+## Large-signal settling time
+
+- Apply 1 1kHz, 50% duty-cycle square-wave to input
+- Measure settling time as a function of input signal level
+
+### G=1
+Input level | to 0.1% (us) | to 1 LSB (us)
+---|---|---
+22mVpp | ? | ?
+220mVpp | |
+2.2mVpp | | 
+10Vpp | | 
+
 ## Noise floor
 
 - We measured the noise spectrum both for a terminated input (0V) and (using batteries as a low-noise voltage source) for signals close to full-scale. No significant difference observed between the two cases. Data below are all for terminated (0V) inputs.
