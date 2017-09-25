@@ -59,7 +59,15 @@ Unless stated otherwise, all measurements use:
 
 ## Small-signal bandwidth
 
-- Not measured yet!
+- Input signal level -26dBFS (1Vpp/G for the various gain settings)
+- Change frequency of signal above the Nyquist frequency, and measure the -6dB point as a function of gain
+
+Gain | BW[kHz]
+---  | --- 
+1 |  206
+10 | 207
+100 | 195
+1000 | 87
 
 ## Large-signal settling time
 
