@@ -64,10 +64,11 @@ Unless stated otherwise, all measurements use:
 
 - Short input ground and signal together for one channel
 - Apply sinewave to input signal/ground
+- Measure the signal level seen by the ADC
 
 ### G=1, signal ~2Vpp  (-22dBFS)
 
-Freq [kHz] | input level [dBFS] | CMRR (dB)
+Freq [kHz] | measured signal level [dBFS] | CMRR (dB)
 ---   | --- | ---
 0.01 | <-120 | >-98
 0.1 | < -120 | >-98
@@ -79,7 +80,7 @@ Freq [kHz] | input level [dBFS] | CMRR (dB)
 
 ### G=100, signal ~2Vpp  (+18dBFS)
 
-Freq [kHz] | level level [dBFS]  | CMRR (dB)
+Freq [kHz] | measured signal level [dBFS]  | CMRR (dB)
 ---   | --- | ---
 0.01 | <-110 |  >-118 | 
 0.1 |-98 | -116
