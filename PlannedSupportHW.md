@@ -1,3 +1,7 @@
+# Blaster
+- 12 GSPS SAWG RTM card for direct microwave synthesis for sc qubits ([issue #183](https://github.com/m-labs/sinara/issues/183))
+- Details [here](Blaster)
+
 Non-real time hardware projects planned for the future. The plan is to have these boards professionally designed, simulated, tested and documented, for example by WUT, and stocked by a supplier such as Creotech/Technosystem.
 
 In most cases, these boards will be:
