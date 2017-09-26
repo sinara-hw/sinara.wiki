@@ -51,7 +51,7 @@ second.
 
 #  Tests and characterisation
 
-Tests performed using Novo Rev 1.1 prototype hardware. See [issue 226](https://github.com/m-labs/sinara/issues/226) for further details.
+Tests performed using Novo Rev 1.1 prototype hardware. See [issue 226](https://github.com/m-labs/sinara/issues/226) for further details. Further tests will be done on the Rev 2 hardware.
 
 Unless stated otherwise, all measurements use:
 - 200kHz ADC clock
