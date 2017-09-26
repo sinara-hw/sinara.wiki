@@ -1,3 +1,5 @@
+This page contains hardware projects that haven't yet become professionally-designed parts of Sinara yet. These projects range from ideas waiting for further specification/funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
+
 # Blaster
 - 12 GSPS SAWG RTM card for direct microwave synthesis for sc qubits ([issue #183](https://github.com/m-labs/sinara/issues/183))
 - Details [here](Blaster)
