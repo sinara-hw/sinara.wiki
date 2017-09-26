@@ -21,8 +21,8 @@
 | [PCB_mezzanine_nanoga](https://github.com/m-labs/sinara/wiki/SaymaAFE#nanoga) | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169) | on hold till' Jan 2018 | 
 [planning](https://github.com/m-labs/sinara/wiki/SaymaAFE#nanoga)
 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype tested by Oxford | on hold till' Jan 2018 | layout |
-| PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | August 2017 | delivery Jan 2018 |
+| PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | August 2017 | tests |
 | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | tested | August 2017 | no production foreseen |
-| 8 CH PA | 8 channel power amplifier with Ethernet interface | PCB done, firmware development, mechanical design done | August 2017 | proto production|
+| 8 CH PA | 8 channel power amplifier with Ethernet interface | PCB done, firmware development, mechanical design done | September 2017 | proto production|
 | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto delivered | August 2017 | tests |
-| [Grabber](Grabber) | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | specification | End of 2017 | Schematics |
+| [Grabber](Grabber) | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | specification | End of 2017 | Ready for production |
