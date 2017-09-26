@@ -40,7 +40,6 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 * [Clock generation mezzanines](ClockMezzanines)
 * [Sayma analogue front-end mezzanines](SaymaAFE)
 * [uTCA misc](uTCAMisc): mainly adapters and test harnesses
-* [Planned uTCA hardware](uTCAPlanned)
 
 ## Kasli and extensions
 
@@ -63,12 +62,17 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [_Mirny_](Mirny): microwave synthesiser
 * [_Clocker_](Clocker): clock buffer
 * [_Stamper_](Stamper): TDC
+
 ## Support hardware
 
 Other supporting hardware, often not requiring real-time control from the ARTIQ master:
 
 * [8-channel RF PA](RFPA)
-* [Planned support hardware](PlannedSupportHW)
+
+## Misc
+
+A list of hardware projects that haven't yet become professionally-designed parts of Sinara can be found [here](PlannedHardware). These projects range from ideas waiting for further specification/funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
+
 # Project structure and development
 
 Development discussions take place on two forums: the GitHub issue tracker for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth. Project milestones are listed [here](https://github.com/m-labs/sinara/milestones). 
