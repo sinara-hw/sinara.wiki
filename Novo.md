@@ -115,12 +115,12 @@ AC cross-talk measurement:
 - NB I didn't correct for the ADC reference gain being incorrect, which introduces a couple of dB error
 - NB there were quite a few spurs present on the higher gain plots. Not sure why...termination actually off? We should recheck this on the next hardware revision!
  
-Gain | Signal (dBFS) | Cross-talk (dBc)
+Gain | Measured signal (dBFS) | Cross-talk (dBc)
 ---|---|---
 1 | -98 | -92
-10 |  -90 | -84
-100 | -85 | -79
-1000 | -75 | -69
+10 |  -90 | -104
+100 | -85 | -119
+1000 | -75 | -129
 
 
 ## Common-mode rejection ratio (CMMR)
