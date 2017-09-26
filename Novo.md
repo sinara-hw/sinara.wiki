@@ -92,6 +92,7 @@ Input level | to 0.1% (us) | to 1 LSB (us)
 - Measure noise floor as a function of gain
 
 **This data needs updating!**
+
 gain | LSB RMS | µV RMS | nV/rtHz
 -- | -- | -- | --
 1 | 0.3 | 104 | 293
