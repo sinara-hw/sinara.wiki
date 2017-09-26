@@ -105,8 +105,23 @@ DC cross-talk measurement:
 - Input B: termination on measure signal level
 - With input B G=1, voltage applied to input A makes <1LSB change in level measured at input B. DC cross-talk is thus <96dB.
 - **To do**: re-measure DC cross-talk at G=1k
+
 AC cross-talk measurement:
-- ...
+- Gain was the same on all channels.
+- Apply 10kHz, 10Vpp (-6dBFS) signal to one channel. NB this saturates the PGIA for G>1!
+- Measure signal on adjacent channel as a function of PGIA gain
+- Termination is off for the driven channel, but on for all other channels
+- Numbers here were read off a plot and are quite rough!
+- NB I didn't correct for the ADC reference gain being incorrect, which introduces a couple of dB error
+- NB there were quite a few spurs present on the higher gain plots. Not sure why...termination actually off? We should recheck this on the next hardware revision!
+ 
+Gain | Signal (dBFS) | Cross-talk (dBc)
+---|---|---
+1 | -98 | -92
+10 |  -90 | -84
+100 | -85 | -79
+1000 | -75 | -69
+
 
 ## Common-mode rejection ratio (CMMR)
 
