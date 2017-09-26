@@ -2,6 +2,7 @@
 
 Multi-channel ADC, codenamed *Novo*. This is intended to be a medium-performance design, targeting slow feedback loops and data-logging applications. It will not aim for anything particularly ambitious in terms of noise/drift/speed/channel count; "cheap and simple" is the goal here.
 
+Designed to be used with [NovoUrukulServo](NovoUrukulServo).
 Draft specification below, based on the discussion at [#153](../issues/153):
 - **Current hardware revision**: Rev 1.1 (first prototype)
 - **ADC**: [LTC2335-16](http://www.linear.com/docs/47653)
@@ -54,12 +55,12 @@ Tests performed using Novo Rev 1.1 prototype hardware. See [issue 226](https://g
 
 Unless stated otherwise, all measurements use:
 - 200kHz ADC clock
-- Input termination ON (50Ohm termination for signal and ground)
+- Input termination ON (50Ohm termination for signal, input ground shorted to circuit ground)
 - Programmable-gain instrumentation amplifier (PGIA) gain of 1
 
 ## Small-signal bandwidth
 
-- Input signal level -26dBFS (1Vpp/G for the various gain settings)
+- Input signal level -28dBFS (nominally 1Vpp/G for the various gain settings, but using a poorly calibrated generator)
 - Change frequency of signal above the Nyquist frequency, and measure the -6dB point as a function of gain
 
 Gain | BW[kHz]
@@ -85,7 +86,7 @@ Input level | to 0.1% (us) | to 1 LSB (us)
 ## Noise floor
 
 - Sample rate for this measurement was 16kHz, measurement bin width was 8Hz
-- We measured the noise spectrum both for a terminated input (0V) and (using batteries as a low-noise voltage source) for signals close to full-scale. No significant difference observed between the two cases. Data below are all for terminated (0V) inputs.
+- We measured the noise spectrum both for a terminated input (0V input) and (using batteries as a low-noise voltage source) for signals close to full-scale. No significant difference observed between the two cases. Data below are all for terminated (0V) inputs.
 - No spurs seen above the noise floor at any frequency (e.g. no SMPS spurs seen)
 - Noise spectrum is white once DC offset was subtracted
 - Measure noise floor as a function of gain
@@ -100,9 +101,10 @@ gain | LSB RMS | µV RMS | nV/rtHz
 ## Channel-channel cross-talk
 
 DC cross-talk measurement:
-- Input A: apply +-12V DC, termination off
-- Input B: termination on, measure signal level
-- Voltage applied to input A makes <1LSB change in level measured at input B
+- Input A: apply +-17V DC, termination off. NB this voltage is clipped by the protection diodes, but was chosen to really stress-test the design.
+- Input B: termination on, G=1, measure signal level
+- Voltage applied to input A makes <1LSB change in level measured at input B.
+- DC cross-talk is thus <96dB.
 
 AC cross-talk measurement:
 - ...
@@ -139,17 +141,14 @@ Freq [kHz] | measured signal level [dBFS]  | CMRR (dB)
 
 ## Harmonics
 
-25kHz signal applied to one input, measure the level of the second harmonic (50kHz) as a function of input signal level.
+- 25kHz signal applied to input
+- measure the level of the second harmonic (50kHz) and third harmonic (75kHz) as a function of input signal level.
 
-Input level | Second harmonic 
---- | ---
-0.1Vpp (-48dBFs) | -51dBc
-1Vpp (-28dBFs) | -69dBc
-10Vpp (-8dBFs) | -58.8dBc
-
-# [Novo](Novo) to [Urukul](Urukul) servo
-
-See [NovoUrukulServo](NovoUrukulServo).
+Input level | Second harmonic | Third harmonic
+--- | --- | ---
+0.1Vpp (-48dBFs) | -51dBc | 
+1Vpp (-28dBFs) | -69dBc | 
+10Vpp (-8dBFs) | -58.8dBc |
 
 ![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20ADC%20top.jpg)
 ![PCB with shields](https://user-images.githubusercontent.com/4325054/27971587-87c2d018-6353-11e7-93d5-d11cb0cf230c.jpg)
