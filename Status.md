@@ -18,7 +18,7 @@
 | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | August 2017 | tests |
 | PCB_mezzanine_ analog_allaki | AFE for Sayma RTM | schematics and layout done | August 2017 | proto production|
 | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | testing [#216](https://github.com/m-labs/sinara/issues/216) | August 2017 | tests |
-| [PCB_mezzanine_nanoga](https://github.com/m-labs/sinara/wiki/SaymaAFE#nanoga) | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169) | on hold till' Jan 2018 |  |
+| [PCB_mezzanine_nanoga](https://github.com/m-labs/sinara/wiki/SaymaAFE#nanoga) | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169) | on hold till' Jan 2018 | 
 [planning](https://github.com/m-labs/sinara/wiki/SaymaAFE#nanoga)
 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype tested by Oxford | on hold till' Jan 2018 | layout |
 | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | August 2017 | delivery Jan 2018 |
