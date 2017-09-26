@@ -19,7 +19,6 @@
 [Clock generation mezzanines](ClockMezzanines)  
 [Sayma analogue front ends](SaymaAFE)  
 [Misc uTCA hardware](uTCAMisc)  
-[Planned/future uTCA hardware](uTCAPlanned)  
 
 ## Eurocard Extension Modules [EEM](EEM)
 
@@ -40,10 +39,9 @@
 [_Stamper_](Stamper): TDC  
 [_NovoUrukulServo_](NovoUrukulServo): Servo
 
-[Planned](PlannedEEMs)
-
 ## Support hardware
 
 [8-channel RF Power Amplifier (RFPA)](RFPA)  
-[Planned](PlannedSupportHW)  
-[Community-contributed hardware](CommunityHardware)  
+
+## Misc
+[Planned hardware](PlannedHardware)  
