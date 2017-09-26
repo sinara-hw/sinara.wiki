@@ -60,7 +60,7 @@ Unless stated otherwise, all measurements use:
 
 ## Small-signal bandwidth
 
-- Input signal level -28dBFS (nominally 1Vpp/G for the various gain settings, but using a poorly calibrated generator)
+- Input signal level -28dBFS (nominally -26dBFS=1Vpp/G for the various gain settings, but using a poorly calibrated generator)
 - Change frequency of signal above the Nyquist frequency, and measure the -6dB point as a function of gain
 
 Gain | BW[kHz]
