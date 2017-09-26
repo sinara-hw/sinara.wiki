@@ -91,8 +91,6 @@ Input level | to 0.1% (us) | to 1 LSB (us)
 - Noise spectrum is white once DC offset was subtracted
 - Measure noise floor as a function of gain
 
-(200 kHz sample rate, terminated inputs, 12.5V range dividers accounted for, 65k samples)
-
 gain | LSB RMS | µV RMS | nV/rtHz
 --- | --- | --- | ---
   1 | 0.3 | 105.0 | 234.7
