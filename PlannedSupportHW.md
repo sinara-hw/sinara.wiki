@@ -2,16 +2,13 @@
 - 12 GSPS SAWG RTM card for direct microwave synthesis for sc qubits ([issue #183](https://github.com/m-labs/sinara/issues/183))
 - Details [here](Blaster)
 
-Non-real time hardware projects planned for the future. The plan is to have these boards professionally designed, simulated, tested and documented, for example by WUT, and stocked by a supplier such as Creotech/Technosystem.
+# Temperature Controller
 
-In most cases, these boards will be:
+- Non-real time
 - Eurocard size
 - Controlled via ethernet: RJ45 jack on front panel; microprocessor (same rust/smoltcp stack as IonPack?); simple, SCPI-like text-based interface
 - Same power connector/power supply as Kasli (connector on front panel)
 - Same EEPROM as EEMs for serial number, etc
-
-# Temperature Controller
-
 - Probably two channels
 - Target 1mK stability in standard lab conditions (this will require a sensor front-end with extremely good RFI/CM rejection)
 - Drive standard 10W Peltier or a power resistor
@@ -25,6 +22,11 @@ In most cases, these boards will be:
 
 # Temperature Logger
 
+- Non-real time (?)
+- Eurocard size
+- Controlled via ethernet: RJ45 jack on front panel; microprocessor (same rust/smoltcp stack as IonPack?); simple, SCPI-like text-based interface
+- Same power connector/power supply as Kasli (connector on front panel)
+- Same EEPROM as EEMs for serial number, etc
 - Maybe combine with temperature controller board
 - what kind of sensor: 10k thermistor? PT100? DS1820
 - What accuracy/stability?
@@ -43,6 +45,11 @@ In most cases, these boards will be:
 
 # Coil current stabilisation loop
 
+- Non-real time
+- Eurocard size
+- Controlled via ethernet: RJ45 jack on front panel; microprocessor (same rust/smoltcp stack as IonPack?); simple, SCPI-like text-based interface
+- Same power connector/power supply as Kasli (connector on front panel)
+- Same EEPROM as EEMs for serial number, etc
 - External sensor (e.g. [LEM IT-400S ULTRASTAB](http://www.lem.com/docs/products/it_400-s_ultrastab.pdf)) used to measure current flowing through a coil (typically 50A-400A)
 - Feedback loop controls current in small bypass transistor to remove drift/noise in the coil current 
 - Complex loop-filter implemented in DSP to give maximum loop bandwidth: 2 zero-frequency poles to remove low-frequency noise; notch filter to remove flux-gate noise; compensation for power supply output impedance/coil inductance.
