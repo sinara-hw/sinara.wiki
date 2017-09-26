@@ -102,10 +102,9 @@ gain | LSB RMS | µV RMS | nV/rtHz
 
 DC cross-talk measurement:
 - Input A: apply +-17V DC, termination off. NB this voltage is clipped by the protection diodes, but was chosen to really stress-test the design.
-- Input B: termination on, G=1, measure signal level
-- Voltage applied to input A makes <1LSB change in level measured at input B.
-- DC cross-talk is thus <96dB.
-
+- Input B: termination on measure signal level
+- With input B G=1, voltage applied to input A makes <1LSB change in level measured at input B. DC cross-talk is thus <96dB.
+- **To do**: re-measure DC cross-talk at G=1k
 AC cross-talk measurement:
 - ...
 
