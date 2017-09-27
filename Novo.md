@@ -108,20 +108,24 @@ DC cross-talk measurement:
 
 AC cross-talk measurement:
 - Gain was the same on all channels.
-- Apply 10kHz, 10Vpp (-6dBFS) signal to one channel. NB this saturates the PGIA for G>1!
+- Apply 55kHz, 10Vpp (-8.8dBFS) signal to one channel. NB this saturates the PGIA for G>1!
 - Measure signal on adjacent channel as a function of PGIA gain
 - Termination is off for the driven channel, but on for all other channels
-- Numbers here were read off a plot and are quite rough!
-- NB I didn't correct for the ADC reference gain being incorrect, which introduces a couple of dB error
-- NB there were quite a few spurs present on the higher gain plots. Not sure why...termination actually off? We should recheck this on the next hardware revision!
  
 Gain | Measured signal (dBFS) | Cross-talk (dBc)
 ---|---|---
-1 | -98 | -92
-10 |  -90 | -104
-100 | -85 | -119
-1000 | -75 | -129
+1 | <-130 | <-121
+10 |  -111.5 | -123
+100 | -93.7 | -124.9
+1000 | -72.2 | -123.4
 
+- With the termination off for all channels, we find:
+Gain | Measured signal (dBFS) | Cross-talk (dBc)
+---|---|---
+1 | -87 | -79.2
+10 |  -67 | -78.2
+100 | -46 | -77.2
+1000 | -29 | -81.2
 
 ## Common-mode rejection ratio (CMMR)
 
