@@ -111,15 +111,6 @@ AC cross-talk measurement:
 - Apply 50kHz, 10Vpp (-8.8dBFS) signal to one channel. NB this saturates the PGIA for G>1!
 - Measure signal on adjacent channel as a function of PGIA gain
 - Termination is off for the driven channel, but on for all other channels
- 
-Gain | Measured signal (dBFS) | Cross-talk (dBc)
----|---|---
-1 | <-130 | <-121
-10 |  -111.5 | -123
-100 | -93.7 | -124.9
-1000 | -72.2 | -123.4
-
-- With the termination off for all channels, we find:
 
 Gain | Measured signal (dBFS) | Cross-talk (dBc)
 ---|---|---
@@ -127,6 +118,15 @@ Gain | Measured signal (dBFS) | Cross-talk (dBc)
 10 |  -67 | -78.2
 100 | -46 | -77.2
 1000 | -29 | -81.2
+ 
+- With the termination on for all channels, we find:
+
+Gain | Measured signal (dBFS) | Cross-talk (dBc)
+---|---|---
+1 | <-130 | <-121
+10 |  -111.5 | -123
+100 | -93.7 | -124.9
+1000 | -72.2 | -123.4
 
 ## Common-mode rejection ratio (CMMR)
 
