@@ -108,7 +108,7 @@ DC cross-talk measurement:
 
 AC cross-talk measurement:
 - Gain was the same on all channels.
-- Apply 55kHz, 10Vpp (-8.8dBFS) signal to one channel. NB this saturates the PGIA for G>1!
+- Apply 50kHz, 10Vpp (-8.8dBFS) signal to one channel. NB this saturates the PGIA for G>1!
 - Measure signal on adjacent channel as a function of PGIA gain
 - Termination is off for the driven channel, but on for all other channels
  
