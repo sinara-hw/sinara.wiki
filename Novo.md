@@ -120,6 +120,7 @@ Gain | Measured signal (dBFS) | Cross-talk (dBc)
 1000 | -72.2 | -123.4
 
 - With the termination off for all channels, we find:
+
 Gain | Measured signal (dBFS) | Cross-talk (dBc)
 ---|---|---
 1 | -87 | -79.2
