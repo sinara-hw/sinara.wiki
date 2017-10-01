@@ -26,7 +26,7 @@ Finally, post links to relevant issues, measurement data/figures, advice, etc.
 ## Release versioning
 
 * **v1.0rc1**: first design/schematics review before the first prototype
-* **v1.0rc2**, **v1.0rc3*, ...: subsequent design/schematics reviews
+* **v1.0rc2**, **v1.0rc3**, ...: subsequent design/schematics reviews
 * **v1.0**: first prototype
 * **v1.1**: first "production" run with minor tweaks
 * **v2.0**: second (sometimes major) iteration of the design, potentially denoting only a prototype run.
