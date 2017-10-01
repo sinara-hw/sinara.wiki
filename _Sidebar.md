@@ -5,7 +5,7 @@
 [Project status](Status)  
 [Purchasing hardware](Purchasing)  
 [Team](Team)  
-[Wiki Style Guide](StyleGuide)
+[Style Guide](StyleGuide)
 
 ## MicroTCA Ecosystem
 
