@@ -6,6 +6,22 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 
 **Note that this page describes the forthcoming Novo v2.0, rather than the current (soon-to-be-obsolete) v1.1.**
 
+# Overview
+
+- **Current hardware revision**: Rev 1.1 (first prototype)
+- **Cost**: €500 (estimate)
+- **Width**: 4HP
+- **Channel-count**: 8-channel
+- **Resolution**: 16-bit
+- **Sample-rate**: up to 1.5MSMs (per channel in *basic* mode, or simultaneously on all channels in *fast* mode)
+- **Input ranges**: +-10V (G=1), +-1V (G=10), +-100mV (G=100), +-10mV (G=1000)
+- **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
+- **Output impedance**: 470Ohm in parallel with 2.2nF
+- **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
+- **PGIA**: ?
+- **EEM connectors**: power and digital communication supplied by a 1 EEM connector in *basic* mode or 2 EEM connectors in *fast* mode.
+- **Power consumption**: ?
+
 # Modes of operation
 
 Novo can either be operated in *basic* mode as a standard SPI EEM using a single [EEM connector](EEM#eem-connectors) (EEM0), or in *fast* mode via a source-synchronous LVDS interface and 2 [EEM connectors](EEM#eem-connectors) (EEM0-EEM1).
@@ -28,22 +44,6 @@ Pin | EEM0 | EEM1 (*fast* mode only)
 7 | PGIA-CS | NC
 
 "PGIA" refers to the front-end programmable-gain instrumentation amplifiers, which are controlled over SPI via a shift register.
-
-# Overview
-
-- **Current hardware revision**: Rev 1.1 (first prototype)
-- **Cost**: €500 (estimate)
-- **Width**: 4HP
-- **Channel-count**: 8-channel
-- **Resolution**: 16-bit
-- **Sample-rate**: up to 1.5MSMs (per channel in *basic* mode, or simultaneously on all channels in *fast* mode)
-- **Input ranges**: +-10V (G=1), +-1V (G=10), +-100mV (G=100), +-10mV (G=1000)
-- **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
-- **Output impedance**: 470Ohm in parallel with 2.2nF
-- **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
-- **PGIA**: ?
-- **EEM connectors**: power and digital communication supplied by a 1 EEM connector in *basic* mode or 2 EEM connectors in *fast* mode.
-- **Power consumption**: ?
 
 #  Tests and characterisation
 
