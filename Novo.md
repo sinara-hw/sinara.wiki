@@ -4,62 +4,45 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 
 ![Novo PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20ADC%20top.jpg)
 
-**Note that this page describes the forthcoming Novo v2.0, rather than the current (soon-to-be-obsolete) v1.0.**
+**Note that this page describes the forthcoming Novo v2.0, rather than the current (soon-to-be-obsolete) v1.1.**
 
-## Modes of operation
+# Modes of operation
 
 Novo can either be operated in *basic* mode as a standard SPI EEM using a single [EEM connector](EEM#eem-connectors) (EEM0), or in *fast* mode via a source-synchronous LVDS interface and 2 [EEM connectors](EEM#eem-connectors) (EEM0-EEM1).
 
 In *basic* mode, ADCs must be read out sequentially in increasing order. The maximum SPI clock is limited by the round-trip delay in the cabling used to connect Novo to the master. With a 20 MHz SPI read clock (25ns round trip plus setup), we get one sample one each channel per 6.9us (30ns tCONVH + 450ns tCONV + 8 channels * 16 bits * 50ns).
 
-*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPS via a source-synchronous interface. This is used in the Kasli-Novo-Urukul "[NU](NovoUrukulServo)" laser intensity servo.
+*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPs via a source-synchronous interface. This is used in the Kasli-Novo-Urukul "[NU](NovoUrukulServo)" laser intensity servo.
 
-## Overview
+EEM connector usage:
+Pin | EEM0 | EEM1 (*fast* mode only)
+--- | ---|---
+0 | ADC-SCK | ADC-CLKOUT
+1 | NC | ADC-SDOB
+2 | ADC-SDOA | ADC-SDOC
+3 | ADC-CNV | ADC-SDOD
+4 | PGIA-SCK | NC 
+5 | PGIA-MOSI | NC
+6 | PGIA-MISO | NC
+7 | PGIA-CS | NC
+
+"PGIA" refers to the front-end programmable-gain instrumentation amplifiers, which are controlled over SPI via a shift register.
+
+# Overview
 
 - **Current hardware revision**: Rev 1.1 (first prototype)
-- **ADC**: [LTC2335-16](http://www.linear.com/docs/47653)
+- **Cost**: €500 (estimate)
+- **Width**: 4HP
 - **Channel-count**: 8-channel
-- **Connectors**: insulated BNCs, front panel layout based on 3U_BNC module
-- **Resolution**: 16-bit, with RMS noise and drift in a +-1K "typical lab environment" <~ a few LSB.
-- **Sample rate**: >100kSPS for a single channel (aiming at 1 MSPS)
-- **Input range**: several gain/range settings. Provisionally: +-100mV, +-1V, +-10V.
-- **Front-end**: basic common-mode + differential-mode filters to minimise RFI issues in a lab environment. Filter cut-off chosen to avoid compromising ADC bandwidth too much. Suitable protection diodes (eg so 10V can be connected to the input when the board is not powered)
-- **Grounding**: 10k between input grounds and circuit ground. Either keep grounds for all inputs isolated from each other (preferred) or tie input grounds together, and add suitable common mode chokes.
-- **Input termination**: ...
-
-Specification to add:
-- Small-signal bandwidth
-- Step response
-- NSD/integrated noise with terminated inputs
-- cross-talk
-
-## Fast Novo
-
+- **Resolution**: 16-bit
+- **Sample-rate**: up to 1.5MSMs (per channel in *basic* mode, or simultaneously on all channels in *fast* mode)
+- **Input ranges**: +-10V (G=1), +-1V (G=10), +-100mV (G=100), +-10mV (G=1000)
+- **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
+- **Output impedance**: 470Ohm in parallel with 2.2nF
 - **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
-
-IDC1:
-  * SCK-LVDS to ADC
-  * unused
-  * SDOA+- LVDS ADC
-  * CNV+- LVDS ADC
-  * SCK to PGIA-SR
-  * MOSI to PGIA-SR
-  * MISO from PGIA-SR
-  * CS just PGIA-SR
-
-IDC2:
-  * CLKOUT+- LVDS (on a clock capable Kasli pin)
-  * SDOB+- LVDS
-  * SDOC+- LVDS
-  * SDOC+- LVDS
-  * unused
-  * unused
-  * unused
-  * unused
-
-We need to make sure that CLKOUT+- lands on a clock-capable pin on
-Kasli/Sayma/Novo. Preferrably on all IDC connectors. Or at least every
-second.
+- **PGIA**: ?
+- **EEM connectors**: power and digital communication supplied by a 1 EEM connector in *basic* mode or 2 EEM connectors in *fast* mode.
+- **Power consumption**: ?
 
 #  Tests and characterisation
 
