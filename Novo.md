@@ -58,12 +58,16 @@ Unless stated otherwise, all measurements use:
 - Input termination ON (50Ohm termination for signal, input ground shorted to circuit ground)
 - Programmable-gain instrumentation amplifier (PGIA) gain of 1
 
-## Small-signal bandwidth
+## Bandwidth
 
-- Input signal level -28dBFS (nominally -26dBFS=1Vpp/G for the various gain settings, but using a poorly calibrated generator)
-- Change frequency of signal above the Nyquist frequency, and measure the -6dB point as a function of gain
+- Drive an input (termination off) from a signal generator.
+- Scan the signal frequency to measure the -6dB frequency on the ADC.
+- The sample rate was 125kSPS, so the signal frequency was above the Nyquist frequency for most gain settings.
+- For small-signal measurements, we used a signal of nominally -28dBFS=1Vpp/G (there was a slight error due to the ADC reference gain being incorrect in this hardware revision).
+- For large-signal measurements, we used  
 
-Gain | BW[kHz]
+
+Gain | Small-signal BW (kHz)
 ---  | --- 
 1 |  206
 10 | 207
@@ -72,6 +76,7 @@ Gain | BW[kHz]
 
 ## Large-signal settling time
 
+- This measurement is still "to do"; we didn't end up measuring the settling time, as we didn't have a sufficiently fast-settling voltage source to hand.
 - Apply 1kHz, 50% duty-cycle square-wave to input
 - Measure settling time as a function of input signal level
 
@@ -82,6 +87,9 @@ Input level | to 0.1% (us) | to 1 LSB (us)
 220mVpp | |
 2.2mVpp | | 
 10Vpp | | 
+
+### G=1000
+...
 
 ## Noise floor
 
