@@ -20,7 +20,7 @@
 [Sayma analogue front ends](SaymaAFE)  
 [Misc uTCA hardware](uTCAMisc)  
 
-## Eurocard Extension Modules [EEM](EEM)
+## Eurocard Extension Modules (EEMs)
 
 [Overview](EEM)
 
