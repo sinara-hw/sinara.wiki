@@ -125,6 +125,7 @@ AC cross-talk measurement:
 - Measure signal on the adjacent channel as a function of PGIA gain
 - Termination is on for the driven channel, but off for all other channels
 - Note that the lack of dependence of the cross-talk on PGIA gain suggests that the cross-talk is dominated by pickup before the PGIA -- most-likely in the BNC connector.
+
 Gain | Measured signal (dBFS) | Cross-talk (dBc)
 ---|---|---
 1 | -87 | -79.2
