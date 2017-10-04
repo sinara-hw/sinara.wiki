@@ -15,6 +15,7 @@ In *basic* mode, ADCs must be read out sequentially in increasing order. The max
 *Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPs via a source-synchronous interface. This is used in the Kasli-Novo-Urukul "[NU](NovoUrukulServo)" laser intensity servo.
 
 EEM connector usage:
+
 Pin | EEM0 | EEM1 (*fast* mode only)
 --- | ---|---
 0 | ADC-SCK | ADC-CLKOUT
