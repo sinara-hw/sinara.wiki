@@ -1,4 +1,4 @@
-Novo is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS on all channels simultaneously. It has low-noise differential front end with a digitally programmable gain of 1, 10, 100 or 1000. 
+Novo is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS on all channels simultaneously. It has low-noise differential front end with a digitally programmable gain, providing input ranges of +-10V (G=1), +-1V (G=10), +-100mV (G=100) and +-10mV (G=1000). 
 
 Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_ADC) ([direct link to schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_ADC/3U_ADC.PDF)). Artiq docs/drivers link will be added once they are written!
 
