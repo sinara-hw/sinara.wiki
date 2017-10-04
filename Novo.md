@@ -63,9 +63,9 @@ Unless stated otherwise, all measurements use:
 - Drive an input (termination off) from a signal generator.
 - Scan the signal frequency to measure the -6dB frequency on the ADC.
 - The sample rate was 125kSPS, so the signal frequency was above the Nyquist frequency for most gain settings.
-- For small-signal measurements, we used a signal of nominally -28dBFS=1Vpp/G (there was a slight error due to the ADC reference gain being incorrect in this hardware revision).
-- For large-signal measurements, we used  
 
+### Small-signal bandwidth
+- Signal was nominally -28dBFS=1Vpp/G (there was a slight error due to the ADC reference gain being incorrect in this hardware revision).
 
 Gain | Small-signal BW (kHz)
 ---  | --- 
@@ -73,6 +73,13 @@ Gain | Small-signal BW (kHz)
 10 | 207
 100 | 195
 1000 | 87
+
+### Large-signal bandwidth
+
+- We made the following measurements, which confirm that the large-signal bandwidth is the same as the small-signal bandwidth to within the measurement accuracy.
+  - G=10, 1Vpp=-8.1dBFS: 213kHz
+  - G=10, 2Vpp=-1.2dBFS: 212kHz
+  - G=1, 10Vpp=-8.1dBFS: 214kHz
 
 ## Large-signal settling time
 
