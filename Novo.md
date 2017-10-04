@@ -53,8 +53,8 @@ Tests performed using Novo Rev 1.1 prototype hardware. See [issue 226](https://g
 
 Unless stated otherwise, all measurements use:
 - 200kHz ADC clock
-- Input termination ON (50Ohm termination for signal, input ground shorted to circuit ground)
-- Programmable-gain instrumentation amplifier (PGIA) gain of 1
+- Input termination off for signals connected directly to a voltage source, termination on for "floating" inputs
+- PGAI G=1
 
 ## Bandwidth
 
