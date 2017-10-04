@@ -76,7 +76,7 @@ Gain | Small-signal BW (kHz)
 
 ### Large-signal bandwidth
 
-- We made the following measurements, which confirm that the large-signal bandwidth is the same as the small-signal bandwidth to within the measurement accuracy.
+- We made the following measurements, which confirm that the large-signal bandwidth is the same as the small-signal bandwidth to within the measurement accuracy for gains of 1 and 10.
   - G=10, 1Vpp=-8.1dBFS: 213kHz
   - G=10, 2Vpp=-1.2dBFS: 212kHz
   - G=1, 10Vpp=-8.1dBFS: 214kHz
