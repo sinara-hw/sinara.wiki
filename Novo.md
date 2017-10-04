@@ -1,6 +1,8 @@
 Novo is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS on all channels simultaneously. It has low-noise differential front-end with a digitally programmable gain of 1, 10, 100 or 1000. 
 
-Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC) ([direct link to schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC/3U_DAC.PDF)). Artiq docs/drivers link will be added once they are written!
+Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_ADC) ([direct link to schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_ADC/3U_ADC.PDF)). Artiq docs/drivers link will be added once they are written!
+
+![Novo PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20ADC%20top.jpg)
 
 **Note that this page describes the forthcoming Novo v2.0, rather than the current (soon-to-be-obsolete) v1.0.**
 
@@ -14,8 +16,6 @@ In *basic* mode, ADCs must be read out sequentially in increasing order. The max
 
 ## Overview
 
-Designed to be used with [NovoUrukulServo](NovoUrukulServo).
-Draft specification below, based on the discussion at [#153](../issues/153):
 - **Current hardware revision**: Rev 1.1 (first prototype)
 - **ADC**: [LTC2335-16](http://www.linear.com/docs/47653)
 - **Channel-count**: 8-channel
@@ -195,6 +195,3 @@ Input level | Second harmonic | Third harmonic
 0.1Vpp (-48dBFs) | -51dBc | 
 1Vpp (-28dBFs) | -69dBc | 
 10Vpp (-8dBFs) | -58.8dBc |
-
-![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20ADC%20top.jpg)
-![PCB with shields](https://user-images.githubusercontent.com/4325054/27971587-87c2d018-6353-11e7-93d5-d11cb0cf230c.jpg)
