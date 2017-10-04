@@ -17,8 +17,8 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 - **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
 - **Input ranges**: +-10V (G=1), +-1V (G=10), +-100mV (G=100), +-10mV (G=1000)
 - **Input impedance**:
-  - Termination off: 100k between input signal and ground connections and circuit ground
-  - Termination on: signal 50Ohm terminated to circuit ground, input ground shorted to circuit ground
+  - Termination off: 100k from input signal and ground connections to PCB ground
+  - Termination on: signal 50Ohm terminated to PCB ground, input ground shorted to PCB ground
 - **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
 - **PGIA**: [AD8253](http://www.analog.com/media/en/technical-documentation/data-sheets/AD8253.pdf)
 - **EEM connectors**: power and digital communication supplied by a 1 EEM connector in *basic* mode or 2 EEM connectors in *fast* mode.
