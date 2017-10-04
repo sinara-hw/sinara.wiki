@@ -7,7 +7,7 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 
 To do: make these images a sensible size (put them next to each other, rather than one on top of the other). Add a caption. Make a bit smaller?
 
-## Key info
+## Ovewview
 
 WIP, add details once measurements are complete. 
 
