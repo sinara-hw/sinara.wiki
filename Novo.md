@@ -8,7 +8,7 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 
 # Overview
 
-- **Current hardware revision**: Rev 1.1 (first prototype)
+- **Current hardware revision**: v1.1 (first prototype), v2.0 forthcoming
 - **Cost**: €500 (estimate)
 - **Width**: 4HP
 - **Channel-count**: 8-channel
@@ -18,7 +18,7 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 - **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
 - **Output impedance**: 470Ohm in parallel with 2.2nF
 - **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
-- **PGIA**: ?
+- **PGIA**: [AD8253](http://www.analog.com/media/en/technical-documentation/data-sheets/AD8253.pdf)
 - **EEM connectors**: power and digital communication supplied by a 1 EEM connector in *basic* mode or 2 EEM connectors in *fast* mode.
 - **Power consumption**: ?
 
