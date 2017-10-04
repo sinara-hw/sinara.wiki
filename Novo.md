@@ -1,6 +1,18 @@
-# Novo ADC extension
+Novo is an 8 channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS on all channels simultaneously. It has low-noise differential front-end with a digitally programmable gain of 1, 10, 100 or 1000. 
 
-Multi-channel ADC, codenamed *Novo*. This is intended to be a medium-performance design, targeting slow feedback loops and data-logging applications. It will not aim for anything particularly ambitious in terms of noise/drift/speed/channel count; "cheap and simple" is the goal here.
+Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC) ([direct link to schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC/3U_DAC.PDF)). Artiq docs/drivers link will be added once they are written!
+
+**Note that this page describes the forthcoming Novo v2.0, rather than the current (soon-to-be-obsolete) v1.0.**
+
+## Modes of operation
+
+Novo can either be operated in *basic* mode as a standard SPI EEM using a single [EEM connector](EEM#eem-connectors), or in *fast* mode via a source-synchronous LVDS interface and 2 [EEM connectors](EEM#eem-connectors).
+
+In *basic* mode, ADCs must be read out sequentially in increasing order. The maximum SPI clock is limited by the round-trip delay in the cabling used to connect Novo to the master. With a 20 MHz SPI read clock (25ns round trip plus setup), we get one sample one each channel per 6.9us (30ns tCONVH + 450ns tCONV + 8 channels * 16 bits * 50ns).
+
+*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPS via a source-synchronous interface. This is used in the Kasli-Novo-Urukul "[NU]" laser intensity servo.
+
+## Overview
 
 Designed to be used with [NovoUrukulServo](NovoUrukulServo).
 Draft specification below, based on the discussion at [#153](../issues/153):
