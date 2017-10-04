@@ -37,7 +37,6 @@
 [_Urukul_](Urukul): DDS  
 [_Clocker_](Clocker): Clock buffer  
 [_Stamper_](Stamper): TDC  
-[_NovoUrukulServo_](NovoUrukulServo): Servo
 
 ## Support hardware
 
