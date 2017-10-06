@@ -376,7 +376,7 @@ the Sayma SAWG channels:
 
 #### Data and sample rates
 
-** Somewhere in the Sayma docs, we should have a page about clock distribution, giving users an overview of the different constrains that exist for clocking. This section should be merged into that and/or the SAWG docs.**
+**Somewhere in the Sayma docs, we should have a page about clock distribution, giving users an overview of the different constrains that exist for clocking. This section should be merged into that and/or the SAWG docs.**
 The following choices for data rates and lanes appear to be interesting
 (BW: bandwidth; SSB: single sideband; DSB: dual sideband; “size”:
 resource usage in units of 13k LUTs per channel):
