@@ -1,38 +1,4 @@
-Background and objectives
-=========================
 
-Control electronics used in many trapped-ion and other quantum physics
-experiments suffers from a number of problems. In general, an ad-hoc
-solution is hastily put together in-house without enough consideration
-about good design, reproducibility, testing and documentation. This
-makes those systems unreliable, fragile, and difficult to use and
-maintain. It also duplicates work in different laboratories. In
-addition, the performance and features of the existing systems
-(e.g. regarding pulse shaping abilities) is becoming insufficient for
-some experiments.
-
-To alleviate those problems, M-Labs wish to propose high-quality and
-turnkey control hardware, which should be in particular:
-
--   reproducible and open
-
--   flexible and modular
-
--   well tested
-
--   well supported by the ARTIQ control software
-
-This document describes the desired components and features of this
-system.
-
-We thank Joe Britton (ARL), Grzegorz Kasprowicz (Creotech/Warsaw
-University of Technology), David Leibrandt (NIST), and Daniel Slichter
-(NIST) for their valuable input.
-
-System overview
-===============
-
-![image](images/overview.png)
 
 MicroTCA crates
 ===============
