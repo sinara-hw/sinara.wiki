@@ -1,53 +1,5 @@
 
-
-MicroTCA crates
-===============
-
-The crates are compatible with the MicroTCA standard, and contain a
-power supply, cooling fans, a backplane (star topology), AMCs and MCH.
-In order to save space, and to keep all connectors on the same side,
-RTMs (MicroTCA.4) are not used and the crate should be chosen
-accordingly.
-
-MicroTCA specifies a complicated “IPMI” management system. For
-compatibility reasons with other MicroTCA systems, the necessary
-hardware (a microcontroller circuit) should be present on the AMCs, but
-IPMI should otherwise be ignored as much as possible e.g. by keeping the
-power supplies on at all times.
-
-To upgrade the gateware/runtime, firmware binaries are sent over the
-fiber or Ethernet for the FPGAs to write into their flash and reboot
-themselves, which is relatively simple and does not require additional
-hardware.
-
-Sayma boards
-============
-
-The Sayma boards are double-width AMC cards that contain a FPGA, fast
-SDRAM (DDR4), and which are typically used to generate and process RF
-signals via high-speed DACs and ADCs.
-
-The ADCs and DACs are mounted on external FMC cards called “RF daughter
-cards”. The Sayma cards have two identical FMC slots, one may be used
-for transmitting signals (DACs) and one for receiving (ADCs).
-
-The FMC connectors use the LPC pin assignments, plus 8 transceivers
-using the HPC pin assignments. Some HPC ground pins are repurposed to
-provide +5V, -5V, +15V and -15V to the FMC mezzanine cards. The use of
-ground pins (and current limits on the power supplies) prevents damage
-when incorrect FMC mezzanines are plugged. The Sayma cards also have
-jumpers that disable those power supplies so that regular LPC + HPC
-transceivers FMC cards can be plugged.
-
-Sayma boards receive high level DRTIO commands from the backplane, and
-synthesize, buffer or process waveforms using their FPGA and SDRAM.
-
-The SDRAM bandwidth must be sufficient to supply TBD spline knots per
-second to the waveform generator, corresponding to TBD Gbps.
-
-The FPGA used in Sayma boards is Kintex Ultrascale XCKU040.
-
-RF daughter cards
+Sayma RF daughter cards
 =================
 
 Commonalities
