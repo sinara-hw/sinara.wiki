@@ -1,8 +1,8 @@
 # Metlino uTCA MCH
 
-Metlino is a uTCA MCH (rack master) optimised for use in Sinara. It can be operated as either an ARTIQ master or slave, connected to the master via DRTIO. 
+Metlino is a microTCA carrier hub (MCH) optimized for use with Sinara hardware. It serves as the rack master, controlling uTCA periherals, such as the [Sayma AWG](Sayma), in real time by sending Artiq DRTIO commands over the rack backplane. It can also control additional Artiq peripherals via the SFP and VHDCI connectors on its front panel.
 
-To do: comment on how this fits in with the RTMs, and what happens with all the clocks. Diagram?
+Metlino can be as either the ARTIQ master, or as an ARTIQ DRTIO slave connected to the master via DRTIO. In master mode, it receives commands from the host PC via ethernet, in slave mode, it receives commands from the Artiq master via SFP.
 
 Metlino provides 64 LVDS IOs, accessible through 2 VHDCI connectors, as well as ? FMCs. The VHDCIs are compatible with the [VHDCI carrier](VHDCICarrier) and [Eurocard extension modules](EEMs).
 
@@ -11,6 +11,8 @@ The design files are located in [ARTIQ_EE/PCB_Metlino](https://github.com/m-labs
 ## Specification
 * FPGA is Kintex UltraScale KU040 speed grade -1 (p/n XCKU040-1FFVA1156C) -- motivation for this FPGA choice is [here](https://github.com/m-labs/sinara/wiki/artiq_hardware#recommendation)
 * Connectors
+  - ? SPFs
+  - 2 VHDCIs providing low-latency digital outputs, and control of [EEMs](EEM)
 * RAM
 * Etc
 
@@ -31,3 +33,6 @@ The standard MicroTCA backplane has a many-to-one topology with a MicroTCA Carri
 
 The repository contains design files [ARTIQ_ALTIUM/PCB_MCH_mordovia](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_MCH_mordovia) and [schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_MCH_mordovia/MCH_mordovia.PDF) for Mordovia.
 
+## Clocking
+
+In master mode, Metlino receives its clock via a SMA on its front panel. In slave mode, Metlino is also capable of recovering a clock from the DRTIO communication link. This recovered clock is filtered using an Si? chip.
