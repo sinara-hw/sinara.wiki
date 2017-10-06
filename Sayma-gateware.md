@@ -1,7 +1,4 @@
-Sayma gateware/runtime specification
-------------------------------------
-
-#### Overview
+**Some of this is obsolete/incorrect. In due course, it will be merged with the Artiq Documentation.**
 
 Specification and design concept for a high data rate, multi-tone,
 interpolating, scalable, smart, high-speed arbitrary waveform generator.
@@ -288,101 +285,6 @@ ARTIQ Python programs demonstrating the following will be provided.
 
 7.  Demonstrate external and internal clocking.
 
-Kasli boxes
-===========
-
-The Kasli boxes receive DRTIO commands (and optionally time) over a SFP
-and fiber connected to a master card, and generate and receive TTL
-pulses and digitally control devices such as SPI integrated circuits.
-They have TBD SMA connectors and TBD RJ45 connectors that can be
-connected to e.g. SPI devices. They contain their own power supply.
-
-The Kasli boxes also have a dedicated clock input SMA connector, that
-can override the clock recovered from the SFP.
-
-For convenience, the boxes also contain one AD5370 SPI DAC with its 40
-channels connected to a D-sub connector (e.g. DD-50).
-
-The FPGA used in Kasli boxes is XC6SLX45T or XC7A100T.
-
-Sayma/Metlino FPGA choice
-=========================
-
-There are several constraints and interfaces that need to be satisfied
-by the FPGAs used for Metlino and Sayma.
-
-#### Manufacturer and Experience
-
-M-Labs has accumulated significant experience with Xilinx programmable
-logic devices over the last decades. They generally are among the most
-advanced devices available closely tracking the latest technology node
-in semiconductor development.
-
-#### Compatibility
-
-ARTIQ has focused on Xilinx Spartan 6 and Kintex 7 families so far. A
-move to a new family would require targeting new logic interfaces like
-transcievers or IOSERDES and new development boards.
-
-#### Consolidation
-
-It is advantageous to reuse chips from the same device family or even
-the same chip in as many components of the ARTIQ hardware ecosystem as
-possible. Same dies in the different packages require no bitstream
-changes and no additional bitstream build/testing and maintenance
-overhead. Different speed grades of the same die and package do not
-require board changes. Using footprints where different sizes are
-available in compatible pin-outs would enable swapping chips without
-altering boards in response to growing needs for logic and other
-resources.
-
-Resources available
--------------------
-
-The following table collates the most relevant resources of previous,
-present, and potential future FPGA devices that could be targeted in
-Sayma and Metlino. The amount of standard IOs are not expected to be a
-limiting resource. Nor do we anticipate the need for other hard-silicon
-resources like PCIe, memory controller, or CPU blocks.
-
-  device       | LUT    | BRAM    | DSP    | transciever
-  ------------ | ------ | ------- | ------ | ------------------
-  xc6s45t      | 27k    | 2Mb     | 58     | 4 GTP (3.2GHz)
-  xc7a100t-2   | 63k    | 4.9Mb   | 240    | 8 GTP (6.6GHz)
-  xc7z010      | 18k    | 0.2Mb   | 80     | -
-  xc7k325t-2   | 200k   | 16Mb    | 0.8k   | 16 GTX (10.3GHz)
-  xc7k410t     | 250k   | 29Mb    | 1.5k   | 16 GTX
-  xcku040      | 242k   | 21Mb    | 1.9k   | 20 GTH (12.5GHz)
-  xcku060      | 330k   | 38Mb    | 2.8k   | 32 GTH
-  xcku095      | 550k   | 60Mb    | 0.8k   | 32 GTH, 32 GTY
-
-Resource requirements
----------------------
-
-### Front panel real estate
-
-#### Sayma
-
-A mid-size AMC is the standard board size for MicroTCA crates. Full-size
-AMC crates do not appear to be commonly available. RF connectors at the
-front panel need a sufficient spacing to be accessible for mounting. The
-4 HP spacing of mid-size AMC is barely sufficient spacing to allow for
-mounting SMA connectors with proper application of torque and without
-damaging the equipment. Other connectors that do not require screws
-would be easier to mount.
-
-Assuming the standard front panel layout of mounting mechanisms and
-LEDs, there seems to be just about enough space for eight SMA connectors
-on the front panel of a double-width AMC. Potentially nine, if a
-separate clock input is required.
-
-The usability would be severely limited if significantly more connectors
-are added to the Sayma front panel.
-
-#### Metlino
-
-There is space for four SFP cages, LEDs, and clock inputs on a single
-width MCH.
 
 ### Sayma SAWG data rate constraints
 
@@ -436,21 +338,6 @@ from `$f_\mathrm{DATA}$` needs to satisfy:
 -   `$f_\mathrm{DAC} = q f_\mathrm{DATA}$` with `$q \in \{1, 2, 4, 8\}$`:
     Available interpolation options
 
-### FPGA logic resources
-
-#### Transcievers
-
--   Sayma DRTIO: one GTX/GTH upstream, rest downstream.
-
--   Metlino DRTIO: 12 or 6 GTX/GTH downstream to supplie 12 or 6 AMC
-    cards in a rack. One GTX/GTH upstream. At least one downstream: 14
-    or 8 transcievers total.
-
--   Sayma DAC, currently AD9154: 8 JESD204B lanes, 8 GTX/GTH TX halves,
-    10 GHz line rate: speed grade -2 xc7k, any on xcku
-
--   Sayma ADC: 4 GTX/GTH RX halves
-
 #### Logic and RAM
 
 -   ARTIQ device CPU(s) and miscellaneous logic resources provide a good
@@ -487,74 +374,9 @@ the Sayma SAWG channels:
 -   Sayma advanced draft SAWG on kcu105: 4 channel 4x parallelism,
     200MHz: 33k LUT
 
-Prototyping options
--------------------
-
-For development and differential debugging with hardware prototypes it
-is highly desirable to have access to a development/evaluation board
-that uses similar components as Sayma and Metlino. The following devices
-are the prominent choices:
-
-#### KC705
-
-Containing a xc7k325t it is the primary ARTIQ prototyping platform.
-Almost all of the relevant hardware is supported or will be in the near
-future. In order to support the Metlino Ethernet uplink the following
-would need to be developed:
-
--   A transciever-based Ethernet PHY to support communication of the
-    core device with the PC (SFP module).
-
-This is of medium complexity and cost.
-
-#### AFCK
-
-Similar to the KC705, the board support package (BSP) would
-*additionally* require support for:
-
--   (minor) JTAG mux
-
--   (minor) rack management/IPMI
-
-Both appear to be of minor complexity and cost.
-
-#### KCU105
-
-The KCU105 is built around a xcku040 Kintex Ultrascale. Supporting the
-FPGA and the relevant components of the board would necessitate
-developing support for:
-
--   DDR4 memory and controller
-
--   GTH transcievers for DRTIO
-
--   Copper ethernet PHY (SGMII) or transciever based using GTH+SFP
-
--   (minor) IOSERDES (for high-resolution TTL channels)
-
--   (minor) multiple flash layout/JTAG
-
-The first three items are of medium complexity and cost.
-
-Recommendation
---------------
-
-#### FPGA choice
-
-Judging from the resource requirements and constraints listed above, the
-available FPGAs can be classified by their applicability to Metlino,
-Sayma, and Kasli as follows:
-
-  Device\FPGA          | xc6s45t        | xc7a100t       | xc7k325t       | xcku040    
-  -------------------- | -------------- | -------------- | -------------- | ----------
-  Sayma 4 ADC, 4 DAC   | insufficient   | insufficient   | good           | overkill   
-  Sayma 8 ADC, 8 DAC   | insufficient   | insufficient   | insufficient   | good       
-  Metlino 12 AMC       | insufficient   | insufficient   | good           | good       
-  Metlino 6 AMC        | insufficient   | insufficient   | good           | overkill   
-  Kasli                | good           | good           | overkill       | overkill   
-
 #### Data and sample rates
 
+** Somewhere in the Sayma docs, we should have a page about clock distribution, giving users an overview of the different constrains that exist for clocking. This section should be merged into that and/or the SAWG docs.**
 The following choices for data rates and lanes appear to be interesting
 (BW: bandwidth; SSB: single sideband; DSB: dual sideband; “size”:
 resource usage in units of 13k LUTs per channel):
