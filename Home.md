@@ -1,5 +1,18 @@
 Sinara is an open-source hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software. It is licensed under CERN OHL v1.2.
 
+Control electronics used in many trapped-ion and other quantum physics experiments suffers from a number of problems. In general, an ad-hoc solution is hastily put together in-house without enough consideration
+about good design, reproducibility, testing and documentation. This makes those systems unreliable, fragile, and difficult to use and maintain. It also duplicates work in different laboratories. In
+addition, the performance and features of the existing systems (e.g. regarding pulse shaping abilities) is becoming insufficient for some experiments.
+
+To alleviate those problems, Sinara aims to be:
+
+- high-quality
+- simple to use and "turn-key"
+- reproducible and open
+- flexible and modular
+- well tested
+- well supported by the ARTIQ control software
+
 Sinara is currently developed by a [collaboration](team) including M-Labs, Warsaw University of Technology (WUT), US Army Research Laboratory (ARL), the University of Oxford, the University of Maryland and NIST. The majority of the hardware was designed by WUT. The work was funded by ARL, Duke University, the University of Oxford, and the University of Freiburg.
 
 _Currently, much of this hardware is at the prototyping stage._ Information about the status of the various hardware projects making up Sinara can be found [here](Status). Advice about purchasing Sinara hardware can be found [here](Purchasing).
@@ -17,6 +30,8 @@ EEMs provide a lower cost, simpler platform than uTCA for hardware that requires
 Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable. More details about the extension module standard can be found [here](EEM).
 
 uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCICarrier), or indirectly, using a [Kasli](Kasli) DRTIO slave.
+
+![Example 1: Metlino as Artiq master](images/overview.png)
 
 To do: add diagrams showing example hardware configurations to give prospective users an idea of how it all works.  e.g:
 
