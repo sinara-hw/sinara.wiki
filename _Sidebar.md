@@ -1,7 +1,5 @@
 [Home](Home)  
 
-[ARTIQ Hardware Overview](artiq_hardware)
-
 [Project status](Status)  
 [Purchasing hardware](Purchasing)  
 [Team](Team)  
