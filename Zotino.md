@@ -2,14 +2,9 @@ Zotino is a  32 channel, 16-bit DAC EEM with an update rate of 1MSPS, which can 
 
 Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC) ([direct link to schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_DAC/3U_DAC.PDF)). Artiq docs/drivers link will be added once they are written!
 
-![bare PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg)
-![screened PCB](https://user-images.githubusercontent.com/4325054/27971566-744a3ea4-6353-11e7-92e9-8da6a648442a.jpg)
+![Zotino DAC PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg)
 
-To do: make these images a sensible size (put them next to each other, rather than one on top of the other). Add a caption. Make a bit smaller?
-
-## Ovewview
-
-WIP, add details once measurements are complete. 
+## Overview
 
 - **Current hardware revision**: Rev 1.1 (first prototype)
 - **Cost**: €500 (estimate)
