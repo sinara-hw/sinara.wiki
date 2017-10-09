@@ -11,7 +11,7 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 - **Current hardware revision**: v1.1 (first prototype), v2.0 forthcoming
 - **Cost**: €500 (estimate)
 - **Width**: 4HP
-- **Channel-count**: 8
+- **Channel count**: 8
 - **Resolution**: 16-bit
 - **Sample-rate**: up to 1.5MSMs (per channel in *basic* mode, or simultaneously on all channels in *fast* mode)
 - **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
