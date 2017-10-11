@@ -8,6 +8,9 @@ EEM peripherals are supplied with power and a digital interface (ARTIQ DRTIO) fr
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064648/48c72d9c-be5c-11e6-8f8c-6f8e0ff250f1.png)
 ![obraz](https://cloud.githubusercontent.com/assets/4325054/21064680/738a649a-be5c-11e6-8420-a9e5e48165e5.png)
 
+![EEM-DIO-crate](images/EEM_crate_DIO.jpg)
+![EEM-DIO-crate](images/EEM_crate_DIO_angle.jpg)
+
 # EEM Mechanical
 
 EEM peripheral PCBs are  

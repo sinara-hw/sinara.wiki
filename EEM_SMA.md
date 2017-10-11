@@ -9,5 +9,5 @@ Features:
 - panel width: 4HP
 
 Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_SMA).
-![](https://github.com/m-labs/sinara/blob/master/Drawings/DIO%20SMA.jpg)
-![](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20SMA.PNG)
+
+![EEM_DIO_SMA](images/EEM_DIO_SMA.jpg)

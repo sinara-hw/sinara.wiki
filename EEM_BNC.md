@@ -11,4 +11,4 @@ Features:
 
 Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_BNC).
 
-![](https://github.com/m-labs/sinara/blob/master/Drawings/BNC%20DIO.jpg)
+![EEM_DIO_BNC](images/EEM_DIO_BNC.jpg)

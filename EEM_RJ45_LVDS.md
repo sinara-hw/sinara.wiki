@@ -20,4 +20,4 @@ RJ45 pins:
 
 Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_RJ45).
 
-![obraz](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20RJ45.jpg)
+![EEM_DIO_RJ45](images/EEM_DIO_RJ45.jpg)
