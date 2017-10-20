@@ -30,7 +30,7 @@ Novo can be operated either in *basic* mode as a standard SPI EEM using a single
 
 In *basic* mode, the channels must be read out sequentially, in increasing order. The maximum SPI clock is limited by the round-trip delay in the cabling used to connect Novo to the master. With a 20 MHz SPI read clock (25ns round trip plus setup), we get one sample one each channel per 6.9us (30ns tCONVH + 450ns tCONV + 8 channels * 16 bits * 50ns).
 
-*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPs via a source-synchronous interface. This is used in the Kasli-Novo-Urukul "[NU](NovoUrukulServo)" laser intensity servo.
+*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPs via a source-synchronous interface. This is used in the Kasli-Novo-Urukul "[NU](https://github.com/m-labs/nu-servo)" laser intensity servo.
 
 EEM connector usage:
 
