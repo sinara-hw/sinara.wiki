@@ -14,7 +14,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
 ## Specification
 
-- Power consumption: 
+- Power consumption:
 - Min air flow: 50cm/s
 
 ### OptIclock requirements
@@ -125,12 +125,12 @@ IDC | (a) AD9912 | (a) AD9910 | (b) AD9910 | (b') AD9910
 --- | ---------- | ---------- | ---------- | -----------
 A0  | CLK | CLK | CLK | CLK
 A1  | MOSI | MOSI | MOSI0 | MOSI
-A2  | MISO | MISO | MOSI1 | NU_CS
+A2  | MISO | MISO | MOSI1 | NU_CLK
 A3  | CS0 | CS0 | MOSI2 | CS0
 A4  | CS1 | CS1 | MOSI3 | CS1
-A5  | CS2 | CS2 | CS | CS2
+A5  | CS2 | CS2 | CS | NU_CS
 A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE | IO_UPDATE
-A7  | DDS_RESET | SYNC_OUT | SYNC_OUT | NU_CLK
+A7  | DDS_RESET | SYNC_OUT | SYNC_OUT | SYNC_OUT
 B0  | | (SYNC_CLK) | SR_CLK | NU_MOSI0
 B1  | | (SYNC_IN) | SR_MOSI | NU_MOSI1
 B2  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | SR_CS0 | NU_MOSI2
