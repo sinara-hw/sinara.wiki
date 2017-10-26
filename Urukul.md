@@ -121,24 +121,24 @@ Also for the (a) method we have to distinguish the AD9912 which can only be
 synchronized using its master reset (DDS_RESET) and the AD9910 which is
 synchronized using SYNC_IN pulses.
 
-IDC | (a) AD9912 | (a) AD9910 | (b) AD9910 | (b') AD9910
---- | ---------- | ---------- | ---------- | -----------
-A0  | CLK | CLK | CLK | CLK
-A1  | MOSI | MOSI | MOSI0 | MOSI
-A2  | MISO | MISO | MOSI1 | NU_CLK
-A3  | CS0 | CS0 | MOSI2 | CS0
-A4  | CS1 | CS1 | MOSI3 | CS1
-A5  | CS2 | CS2 | CS | NU_CS
-A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE | IO_UPDATE
-A7  | DDS_RESET | SYNC_OUT | SYNC_OUT | SYNC_OUT
-B0  | | (SYNC_CLK) | SR_CLK | NU_MOSI0
-B1  | | (SYNC_IN) | SR_MOSI | NU_MOSI1
-B2  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | SR_CS0 | NU_MOSI2
-B3  | | | SR_CS1 | NU_MOSI3
-B4  | SW0 | SW0 | SW0 | SW0
-B5  | SW1 | SW1 | SW1 | SW1
-B6  | SW2 | SW2 | SW2 | SW2
-B7  | SW3 | SW3 | SW3 | SW3
+IDC | (a) AD9912 | (a) AD9910 | (b) AD9910
+--- | ---------- | ---------- | -----------
+A0  | CLK | CLK | CLK
+A1  | MOSI | MOSI | MOSI
+A2  | MISO | MISO | NU_CLK
+A3  | CS0 | CS0 | CS0
+A4  | CS1 | CS1 | CS1
+A5  | CS2 | CS2 | NU_CS
+A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE
+A7  | DDS_RESET | SYNC_OUT | SYNC_OUT
+B0  | | (SYNC_CLK) | NU_MOSI0
+B1  | | (SYNC_IN) | NU_MOSI1
+B2  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | NU_MOSI2
+B3  | | | NU_MOSI3
+B4  | SW0 | SW0 | SW0
+B5  | SW1 | SW1 | SW1
+B6  | SW2 | SW2 | SW2
+B7  | SW3 | SW3 | SW3
 
 Signals in parenthesis should be scrapped after the first prototype round if
 they are not needed.
@@ -157,9 +157,9 @@ AD9912) and IO_UPDATE.
 CS decoder assignment (this assumes that chips are not bothered by glitches on the CS line):
 
 0. None (also activated by CS0-2 pull downs/defined state of the LVDS lines)
-1. SR0 (4x RF switch SW0-3 XOR, 4x3 DDS0-3:PROFILE[2:0]): 16 bit
-2. SR1 (4x front panel LEDs, 1x clock sel, 1x RESET, 1xIO_RESET, 4x EXT_PWR_DOWN, 4x DRCTL, 4x DRHOLD, 4x OSK): 24 bit
-3. ATT0-3 daisy chain
+1. SR 16 bits (write: 4x RF switch SW0-3 XOR with B4-B7, 4x red LED OR with error, 3 PROFILE[2:0], ATT_LE, CLK_SEL, SYNC_SEL, RST, IO_RST; read: 4x RF_SW, 4x SMP_ERR, 4x PLL_LOCK, 4x IFC_MODE)
+2. ATT0-3 (4x8=32 bit daisy chain)
+3. DDS0-3 in parallel
 4. DDS0
 5. DDS1
 6. DDS2
@@ -169,23 +169,32 @@ CS decoder assignment (this assumes that chips are not bothered by glitches on t
 
 * SYNC_CLK0 from DDS0 (on a clock-capable Kasli pin)
 * SYNC_IN from DDS0
+* Return for IO_UPDATE RTT measurement
+* SW[3:0]
 
 ### (b) NU-Servo (Wide DDS IO bandwidth)
 
 Requires 2 IDCs and custom gateware, such as the proposed servo (see below). Allows all DDSs to be programmed simultaneously via a quad SPI bus for maximum update rate, and provides high timing resolution control of the RF switches.
 
-#### EEMA
+#### Normal SPI bus
+
+Single width SPI bus with decoded CS1,CS0 to control the shift register.
+No MISO. No register readback no DRG monitoring, no PLL monitoring.
+
+CS encoding:
+
+0. None
+1. SR 16 (switches, leds, status etc)
+2. ATT
+3. DDS3:0 all parallel for configuration, overriding the quad SPI interface
+   the quad SPI interface needs to be silent, NU_CS deasserted
+
+#### Quad SPI bus
 
 Quad SPI bus providing control of all 4 DDSs.
-
 The four DDS SDI are connected to the four MOSI lines.
-
-No MISO. No register readback no DRG monitoring, no PLL monitoring (only
-through the CPLD). <!-- All DDS SDO connected to MISO. Let's hope the AD9910 behaves as shown in [http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=51](Figure 56) and is high-Z when not reading. Alternatively let's hope it is high-Z when the configured for 2-wire mode (bidirectional SDIO) and not reading. The datasheet indicates that it is. -->
-
-#### EEMB
-
-SPI bus provides daisy-chained control of the attenuators, and individual LVDS lines controlling the RF switches. Would be nice to have a simple "prefix" scheme for the SPI commands, i.e. the first 2 bits to select which shift register (SR0, SR1, ATT, see (a) case) to address.
+Single CS.
+No MISO.
 
 
 # [Novo](Novo) to [Urukul](Urukul) servo
