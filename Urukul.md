@@ -121,24 +121,24 @@ Also for the (a) method we have to distinguish the AD9912 which can only be
 synchronized using its master reset (DDS_RESET) and the AD9910 which is
 synchronized using SYNC_IN pulses.
 
-IDC | (a) AD9912 | (a) AD9910 | (b) AD9910
---- | ---------- | ---------- | ----------
-A0  | CLK | CLK | CLK
-A1  | MOSI | MOSI | MOSI0
-A2  | MISO | MISO | MOSI1
-A3  | CS0 | CS0 | MOSI2
-A4  | CS1 | CS1 | MOSI3
-A5  | CS2 | CS2 | CS
-A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE
-A7  | DDS_RESET | SYNC_OUT | SYNC_OUT
-B0  | | (SYNC_CLK) | SR_CLK
-B1  | | (SYNC_IN) | SR_MOSI
-B2  | | | SR_MISO
-B3  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | SR_CS
-B4  | SW0 | SW0 | SW0
-B5  | SW1 | SW1 | SW1
-B6  | SW2 | SW2 | SW2
-B7  | SW3 | SW3 | SW3
+IDC | (a) AD9912 | (a) AD9910 | (b) AD9910 | (b') AD9910
+--- | ---------- | ---------- | ---------- | -----------
+A0  | CLK | CLK | CLK | CLK
+A1  | MOSI | MOSI | MOSI0 | MOSI
+A2  | MISO | MISO | MOSI1 | NU_CS
+A3  | CS0 | CS0 | MOSI2 | CS0
+A4  | CS1 | CS1 | MOSI3 | CS1
+A5  | CS2 | CS2 | CS | CS2
+A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE | IO_UPDATE
+A7  | DDS_RESET | SYNC_OUT | SYNC_OUT | NU_CLK
+B0  | | (SYNC_CLK) | SR_CLK | NU_MOSI0
+B1  | | (SYNC_IN) | SR_MOSI | NU_MOSI1
+B2  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | SR_CS0 | NU_MOSI2
+B3  | | | SR_CS1 | NU_MOSI3
+B4  | SW0 | SW0 | SW0 | SW0
+B5  | SW1 | SW1 | SW1 | SW1
+B6  | SW2 | SW2 | SW2 | SW2
+B7  | SW3 | SW3 | SW3 | SW3
 
 Signals in parenthesis should be scrapped after the first prototype round if
 they are not needed.
