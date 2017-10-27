@@ -111,7 +111,7 @@ for the AD9910 implement the multichip clock synchronization scheme from [AD9910
 ## RF switches
 
 * One LVDS line on EEMB per RF switch with **defined state** when no EEMB is plugged in
-* XORs the SW0-3 with the corresponding shift register outputs to control the RF switches
+* ORs the SW0-3 with the corresponding shift register outputs to control the RF switches
 
 ## EEM connector usage
 
@@ -157,13 +157,15 @@ AD9912) and IO_UPDATE.
 CS decoder assignment (this assumes that chips are not bothered by glitches on the CS line):
 
 0. None (also activated by CS0-2 pull downs/defined state of the LVDS lines)
-1. SR 16 bits (write: 4x RF switch SW0-3 XOR with B4-B7, 4x red LED OR with error, 3 PROFILE[2:0], ATT_LE, CLK_SEL, SYNC_SEL, RST, IO_RST; read: 4x RF_SW, 4x SMP_ERR, 4x PLL_LOCK, 4x IFC_MODE)
+1. SR 24 bits (write: 4x RF switch SW0-3 OR with B4-B7, 4x red LED OR with error, 3 PROFILE[2:0], ATT_LE, IO_UPDATE, 4x MASK_NU, CLK_SEL, SYNC_SEL, RST, IO_RST; read: 4x RF_SW, 4x SMP_ERR, 4x PLL_LOCK, 4x IFC_MODE)
 2. ATT0-3 (4x8=32 bit daisy chain)
 3. DDS0-3 in parallel
 4. DDS0
 5. DDS1
 6. DDS2
 7. DDS3
+
+IO_UPDATE is driven by the EEM pin if the MASK_NU bit is cleared. Driven from SR.IO_UPDATE.
 
 #### EEMB
 
@@ -187,14 +189,16 @@ CS encoding:
 1. SR 16 (switches, leds, status etc)
 2. ATT
 3. DDS3:0 all parallel for configuration, overriding the quad SPI interface
-   the quad SPI interface needs to be silent, NU_CS deasserted
+   if the MASK_NU bit is set
 
 #### Quad SPI bus
 
 Quad SPI bus providing control of all 4 DDSs.
 The four DDS SDI are connected to the four MOSI lines.
-Single CS.
-No MISO.
+Single CS. No MISO.
+A DDS is only selected by the Quad SPI interface if the corresponding bit in
+MASK_NU is cleared.
+IO_UPDATE is driven by the EEM pin if the MASK_NU bit is cleared. Driven from SR.IO_UPDATE.
 
 
 # [Novo](Novo) to [Urukul](Urukul) servo
