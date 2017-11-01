@@ -9,7 +9,7 @@
 | PCB_3U_DAC (Zotino) | 3U extension module for Kasli/VHDCI breakout - 40 channel +/- 12V DAC | testing [#227](https://github.com/m-labs/sinara/issues/227) | Nov  2017 | tests |
 | PCB_3U_RJ45 |3U extension module for Kasli/VHDCI breakout - 4x RJ45 connectors each with 4 LVDS bidir ports |  tested, shipping [#187](https://github.com/m-labs/sinara/issues/187) | Dec  2017 | rev 1.2 documentation |
 | PCB_3U_SMA | 3U extension module for Kasli/VHDCI breakout with 8 SMA and LVTTL@50Ohm | proto delivered | Dec 2017 | rev 1.2 documentation |
-| PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | 100% tested [#187](https://github.com/m-labs/sinara/issues/187) | Dec  2017 | rev 1.2 documentation |
+| PCB_3U_VHDCI_ breakout | base module for Kasli extensions. Connects to Metlino via VHDCI | tested, shipping [#187](https://github.com/m-labs/sinara/issues/187) | Dec  2017 | rev 1.2 documentation |
 | PCB_3U_ADC (Novo) |  3U extension module for Kasli/VHDCI breakout with multichannel ADC | testing [#226](https://github.com/m-labs/sinara/issues/226) | Jan  2018 | rev2 design |
 | PCB_3U_DDS (Urukul) | 3U extension module for Kasli/VHDCI breakout with multiple 1 GS/s DDS |   production | August 2017  | PCB review |
 | PCB_I2C_ switch |3U extension module for Kasli/VHDCI breakout with I2C switch | not funded |  | review |
