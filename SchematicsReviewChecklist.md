@@ -44,6 +44,7 @@
 - [ ] Check if components are aligned to make the schematics look clear.
 - [ ] Check consistency of naming and numbering of schematic pages.
 - [ ] Check for testability: can all signals be tested on a production test system (e.g., without needing probes, calibration etc.).
+- [ ] Check if all pages have a hardware version number, and license information on them somewhere prominent.
 - [ ] Check if version or revision of a PCB can be accessed via gateware.
 - [ ] Check gigabit lines Rx/Tx directions between transceiver and connector. Some standards like PCIe connectors define it in different way than i.e. SFP or MTCA.
 - [ ] Check direction of other digital lines between CPU/FPGA and peripherials like RGMII. Note that some standards use unique naming convention, i.e. in REthernet PHY TX means input and RX means output while in MAC chip is opposite.
