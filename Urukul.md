@@ -123,29 +123,29 @@ synchronized using SYNC_IN pulses.
 
 IDC | (a) AD9912 | (a) AD9910 | (b) AD9910
 --- | ---------- | ---------- | -----------
-A0  | CLK | CLK | CLK
-A1  | MOSI | MOSI | MOSI
-A2  | MISO | MISO | NU_CLK
-A3  | CS0 | CS0 | CS0
-A4  | CS1 | CS1 | CS1
-A5  | CS2 | CS2 | NU_CS
-A6  | IO_UPDATE | IO_UPDATE | IO_UPDATE
-A7  | DDS_RESET | SYNC_OUT | SYNC_OUT
-B0  | | (SYNC_CLK) | NU_MOSI0
-B1  | | (SYNC_IN) | NU_MOSI1
-B2  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | NU_MOSI2
-B3  | | | NU_MOSI3
-B4  | SW0 | SW0 | SW0
-B5  | SW1 | SW1 | SW1
-B6  | SW2 | SW2 | SW2
-B7  | SW3 | SW3 | SW3
+EEM0:0  | CLK | CLK | CLK
+EEM0:1  | MOSI | MOSI | MOSI
+EEM0:2  | MISO | MISO | NU_CLK
+EEM0:3  | CS0 | CS0 | CS0
+EEM0:4  | CS1 | CS1 | CS1
+EEM0:5  | CS2 | CS2 | NU_CS
+EEM0:6  | IO_UPDATE | IO_UPDATE | IO_UPDATE
+EEM0:7  | DDS_RESET | SYNC_OUT | SYNC_OUT
+EEM1:0  | | (SYNC_CLK) | NU_MOSI0
+EEM1:1  | | (SYNC_IN) | NU_MOSI1
+EEM1:2  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | NU_MOSI2
+EEM1:3  | | | NU_MOSI3
+EEM1:4  | SW0 | SW0 | SW0
+EEM1:5  | SW1 | SW1 | SW1
+EEM1:6  | SW2 | SW2 | SW2
+EEM1:7  | SW3 | SW3 | SW3
 
 Signals in parenthesis should be scrapped after the first prototype round if
 they are not needed.
 
 ### (a) Default operation
 
-Operates from 1 or 2 EEM connectors (IDC) using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single EEM operation, or from dedicated LVDS lines on the second (optional) EEM for best timing resolution. The second EEM
+Operates from 1 or 2 EEM connectors using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single EEM operation, or from dedicated LVDS lines on the second (optional) EEM for best timing resolution. The second EEM
 
 #### EEMA
 
