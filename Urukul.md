@@ -107,11 +107,11 @@ There may be two non-deterministic features (a) the absolute phase and (b) the a
 
 For the AD9912 we will implement [this](https://ez.analog.com/docs/DOC-14472) mechanism to reset the internal SYNC_CLK dividers w.r.t. RTIO. The RESET should be gated by SW0-3 and thus be per DDS.
 
-for the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched fan-out, e.g. CDCLVC1106, from "EEMA:SYNC_OUT or DDS0:SYNC_OUT0" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN and EEMB:SYNC_IN. Provide test-points or shift register monitoring for SYNC_SMP_ERR. [#213](https://github.com/m-labs/sinara/issues/213)
+for the AD9910 implement the multichip clock synchronization scheme from [AD9910 Figure 53](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47): delay-matched fan-out, e.g. CDCLVC1106, from "EEM0:SYNC_OUT or DDS0:SYNC_OUT0" (solder bridge selectable) to DDS0:SYNC_IN-DDS3:SYNC_IN and EEM1:SYNC_IN (which goes back to the FPGA). Provide test-points or shift register monitoring for SYNC_SMP_ERR. [#213](https://github.com/m-labs/sinara/issues/213)
 
 ## RF switches
 
-* One LVDS line on EEMB per RF switch with **defined state** when no EEMB is plugged in
+* One LVDS line on EEM1 per RF switch with **defined state** when no EEM1 is plugged in
 * ORs the SW0-3 with the corresponding shift register outputs to control the RF switches
 
 ## EEM connector usage
@@ -126,15 +126,16 @@ IDC | (a) AD9912 | (a) AD9910 | (b) AD9910
 --- | ---------- | ---------- | -----------
 EEM0:0  | CLK | CLK | CLK
 EEM0:1  | MOSI | MOSI | MOSI
-EEM0:2  | MISO | MISO | NU_CLK
+EEM0:2  | MISO (to FPGA) | MISO (to FPGA) | NU_CLK (from FPGA)
 EEM0:3  | CS0 | CS0 | CS0
 EEM0:4  | CS1 | CS1 | CS1
 EEM0:5  | CS2 | CS2 | NU_CS
 EEM0:6  | IO_UPDATE | IO_UPDATE | IO_UPDATE
-EEM0:7  | DDS_RESET | SYNC_OUT | SYNC_OUT
-EEM1:0  | | (SYNC_CLK) | NU_MOSI0
-EEM1:1  | | (SYNC_IN) | NU_MOSI1
-EEM1:2  | (IO_UPDATE_RET) | (IO_UPDATE_RET) | NU_MOSI2
+EEM0:7  | DDS_RESET (from FPGA) | SYNC_OUT (from FPGA) | SYNC_OUT (from FPGA)
+EEM1:0  | | (SYNC_CLK) (to FPGA) | NU_MOSI0 (from FPGA)
+EEM1:1  | | (SYNC_IN) (to FPGA) | NU_MOSI1 (from FPGA)
+EEM1:2  | (IO_UPDATE_RET) (to FPGA) | (IO_UPDATE_RET) (to FPGA) | NU_MOSI2
+(from FPGA)
 EEM1:3  | | | NU_MOSI3
 EEM1:4  | SW0 | SW0 | SW0
 EEM1:5  | SW1 | SW1 | SW1
@@ -148,11 +149,11 @@ they are not needed.
 
 Operates from 1 or 2 EEM connectors using standard Kasli gateware, with all DDSs sharing a single SPI bus. The RF switches may be controlled either from this bus for single EEM operation, or from dedicated LVDS lines on the second (optional) EEM for best timing resolution. The second EEM
 
-#### EEMA
+#### EEM0
 
 Single SPI bus providing control of all 4 DDSs, attenuators (daisy chained) and RF switches (shift registers).
 
-Also lines for synchronization (SYNC_OUT to DDS0-3 for AD9910, DDS_RESET for
+Also lines for synchronization (SYNC_OUT from FPGA to DDS0-3 for AD9910, DDS_RESET for
 AD9912) and IO_UPDATE.
 
 CS decoder assignment (this assumes that chips are not bothered by glitches on the CS line):
@@ -168,7 +169,7 @@ CS decoder assignment (this assumes that chips are not bothered by glitches on t
 
 IO_UPDATE is driven by the EEM pin if the MASK_NU bit is cleared. Driven from SR.IO_UPDATE.
 
-#### EEMB
+#### EEM1
 
 * SYNC_CLK0 from DDS0 (on a clock-capable Kasli pin)
 * SYNC_IN from DDS0
