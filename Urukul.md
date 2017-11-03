@@ -19,6 +19,7 @@ Urukul is a low-cost 4 channel DDS-based frequency synthesiser.
 
 ### OptIclock requirements
 
+* Selected chip: AD9912
 * Frequency:
   * Lowest output frequency: 1 MHz (goal, notify/discuss when not achieved)
   * Highest output frequency (first Nyquist zone): 200 MHz
