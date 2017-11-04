@@ -12,7 +12,7 @@ Micro TCA chassis with 3 Sayma AMC modules inserted
 
 Micro TCA chassis with 4 RTM modules inserted. One of them na 4 Allaki mezzanines installed.
 
-![Micro TCA chassis with 4 RTM modules inserted. One of them na 4 Allaki mezzanines installed.](https://github.com/m-labs/sinara/blob/master/Drawings/MTCA_Back.jpg)
+![Micro TCA chassis with 4 RTM modules inserted. One of them has 4 Allaki mezzanines installed.](https://github.com/m-labs/sinara/blob/master/Drawings/MTCA_Back.jpg)
 
 
 # uTCA in Sinara
