@@ -21,6 +21,9 @@ Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIU
 
 ## Measurements and simulations
 
+Temperature stability:
+To do, but include self-heating. Worst-case OpAmp self-heating is about 25C. At 0.2ppm/C, this is 4ppm, which is fine!
+
 **WIP -- will complete when measurements are made! **
 - noise data...
 - Add image of transfer function from schematics
