@@ -1,5 +1,5 @@
 [Home](Home)  
-
+[Case Studies](CaseStudies): Sinara in Action
 [Project status](Status)  
 [Purchasing hardware](Purchasing)  
 [Team](Team)  
