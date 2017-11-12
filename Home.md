@@ -13,6 +13,8 @@ To alleviate those problems, Sinara aims to be:
 - well tested
 - well supported by the ARTIQ control software
 
+To see how Sinara can be used in your labs, take a look at our [case studies](CaseStudies) showing Sinara in Action.
+
 Sinara is currently developed by a [collaboration](team) including M-Labs, Warsaw University of Technology (WUT), US Army Research Laboratory (ARL), the University of Oxford, the University of Maryland and NIST. The majority of the hardware was designed by WUT. The work was funded by ARL, Duke University, the University of Oxford, and the University of Freiburg.
 
 _Currently, much of this hardware is at the prototyping stage._ Information about the status of the various hardware projects making up Sinara can be found [here](Status). Advice about purchasing Sinara hardware can be found [here](Purchasing).
