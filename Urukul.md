@@ -9,34 +9,34 @@ output amplitude control.
 ## Specification
 
 ### DDS
-* Two variants of Urukul are availabel with different DDS chips:
+* Two variants of Urukul are available with different DDS chips:
   [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
   and
   [AD9910](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf)
 * Output frequency (-3 dB): 1 - 460 MHz (TBC)
-* Frequency resolution: ~4 µHz (48 bit, AD9912), ~0.25 Hz (32 bit, AD9910, but seel also [#210](https://github.com/m-labs/sinara/issues/210) for an extension of the frequency resolution using the DRG)
+* Frequency resolution: ~4 µHz (48 bit, AD9912), ~0.25 Hz (32 bit, AD9910, but see also [#210](https://github.com/m-labs/sinara/issues/210) for an extension of the frequency resolution using the DRG)
 * Frequency update rate using the single-width SPI bus: > 500 kHz burst
   aggregate, TBC
 * Phase offset resolution: 14 bit (AD9912), 16 bit (AD9910)
-* DAC full scale current resolution: 10 bit (AD9912), 8 bit (AD9910)
-* DAC full scale current slew rate: ~100 ns/LSB (AD9912) [#205](https://github.com/m-labs/sinara/issues/205)
-* Temporal resolution, FTW/POW/ASF updates: 1 ns (TBC)
 * Digital amplitude (ASF) resolution: 14 bit (AD9910 only)
+* DAC full scale current resolution: 10 bit (AD9912), 8 bit (AD9910)
+* DAC full scale current slew rate: ~6 mA/20 µs, 100 ns/LSB (AD9912) [#205](https://github.com/m-labs/sinara/issues/205)
+* Temporal resolution, FTW/POW/ASF updates: 4 ns (IO_UPDATE on a SERDES TTLOut) (TBC)
 * OSK: not supported
-* Profile (using the AD9910 PROFILE pins) selection is supported. The
-  PROFILE pins are ganged across all four DDS.
+* DRG control pins: not supported
+* Profile (using the AD9910 PROFILE pins): ganged and exposed in the shift register
 
 ### RF signal chain
-* Nominal max output power (1dB compression from nominal attenuator setting): 10 dBm
-* Digital step attenuator resolution: 0.5 dB
-* Digital step attenuator range: 31.5 dB
-* Temporal resolution RF switch: 1 ns (limited by FPGA OSERDES/ARTIQ TTLOut
-  resolution)
-* Jitter RF switch: < 10 ns, TBC
-* RF switches controlled by dedicated LVDS lines on EEM1 and by shift register (logical OR)
 * Anti-Aliasing: The [lowpass](https://ww2.minicircuits.com/pdfs/LFCN-320.pdf)
   can be replaced by a custom discrete filter. This allows usage of the second
   or third Nyquist zones.
+* [Digital step attenuator](http://www.analog.com/media/en/technical-documentation/data-sheets/hmc542b.pdf) resolution: 0.5 dB
+* Digital step attenuator range: 0 to -31.5 dB
+* Nominal max output power (1dB compression from expected attenuator/ASF/FSC setting due to [pre-amplifier](https://www.minicircuits.com/pdfs/ERA-3+.pdf)): 10 dBm
+* Temporal resolution [RF switch](http://www.analog.com/media/en/technical-documentation/data-sheets/hmc349alp4c.pdf): 1 ns (limited by FPGA OSERDES/ARTIQ TTLOut
+  resolution)
+* Jitter RF switch: < 1 ns, TBC
+* RF switches controlled by dedicated LVDS lines on EEM1 and by shift register (logical OR)
 
 ### Noise/Stability
 * Phase noise/stability: TBD
@@ -48,16 +48,17 @@ output amplitude control.
 * Amplitude noise/stability: TBD
 * RF switch turn-on chirp: <0.1 deg/s (excluding the first ~µs)
 
-### Reference
+### Clock input
 * Input frequency: 10 MHz to 1 GHz (TBC, depending on PLL/clocking configuration)
-* Input power: 10 dBm nominal (TBD to TBD dBm)
+* [Input power](https://www.silabs.com/documents/public/data-sheets/Si53312.pdf): 10 dBm nominal (TBD to TBD dBm)
 * Source: External SMA, internal MMCX (from Kasli or Clocker), or on-board XO
 * Selection between MMCX and XO: on board jumpers
 * Selection between MMCX/XO and SMA: software
 * Default design is 1 GHz DDS clock from 125 MHz or 100 MHz reference frequency input using the DDS PLLs
 
 ### Environmental
-* Air flow: > 50cm/s (from thermal simulation), TBD
+* Air flow: > 50cm/s (from thermal simulation,
+  [#321](https://github.com/m-labs/sinara/issues/321#issuecomment-331705477)), TBD
 * Power consumption: ~10 W (from design estimate), TBD
 
 ### Front panel
@@ -66,40 +67,53 @@ output amplitude control.
   * SMA RF output
   * Green LED indicating RF output enabled
   * Red LED indicating DDS sychronization/PLL error or software-controlled
-* One SMA for the reference frequency input, up to 1 GHz.
+    function
+* One SMA for the reference frequency input, up to 1 GHz
 * Red LED: over temperature
-* Green LED: power good.
+* Green LED: power good
 
 ## Synchronization
 
 Urukul has deterministic phase control in the sense that phase jumps are well
-defined and deterministic in their jump size. To go further and to align the
-output phase to (a) the RTIO timebase and (b) to the other DDSs on a card
-different strategies will be evaluated:
+defined and deterministic in their jump size.
+
+Phase control beyond that level requires aligning the synchronization clock
+phase to the other DDSs on a card and more importantly to the RTIO timebase.
+
+Different strategies will be evaluated:
 
 ### AD9912 RESET
 
 DDS_RESET provides a way to deterministically reset all AD9912 DDS SYNC_CLK
-divider (see a corresponding [ADI
+dividers (see a corresponding [ADI
 discussion](https://ez.analog.com/docs/DOC-14472)). It remains to be seen
 whether this also works when using the PLL. If it does not, the AD9912 variant
 can only made absolutely synchronous when not using the PLL.
 
-DDS_RESET needs to be well timed w.r.t. DDS SYSCLK. That requires determination
-of (a) the time difference t_REF between the RTIO clock and DDS REFCLK and (b)
-the delay t_UP of IO_UPDATE/DDS_RESET (at the FPGA) w.r.t. DDS REFCLK (at the
-DDS). t_REF which will need to be measured manually, computed using cable
-lengths and empirical offsets, or always found empirically. t_UP can then be
-computed using a measurement of the round trip time with IO_UPDATE_RET.
+DDS_RESET needs to be well timed w.r.t. DDS SYSCLK (meet S/H). That requires
+determination of the timing t_RESET of DDS_RESET w.r.t. DDS
+REFCLK/SYSCLK. This which will need to be measured manually, computed using
+cable lengths and empirical offsets, or always found empirically using a
+measurement of phase update determinism when scanning a delay.
+From the timing t_RESET the proper timing t_UPDATE or IO_UPDATE w.r.t. SYNCCLK
+can be inferred.
+The latter should only be required once for a given hardware
+design.
 
 ### AD9910 active SYNC
 
-Using the AD9910 SYNC circuitry, a marker signal (SYNC_OUT) is distributed to
-all DDS that resets their SYNC CLK dividers. If SYNC originates from the FPGA
-(Kasli/Sayma/Metlino), then the delay w.r.t. SYSCLK needs to be reproducibly
-adjusted. This is done using the DDS-internal delays seeded with a persistently
-stored initial value (start with last value, optimize it, and store it for next
-optimization after reboot).
+Using the [AD9910 SYNC
+circuitry](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf#page=47),
+a marker signal (SYNC) is distributed to all DDS that resets their SYNCCLK
+dividers. If SYNC originates from the FPGA (Kasli/Sayma/Metlino), then the
+delay of SYNC_OUT w.r.t. REFCLK/SYSCLK needs to be reproducibly adjusted. This
+is done using the DDS-internal delays seeded with a persistently stored initial
+value (start with last value, optimize it, and store it for next optimization
+after reboot).
+
+Given this synchronization the proper timing t_UPDATE or IO_UPDATE w.r.t. SYNCCLK
+can be inferred. The latter should only be required once for a given hardware
+design.
 
 ### AD9910 passive SYNC
 
@@ -108,7 +122,9 @@ the FPGA. On the FPGA it would be used to re-time IO_UPDATE (or PROFILE) with
 respect to SYNC CLK and thus SYSCLK. The requirement on reproducibly adjusting
 the latency (from RTIO clock to DDS/SYNC domain) are similar to AD9910 active
 SYNC with the exception that the FPGA needs to perform delay adjustment as well
-now. This mode does not place the IO_UPDATE timing reproducibly w.r.t. RTIO
+now.
+
+This mode does not place the IO_UPDATE timing reproducibly w.r.t. RTIO
 clock. It only ensures that IO_UPDATE/PROFILE always meets S/H w.r.t. DDS
 SYNCCLK.
 
@@ -123,9 +139,10 @@ Its implementation and functionality are documented in the [CPLD source code](ht
 ## [Novo](Novo) to [Urukul](Urukul) servo
 
 Urukul can be integrated with Novo to form a multi-channel, multi-profile
-digitally controlled servo controller. See [NovoUrukulServo](https://github.com/m-labs/nu-servo) for details.
+digital servo controller.
+See [NovoUrukulServo](https://github.com/m-labs/nu-servo) for details.
 
 ## Misc DDS links
 
-* ![DDS chart](https://ez.analog.com/servlet/JiveServlet/showImage/102-2891-11-23504/Features+Chart+5.5.png)
+* [![DDS chart](https://ez.analog.com/servlet/JiveServlet/showImage/102-2891-11-23504/Features+Chart+5.5.png)](https://ez.analog.com/servlet/JiveServlet/showImage/102-2891-11-23504/Features+Chart+5.5.png)
 * [Some AD9912 noise/stability measurements](http://www.rubiola.org/pdf-slides/2012C-IFCS-DDS.pdf)
