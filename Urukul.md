@@ -43,7 +43,6 @@ output amplitude control.
 * Phase noise floor: < -100dBc/Hz (TBC)
 * SFDR: > 50 dB (TBC)
 * AM-to-PM coefficient: < 5 deg/dB (TBC)
-
 * Amplitude temperature coefficient: < 0.01 dB/K TBC
 * Amplitude noise/stability: TBD
 * RF switch turn-on chirp: <0.1 deg/s (excluding the first ~µs)
