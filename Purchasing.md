@@ -8,7 +8,7 @@ The hardware in this section is still in the prototype stage. Production schedul
 
 ## ARTIQ Master
                    | QUARTIQ | Freiburg | ARL | NIST | JQI/BaYb | PTB
------------------- |---------|----------|-----|----- |----------| ---
+ ----------------- | ------- | -------- | --- | ---- | -------- | ---
 [Kasli](Kasli)     | 4       | 1        | 2   |  1   | 1        | 2
 [Metlino](Metlino) |         |          | 2   |      |          |
 
