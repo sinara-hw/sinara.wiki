@@ -25,9 +25,9 @@ The hardware in this section is still in the prototype stage. Production schedul
 |                    | QUARTIQ | Freiburg| ARL | NIST | JQI/NP | JQI/BaYb | PTB
 |--------------------|---------|----------|-----|------|--------| ------- | ---
 [Urukul DDS](Urukul) | 4       | 1-2      | 1   | 1    |        | 8       | 4
-[Novo ADC](Novo)     | 4       |          | 2   | 1    | 1      |         |
-[Zotino DAC](Zotino) | 2       | 1        | 4   | 1    | 1      |         |
-[RFPA](RFPA)         |         |          | 1   |      |        |         |
+[Novo ADC](Novo)     | 4       |          | 2   | 1    | 1      | 1       |
+[Zotino DAC](Zotino) | 2       | 1        | 4   | 1    | 1      | 1       |
+[RFPA](RFPA)         |         |          | 1   |      |        | 4       |
 
 ## The Optionals
 
