@@ -72,7 +72,8 @@ Power over CameraLink (PoCL) is not supported.
 * Serial Comms is not supported as it is dead on the cameras targeted.
 * Control lines are not supported (but could easily be mapped to standard TTL
   Phys) as they are without function on the cameras targeted.
-* Clock speeds and frame format will target the 40 MHz Base Andor use case.
+* Clock speeds and frame format will target the 40 MHz, M=16 bit grey,
+  Base CameraLink (Andor) use case.
 * Needs 1:7 PLL on the clock input for the 1:7 SERDES.
 * The full frame data would be ~16 Mbit. We don't want to store that on FPGA nor
   do we want to build the DRAM writer for it. Full frame data is also readily
@@ -80,18 +81,23 @@ Power over CameraLink (PoCL) is not supported.
   e.g. Andor SDK, and a good shim layer in Python (Oxford?). For alignment, ion finding and definition of the ROIs use the computer.
 * The gateware will automatically discover the frame dimensions from
   FVAL/LVAL/DVAL and run/clear row/column coordinate counters accordingly.
-* Frame dimensions will be limited to 12 bits (4096 rows and columns).
+* Frame dimensions will be limited to K=12 bits (4096 rows and columns).
 * To process the data, it is streamed through and N>=16 "ROI engines". N=32 if
   possible.
 * Each ROI engine gates on one rectangular pixel region and accumulates
   pixel values for each frame. The ROI engines operate independently and can be
-  overlapping.
-  After the frame, the accumulated value is pushed as an RTIO input event if
-  the ROI region is enabled.
+  overlapping. The accumulators need to be `2*K + M = 36` bit wide.
+* After the frame, the accumulated value is pushed as an RTIO input event if
+  the ROI region is enabled. One RTIO input channel for all ROI engines.
 * The ROI engines sensitivity areas are configured through a single RTIO port
-  (or even through slower non-RTIO/out-of-band means).
-* The RTIO input submission is gated by a N-bit "ROI gate", analogous to the TTL
-  input gate. This allows suppression of spurious input events e.g.
-  during alignment or cleaning frames.
-* The kernel CPU can use the values to perform the usual dark frame
-  subtraction and otherwise handle the data.
+  (or even through slower non-RTIO/out-of-band means). N addresses, each
+  4x12 bits ROI data.
+* The RTIO input submission is gated (per ROI engine) by a N-bit gate RTIO port,
+  analogous to the TTL input gate. This allows suppression of spurious input
+  events e.g. during alignment or cleaning frames.
+* The kernel CPU can use the values to perform dark frame
+  subtraction, calibration, thresholding, bayesian analysis, calculate moments,
+  and otherwise handle the data.
+* No monitoring, no injection.
+* resource estimate: `N + N*4*K` for configuration, `N*(2*K + M)` for
+  accumulators 2848 kb for N=32, 0 BRAM, 0 DSP, 2 RTIO out, 1 RTIO in.
