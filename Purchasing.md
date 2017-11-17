@@ -1,10 +1,8 @@
-Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. We are at the state of starting to work with a commercial partner to manufacture and stock the hardware for convenience.
-
-Below are quantities for the various production rounds. Edit this wiki page to indicate your group's level of interest. Note that to edit this page you need a github account and to join the sinara github project.
+Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. We are working with a commercial partner to manufacture and stock the hardware for convenience.
 
 # Future production 
 
-The hardware in this section is still in the prototype stage. Production schedule varies with part number. See wiki page for each part for details. 
+Some hardware is still in the prototype stage. Production schedule varies with part number. Edit this [google doc](https://docs.google.com/spreadsheets/d/1fORz_zJ0GBtJGL3Tf0nKBD05n9a7QR2Da84x_u_lai8/edit?usp=sharing) to indicate your group's level of interest. 
 
 ## ARTIQ Master
 |                  | QUARTIQ | Freiburg | ARL | NIST | JQI/BaYb | PTB
