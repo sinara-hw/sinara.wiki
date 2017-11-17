@@ -2,30 +2,8 @@ Anyone is free to build their own copies of Sinara hardware based on schematics 
 
 # Future production 
 
-Some hardware is still in the prototype stage. Production schedule varies with part number. Edit this [google doc](https://docs.google.com/spreadsheets/d/1fORz_zJ0GBtJGL3Tf0nKBD05n9a7QR2Da84x_u_lai8/edit?usp=sharing) to indicate your group's level of interest. 
-
-## ARTIQ Master
-|                  | QUARTIQ | Freiburg | ARL | NIST | JQI/BaYb | PTB
-| ---------------- | ------- | -------- | --- | ---- | -------- | ---
-[Kasli](Kasli)     | 4       | 1        | 2   |  1   | 1        | 2
-[Metlino](Metlino) |         |          | 2   |      |          |
-
-## Sayma
-|                                  | ARL | NIST | Duke | JQI/NP | JQI/LogiQ
-|----------------------------------|-----|------|------| -------|  --------
-[Sayma](Sayma)                     | 4   |      |      |        |
-[clock mezzanine](ClockMezzanines) | 4   |      |      |        |
-[Baikal](Baikal)                   | 1   |      |      |        |
-[Allaki AFE](SaymaAFE)             | 8   |      |      |        |
-[Nanoga AFE](SaymaAFE)             | 1   |      |      |        |
-
-## Eurocard Extension Modules (EEMs) and Accessories
-|                    | QUARTIQ | Freiburg| ARL | NIST | JQI/NP | JQI/BaYb | PTB
-|--------------------|---------|----------|-----|------|--------| ------- | ---
-[Urukul DDS](Urukul) | 4       | 1-2      | 1   | 1    |        | 8       | 4
-[Novo ADC](Novo)     | 4       |          | 2   | 1    | 1      | 1       |
-[Zotino DAC](Zotino) | 2       | 1        | 4   | 1    | 1      | 1       |
-[RFPA](RFPA)         |         |          | 1   |      |        | 4       |
+Some hardware is still in the prototype stage. Production schedule varies with part number. 
+November 2018 poll: edit this [google doc](https://docs.google.com/spreadsheets/d/1fORz_zJ0GBtJGL3Tf0nKBD05n9a7QR2Da84x_u_lai8/edit?usp=sharing) to indicate your group's level of interest. 
 
 ## The Optionals
 
