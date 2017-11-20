@@ -5,18 +5,6 @@ Anyone is free to build their own copies of Sinara hardware based on schematics 
 Some hardware is still in the prototype stage. Production schedule varies with part number. 
 November 2018 poll: edit this [google doc](https://docs.google.com/spreadsheets/d/1fORz_zJ0GBtJGL3Tf0nKBD05n9a7QR2Da84x_u_lai8/edit?usp=sharing) to indicate your group's level of interest. 
 
-## The Optionals
-
-There are a few groups who should be contacted with short notice when there is a
-batch of Kasli/Urukul/Novo/Zotino being made so they can join
-spontaneously:
-
-* PTB: Piet Schmidt
-* PTB: Tanja Mehlstäubler
-* Hamburg: Henning Moritz
-* Indiana: Phil Richerme
-* JQI: Martin Lichtman
-
 # R2 Quantities -- open for purchase
 
 You can now buy the following boards (fully populated and tested, complete with aluminium front panels):
