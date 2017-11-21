@@ -80,7 +80,7 @@ Protocol choice is baked-in when the ARTIQ Master FPGA's bitstream is compiled.
 
 See [ARTIQ #823](https://github.com/m-labs/artiq/issues/823) for the bitstream and `device_db` building infrastructure requirements.
 
-The old idea of having a restricted set of pprotocols that could be chosen at
+The old idea of having a restricted set of protocols that could be chosen at
 runtime (see [issue #164](https://github.com/m-labs/sinara/issues/164) for discussion) has been abandoned.
 
 # EEM Chassis/Enclosures
@@ -99,7 +99,11 @@ Suitable racks:
 * [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510)
 * [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
 
+# Thermal/Power
 
+A 10x16 cm board, standing upright can safely dissipate about 5 W through natural convection. Boards dissipating significantly more will likely need forced air flow.
+
+A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum of all boards can draw up to 5A (limited by the barrel connector).
 
 # Backplane
 
