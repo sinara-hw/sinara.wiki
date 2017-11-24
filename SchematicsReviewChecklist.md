@@ -52,6 +52,7 @@
 - [ ] Check direction of other digital lines between CPU/FPGA and peripherials like RGMII. Note that some standards use unique naming convention, i.e. in REthernet PHY TX means input and RX means output while in MAC chip is opposite.
 - [ ] Check placement of coupling capacitors on gigabit lines. Caps should be on TX side of the transmission line.
 - [ ] All gigabit lines to SFPs and FMCs should be DC-coupled.
+- [ ] Check if all LEDs have similar current (should be less than 5mA)
 
 ## FMC mezzanine cards
 
