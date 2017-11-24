@@ -36,6 +36,7 @@
 - [ ] Check polarity of capacitors, notably on those connected to negative power supplies.
 - [ ] Check correct polarity of diodes and LEDs.
 - [ ] Check if enough decoupling for each IC.
+- [ ] Check if LDOs have right capacitor values and types (ESR limitations)
 - [ ] Check global decoupling of power supplies (large cap at point of generation or entry).
 - [ ] Check protection circuits on the signals. Verify in detail where current flows through.
 - [ ] Check if signal levels are compatible between outputs and inputs (LVTTL etc.).
