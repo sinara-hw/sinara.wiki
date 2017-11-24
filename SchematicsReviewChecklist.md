@@ -30,6 +30,7 @@
 ## Study schematics
 
 - [ ] Buses: check if all bits are used.
+- [ ] Check pin mapping for MIO in Xilinx SoC
 - [ ] Differential signals: check if both _P and _N are used (and have really this polarity).
 - [ ] Check each connection of ICs. Notably hard-wired settings of ICs (division/amplification factors, operating modes etc. Add a note).
 - [ ] Check polarity of capacitors, notably on those connected to negative power supplies.
