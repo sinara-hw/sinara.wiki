@@ -63,6 +63,7 @@
 - [ ] Foresee decoupling capacitors near the FMC connector (allowing power pins to work as signal return too).
 - [ ] Connect all mounting holes to ground (this is not in the specification, but is the best practice).
 - [ ] Consider using a thermometer/unique ID IC (DS18B20U+) as is used on most OH FMC designs (this is not in the specification, but is the best practice).
+- [ ] Check if FMC clock are in the same clock domain as signals (LAxxCC)
 
 ## Schematics conventions
 
