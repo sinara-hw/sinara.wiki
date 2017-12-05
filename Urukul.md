@@ -135,11 +135,11 @@ functionality.
 
 Its implementation and functionality are documented in the [CPLD source code](https://github.com/m-labs/urukul/blob/master/urukul.py).
 
-## [Sampler](Sampler) to [Urukul](Urukul) servo
+## [Novo](Novo) to [Urukul](Urukul) servo
 
-Urukul can be integrated with Samplerto form a multi-channel, multi-profile
+Urukul can be integrated with Novo to form a multi-channel, multi-profile
 digital servo controller.
-See [SamplerUrukulServo](https://github.com/m-labs/nu-servo) for details.
+See [NovoUrukulServo](https://github.com/m-labs/nu-servo) for details.
 
 ## Misc DDS links
 
