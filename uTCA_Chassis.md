@@ -27,6 +27,10 @@ Interfaces:
 - Small 4x10 LCD display connected to AMC I2C.
 - The design will be based on http://creotech.pl/en/produkt/dual-amc-box-2/ with reduced functionality, weight and cost. Mechanically it would look similar, only height will be reduced by almost 50%
 
+AMC box render: 
+![](https://user-images.githubusercontent.com/4325054/33516408-a32756f6-d772-11e7-8753-f1995c0d94cd.jpg)
 
+Real photo
+![](https://github.com/m-labs/sinara/blob/master/Drawings/AMC_box_front.jpg)
    
   
