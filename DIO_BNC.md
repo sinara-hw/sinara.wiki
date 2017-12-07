@@ -7,6 +7,6 @@ Features:
 - panel width: 8HP
 
 
-Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_BNC).
+Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/EEMs/DIO_BNC).
 
 ![EEM_DIO_BNC](images/EEM_DIO_BNC.jpg)
