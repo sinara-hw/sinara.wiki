@@ -6,6 +6,6 @@ Features:
 - IO direction switched in groups of 4 channels
 - panel width: 4HP
 
-Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_SMA).
+Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/EEMs/DIO_SMA).
 
 ![EEM_DIO_SMA](images/EEM_DIO_SMA.jpg)
