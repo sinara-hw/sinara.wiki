@@ -25,7 +25,7 @@
 [Kasli Carrier](Kasli)  
 [VHDCI Carrier](VHDCICarrier)  
 
-[DIO_BNC](DIO_BNC): BNC DIO breakout  
+[DIO_BNC](DIO_BNC): BNC digital IO
 [DIO_SMA](DIO_SMA)  
 [DIO_RJ45](DIO_RJ45)  
 [_Zotino_](Zotino): 32-channel DAC  
