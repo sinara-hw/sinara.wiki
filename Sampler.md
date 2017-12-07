@@ -2,7 +2,7 @@ Sampler is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS (al
 
 Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_ADC) ([direct link to schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_ADC/3U_ADC.PDF)). Artiq docs/drivers link will be added once they are written!
 
-![Sampler PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20ADC%20top.jpg)
+![Sampler PCB](images/Novogorny_v1.0_top.jpg)
 
 **Note that this page describes the forthcoming Sampler v2.0, rather than the current (soon-to-be-obsolete) v1.1.**
 
