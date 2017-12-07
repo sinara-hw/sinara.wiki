@@ -1,6 +1,6 @@
 Zotino is a  32-channel, 16-bit DAC EEM with an update rate of 1MSPS (divided between the channels). It was designed for low noise and good stability.
 
-Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/EEMs/Zotino) ([direct link to schematics](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/EEMs/3U_DAC.PDF)). Artiq docs/drivers link will be added once they are written!
+Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/EEMs/Zotino). Artiq docs/drivers link will be added once they are written!
 
 ![Zotino DAC PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg)
 
