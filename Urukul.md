@@ -1,6 +1,6 @@
 #  Urukul DDS extension
 
-![Urukul-AD9910 v1.0 top](images/Urukul_v1.0_top.jpg)
+![Urukul-AD9910 v1.0 top](images/Urukul_v1.0_top_small.jpg)
 
 Urukul is a 4 channel DDS-based frequency synthesizer for the EEM form factor.
 It provides sub-Hz frequency resolution, controlled phase steps, and accurate
