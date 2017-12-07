@@ -16,6 +16,6 @@ RJ45 pins:
 | LDVS_4    | LVDS, bi-directional  | 7 (P), 8 (N) | CS |
 
 
-Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_RJ45).
+Design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/EEMs/RJ45).
 
 ![EEM_DIO_RJ45](images/EEM_DIO_RJ45.jpg)
