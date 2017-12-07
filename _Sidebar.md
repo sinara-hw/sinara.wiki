@@ -25,9 +25,9 @@
 [Kasli Carrier](Kasli)  
 [VHDCI Carrier](VHDCICarrier)  
 
-[BNC DIO breakout](EEM_BNC)  
-[SMA DIO breakout](EEM_SMA)  
-[RJ45 LVDS breakout](EEM_RJ45_LVDS)  
+[DIO_BNC](DIO_BNC): BNC DIO breakout  
+[DIO_SMA](DIO_SMA)  
+[DIO_RJ45](DIO_RJ45)  
 [_Zotino_](Zotino): 32-channel DAC  
 [_Sampler_](Sampler): 8-channel ADC  
 [_Grabber_](Grabber): Camera Link  
