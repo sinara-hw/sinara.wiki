@@ -27,7 +27,7 @@
 
 [DIO_BNC](DIO_BNC): digital IO on BNCs  
 [DIO_SMA](DIO_SMA): digital IO on SMAs  
-[DIO_RJ45](DIO_RJ45): LVDS on RJ45s 
+[DIO_RJ45](DIO_RJ45): LVDS on RJ45s  
 [_Zotino_](Zotino): 32-channel DAC  
 [_Sampler_](Sampler): 8-channel ADC  
 [_Grabber_](Grabber): Camera Link  
