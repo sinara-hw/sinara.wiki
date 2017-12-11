@@ -1,5 +1,27 @@
 This page contains hardware projects that haven't yet become professionally-designed parts of Sinara yet. These projects range from ideas waiting for further specification/funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
 
+# Locker
+
+- PDH lock
+- **Form factor**: 2 channels on a Eurocard?
+- 2 channel DDS for modulation + demodulation (allows digital phase shift)
+- RF out path: filter, digital step attenuator, pre-amp (copy from Urukul/BaseMod)
+- Input path: mixer, active low pass filter/output buffer. Design for low latency, so this can be used for locks up to a few MHz (utilize max bandwidth of diode laser)
+- Cheap FPGA + ethernet to program DDS etc
+
+# Stabilizer
+
+- General purpose lock box
+- 2 or 4 channels on a Eurocard?
+- 16-bit ADC + DAC with simple filters for each channel. No PGIA etc (assume AFE is on a separate board)
+- >1MSPS. 10MSPS? Ideally, aim for a few MHz of loop BW
+- Cheap Artix FPGA for loop filter, communication over ethernet
+
+# Ingester
+- Fast uTCA ADC
+- >=100MSPS. 1GSPS?
+- 8 channels?
+
 # Blaster
 - 12 GSPS SAWG RTM card for direct microwave synthesis for sc qubits ([issue #183](https://github.com/m-labs/sinara/issues/183))
 - Details [here](Blaster)
