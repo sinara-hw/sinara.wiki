@@ -6,4 +6,4 @@ Features:
 - IO direction switched in groups of 4 channels
 - panel width: 4HP
 
-![EEM_DIO_SMA](images/EEM_DIO_SMA.jpg)
+![DIO_SMA](images/DIO_SMA.jpg)

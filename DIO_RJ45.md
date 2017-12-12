@@ -15,4 +15,4 @@ RJ45 pins:
 | LDVS_3    | LVDS, bi-directional  | 3 (P), 6 (N) | MISO | 
 | LDVS_4    | LVDS, bi-directional  | 7 (P), 8 (N) | CS |
 
-![EEM_DIO_RJ45](images/EEM_DIO_RJ45.jpg)
+![DIO_RJ45](images/DIO_RJ45.jpg)

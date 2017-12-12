@@ -6,4 +6,4 @@ Features:
 - IO direction switched in groups of 4 channels
 - panel width: 8HP
 
-![EEM_DIO_BNC](images/EEM_DIO_BNC.jpg)
+![DIO_BNC](images/DIO_BNC.jpg)
