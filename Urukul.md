@@ -54,7 +54,8 @@ output amplitude control.
 * Selection between MMCX and XO: on board jumpers
 * Selection between MMCX/XO and SMA: software
 * Default design is 1 GHz DDS clock from 125 MHz or 100 MHz reference frequency input using the DDS PLLs
-
+* On-board divider divides the input clock by 1, 2 or 4 (programmed by the CPLD). Default is 1 for the AD9912, 4 for the AD9910.
+* AD9910 PLL accepts clocks between 3.2MHz and 60MHz (12.8 and 240 with divider), PLL multiplication factors between 12 and 127 (48 and 508 with divider)
 ### Environmental
 * Air flow: > 50cm/s (from thermal simulation,
   [#321](https://github.com/m-labs/sinara/issues/321#issuecomment-331705477)), TBD
