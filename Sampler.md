@@ -47,6 +47,8 @@ Pin | EEM0 | EEM1 (*fast* mode only)
 
 #  Tests and characterisation
 
+**To do**: check power handling of termination resistors!
+
 Tests performed using Sampler Rev 1.1 prototype hardware. See [issue 226](https://github.com/m-labs/sinara/issues/226) for further details. Further tests will be done on the Rev 2 hardware.
 
 Unless stated otherwise, all measurements use:
