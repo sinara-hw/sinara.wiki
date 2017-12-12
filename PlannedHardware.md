@@ -15,7 +15,9 @@ This page contains hardware projects that haven't yet become professionally-desi
 - 2 or 4 channels on a Eurocard?
 - 16-bit ADC + DAC with simple filters for each channel. No PGIA etc (assume AFE is on a separate board)
 - >1MSPS. 10MSPS? Ideally, aim for a few MHz of loop BW
+- ADC could potentially be the nice LTC 4 channel 5MSPS LVDS.
 - Cheap Artix FPGA for loop filter, communication over ethernet
+- Maybe have an option so that the input can either be an analog voltage or a digital signal (frequency). Ideally, set things up so that the input is routed both to a TTL-LVDS translator/comparator (for the digital path) and to the ADC. Otherwise, have a solder jumper to switch between the two paths.
 
 # Ingester
 - Fast uTCA ADC
