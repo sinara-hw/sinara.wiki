@@ -13,7 +13,7 @@ Sayma RTM
 ## Features
 
 * May be used in a uTCA rack or stand-alone operation with fibre-based DRTIO link
-* Analog input and output front-ends provided by plug-in [analog front-end modules](SaymaAFE) (eg Allaki) for maximum flexibility.
+* Analog input and output front-ends provided by plug-in [analog front-end modules](SaymaAFE) (eg BaseMod) for maximum flexibility.
 * Extremely flexible [clocking options](SinaraClocking)
 * Flexible feedback to SAWG parameters planned. Specification [here](Servo).
 
