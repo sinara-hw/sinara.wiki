@@ -11,16 +11,20 @@ Simple mezzanine designed for thermal and connectivity testing, and to serve as 
 To do: add image and description of functionality.
 
 Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_template/AFE_mezzanine.PDF).
-## Allaki
 
-Allaki is a base-band input/output mezzanine. Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki/Project%20Outputs%20for%20allaki_mezzanine/allaki_mezzanine.PDF).
+-----
 
+## BaseMod
+
+BaseMod is a base-band input/output mezzanine. Design files are [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki), the schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PCB_mezzanine_analog_allaki/Project%20Outputs%20for%20allaki_mezzanine/allaki_mezzanine.PDF).
+
+NB: 12/2017 Allaki was [renamed](https://github.com/m-labs/sinara/issues/396) BaseMod.
 
 To do: add image
 
 ### Outputs
 
-Allaki provides two independent RF outputs, featuring:
+BaseMod provides two independent RF outputs, featuring:
 
 - **Bandwidth**: 10MHz - 4GHz (upper frequency is limited by several different components)
 - **Max output power**: ?dBm (limited by ?).
@@ -33,7 +37,7 @@ Allaki provides two independent RF outputs, featuring:
 
 ### Inputs
 
-Allaki provides two independent inputs, each of which can be configured (component placement) as:
+BaseMod provides two independent inputs, each of which can be configured (component placement) as:
 
 1. Direct feed to ADC via ADA4927-1 buffer for maximum bandwidth
 
@@ -47,21 +51,21 @@ Allaki provides two independent inputs, each of which can be configured (compone
 * Supports both high-speed input directly coupled into a high-speed pre-amp, and low-frequency inputs using a variable-gain instrumentation amplifier (choice by component selection). Pull details from [#81](https://github.com/m-labs/sinara/issues/81)
 * Instrumentation amp: gain, filters, etc.
 
-## Nanoga
+## MixMod
 
-Nanoga is an up-converting mezzanine, using an analogue IQ mixer to mix the input and output RF signals with a LO supplied by Sayma.
+MixMod is an up-converting mezzanine, using an analogue IQ mixer to mix the input and output RF signals with a LO supplied by Sayma.
 
 The LO provided by Sayma should be a 3V3 PECL square-wave.
 
 ### Outputs
 
-Nanoga provides a single RF output between 2.5GHz and 3.5GHz, produced by mixing two DAC channels with a LO supplied by Sayma. Other than the IQ mixer, the output signal-chain is identical to Allaki's. 
+MixMod provides a single RF output between 2.5GHz and 3.5GHz, produced by mixing two DAC channels with a LO supplied by Sayma. Other than the IQ mixer, the output signal-chain is identical to BaseMod. 
 
 
 
 ### Inputs
 
-Nanoga's two inputs can either be operated in baseband or downconversion mode (selectable by component choice). In baseband mode, the inputs function identically to Allaki's. In downconversion mode, a single SMA input feeds the RF port on an IQ mixer to produce a pair of baseband signals, which then feed the two signal chains.
+MixMod's two inputs can either be operated in baseband or downconversion mode (selectable by component choice). In baseband mode, the inputs function identically to BaseMod's. In downconversion mode, a single SMA input feeds the RF port on an IQ mixer to produce a pair of baseband signals, which then feed the two signal chains.
 
 # General Specification
 
