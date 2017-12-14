@@ -17,7 +17,7 @@
 | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports. For test purposes and stand-alone operation | 95% tested | September 2017 | tests |
 | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done | Jan 2018 | proto production |
 | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | August 2017 | tests |
-| PCB_mezzanine_ analog_allaki | AFE for Sayma RTM | schematics and layout done | August 2017 | proto production|
+| BaseMod (formerly Allaki) | AFE for Sayma RTM | schematics and layout done | August 2017 | proto production|
 | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | testing [#216](https://github.com/m-labs/sinara/issues/216) | August 2017 | tests |
 | [PCB_mezzanine_nanoga](https://github.com/m-labs/sinara/wiki/SaymaAFE#nanoga) | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169) | on hold till' Jan 2018 | [planning](https://github.com/m-labs/sinara/wiki/SaymaAFE#nanoga) |
 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype tested by Oxford | on hold till' Jan 2018 | layout |
