@@ -4,7 +4,7 @@ Mezzanines providing analogue front-ends (AFEs) for the ADCs and DACs on Sayma.
 
 # Available AFEs
 
-## Test/Template
+## TestMod
 
 Simple mezzanine designed for thermal and connectivity testing, and to serve as a template for other mezzanine designs.
 
