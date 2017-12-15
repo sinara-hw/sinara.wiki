@@ -3,6 +3,7 @@ __[M-Labs](/m-labs) [QUARTIQ](/quartiq)__
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
 email addresses: (rj, sb) at m-labs.hk
+- Alexander Shafir, ashafir ((at)) gmail.com, [a-shafir](/a-shafir)
 
 __[NIST Boulder](/nist-ionstorage)__
 - physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
