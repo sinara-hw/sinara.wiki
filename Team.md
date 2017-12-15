@@ -7,6 +7,7 @@ email addresses: (rj, sb) at m-labs.hk
 __[NIST Boulder](/nist-ionstorage)__
 - physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
 - physicist, David Allcock, [dtcallcock](/dtcallcock)
+- physicist, Tom Harty, hartytp
 
 __UMD__
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
@@ -37,7 +38,7 @@ __Warsaw Creotech__
 - Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias ((at)) creotech.pl, km-cti
 
 __Oxford__
-- physicist, Tom Harty, hartytp
+- <s>physicist, Tom Harty, hartytp </s> (moved to NIST 2017)
 - physicist, Chris Ballance, cjbe
 - electrical engineer, Weida Zhang, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
 
