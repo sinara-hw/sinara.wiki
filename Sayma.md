@@ -62,5 +62,6 @@ Sayma RTM
 
 ### MCC
 Module Management Controller is  [Open MCC](https://github.com/lnls-dig/openMMC) is used.
-- Serial console : 115200, 8,n,1 
+- Serial console: 115200, 8, n, 1 (4th of the four ports exposed by FTDI chip)
+- Press front-panel button to trigger MMD to dump to serial console
 - SCANSTA control is automatic - when you unplug RTM, MMC detects it and reconfigures SCANSTA.
