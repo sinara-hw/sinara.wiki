@@ -6,14 +6,14 @@ Urukul is a 4 channel DDS-based frequency synthesizer for the EEM form factor.
 It provides sub-Hz frequency resolution, controlled phase steps, and accurate
 output amplitude control.
 
-## Specification
+## Details, Specification, and typical performance data
 
 ### DDS
 * Two variants of Urukul are available with different DDS chips:
   [AD9912](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9912.pdf)
   and
   [AD9910](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9910.pdf)
-* Output frequency (-3 dB): 1 - 460 MHz (TBC)
+* Output frequency (-3 dB): <1 to >400 MHz
 * Frequency resolution: ~4 µHz (48 bit, AD9912), ~0.25 Hz (32 bit, AD9910, but see also [#210](https://github.com/m-labs/sinara/issues/210) for an extension of the frequency resolution using the DRG)
 * Frequency update rate using the single-width SPI bus: > 500 kHz burst
   aggregate, TBC
@@ -32,16 +32,30 @@ output amplitude control.
   or third Nyquist zones.
 * [Digital step attenuator](http://www.analog.com/media/en/technical-documentation/data-sheets/hmc542b.pdf) resolution: 0.5 dB
 * Digital step attenuator range: 0 to -31.5 dB
+* Digital step attenuator glitch duration: 100 ns
 * Nominal max output power (1dB compression from expected attenuator/ASF/FSC setting due to [pre-amplifier](https://www.minicircuits.com/pdfs/ERA-3+.pdf)): 10 dBm
 * Temporal resolution [RF switch](http://www.analog.com/media/en/technical-documentation/data-sheets/hmc349alp4c.pdf): 1 ns (limited by FPGA OSERDES/ARTIQ TTLOut
   resolution)
+* RF switch speed: 100 ns rise to 90 %
+* RF switch isolation: 70 dB
 * Jitter RF switch: < 1 ns, TBC
 * RF switches controlled by dedicated LVDS lines on EEM1 and by shift register (logical OR)
+* Crosstalk: -84 dB with victim RF switch open, -110 dB with victim switch
+  closed
+* Cross-channel-intermodulation: -90 dB
+* Harmonics: at 6 dBm: -40 dB, -54 dB; at 10.5 dBm: -34 dB, -28 dB
 
 ### Noise/Stability
-* Phase noise/stability: TBD
-* Phase noise floor: < -100dBc/Hz (TBC)
-* SFDR: > 50 dB (TBC)
+* Phase noise/stability:
+  * 0.1 Hz: -85 dBc/Hz
+  * 1 Hz: -95 dBc/Hz
+  * 10 Hz: -107 dBc/Hz
+  * 100 Hz: -116 dBc/Hz
+  * 1 kHz: -126 dBc/Hz
+  * 10 kHz: -133 dBc/Hz
+  * 100 kHz: -135 dBc/Hz
+  * 1 MHz: -128 dBc/Hz
+  * 10 MHz: -159 dBc/Hz
 * AM-to-PM coefficient: < 5 deg/dB (TBC)
 * Amplitude temperature coefficient: < 0.01 dB/K TBC
 * Amplitude noise/stability: TBD
