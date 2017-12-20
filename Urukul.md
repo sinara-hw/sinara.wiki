@@ -55,7 +55,7 @@ output amplitude control.
   * 10 kHz: -133 dBc/Hz
   * 100 kHz: -135 dBc/Hz
   * 1 MHz: -128 dBc/Hz
-  * 10 MHz: -159 dBc/Hz
+  * 10 MHz: -149 dBc/Hz
 * AM-to-PM coefficient: < 5 deg/dB (TBC)
 * Amplitude temperature coefficient: < 0.01 dB/K TBC
 * Amplitude noise/stability: TBD
