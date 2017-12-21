@@ -69,11 +69,13 @@ output amplitude control.
 * Selection between MMCX/XO and SMA: software
 * Default design is 1 GHz DDS clock from 125 MHz or 100 MHz reference frequency input using the DDS PLLs
 * On-board divider divides the input clock by 1, 2 or 4 (programmed by the CPLD). Default is 1 for the AD9912, 4 for the AD9910.
+* AD9912 PLL 11 - 200 MHz (2.75 - 800 with 1/4 divider), 4x - 66x ratio even
 * AD9910 PLL accepts clocks between 3.2MHz and 60MHz (12.8 and 240 with divider), PLL multiplication factors between 12 and 127 (48 and 508 with divider)
+
 ### Environmental
 * Air flow: > 50cm/s (from thermal simulation,
   [#321](https://github.com/m-labs/sinara/issues/321#issuecomment-331705477)), TBD
-* Power consumption: ~10 W (from design estimate), TBD
+* Power consumption: 7 W (AD9910, 1 GHz PLL, 4x400 MHz, 10.5 dBm)
 
 ### Front panel
 
