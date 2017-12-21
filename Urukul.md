@@ -75,7 +75,8 @@ output amplitude control.
 ### Environmental
 * Air flow: > 50cm/s (from thermal simulation,
   [#321](https://github.com/m-labs/sinara/issues/321#issuecomment-331705477)), TBD
-* Power consumption: 7 W (AD9910, 1 GHz PLL, 4x400 MHz, 10.5 dBm)
+* Power consumption: 7 W (AD9910, 1 GHz PLL, 4x400 MHz, 10.5 dBm, 52 C DDS
+  temperature sitting on bench)
 
 ### Front panel
 
