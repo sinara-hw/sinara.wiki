@@ -38,7 +38,7 @@
 
 ## Support hardware
 
-[8-channel RF Power Amplifier (RFPA)](RFPA)  
+[Booster](Booster): RF Power Amplifier   
 
 ## Misc
 [Planned hardware](PlannedHardware)  
