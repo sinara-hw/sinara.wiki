@@ -3,7 +3,7 @@ Booster is an 8-channel RF power amplifier, providing up to 5W between 40MHz and
 ![Design mock up](images/RF_PA.png)
 ![mechanical design](https://github.com/m-labs/sinara/blob/master/Drawings/8CHPA..JPG)
 
-## Key features
+## Overview
 
 - **Bandwidth**: 40MHz to 500MHz
 - **P1db**: 36dBm min
