@@ -82,9 +82,9 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 
 ## Support hardware
 
-Other supporting hardware, often not requiring real-time control from the ARTIQ master:
+Other supporting hardware, not requiring real-time control from the ARTIQ master:
 
-* [8-channel RF PA](RFPA)
+* [Booster](Booster): RF Power Amplifier
 
 ## Misc
 
