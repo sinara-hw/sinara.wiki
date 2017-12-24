@@ -1,4 +1,4 @@
-Booster is an eight channel RF power amplifier, providing up to 4W (1dB compression) between 40MHz and 500MHz. Mounted in a compact 2U high 19'' chassis, it is optimised for low cost and high power efficiency.
+Booster is an eight channel RF power amplifier, providing up to 4W (1dB compression) between 40MHz and 500MHz. Mounted in a compact 2U thick 19'' chassis, it is optimised for low cost and high power efficiency.
  
 ![Design mock up](images/RF_PA.png)
 ![mechanical design](https://github.com/m-labs/sinara/blob/master/Drawings/8CHPA..JPG)
