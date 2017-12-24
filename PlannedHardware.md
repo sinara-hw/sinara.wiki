@@ -46,7 +46,7 @@ This page contains hardware projects that haven't yet become professionally-desi
 - Firmware may support autotuning
 - Also provide an EEM interface to allow this to be controlled directly from Kasli?
 
-# Temperature Logger
+# Thermometer: Temperature Logger
 
 - Non-real time (?)
 - Eurocard size
@@ -83,7 +83,7 @@ This page contains hardware projects that haven't yet become professionally-desi
 - Version of Oxford high-current stabilisation loop, but do loop filter with DSP.
 - Link to paper when published
 
-# HV piezo driver
+# Pylon: HV piezo driver
 
 - Intended use-cases: ?
 - **Should this be an EEM to provide real-time control**?
