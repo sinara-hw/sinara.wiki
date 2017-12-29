@@ -1,3 +1,5 @@
+[![VHDCI-Carrier v1.1 top](images/VHDCI-Carrier_v1.1_top_small.jpg)](images/VHDCI-Carrier_v1.1_top.jpg)
+
 # VHDCI Carrier Overview 
 
 This carrier is an adapter to allow 8 [EEM](https://github.com/m-labs/sinara/wiki/EEM) to be driven from 2 VDHCI connectors. 

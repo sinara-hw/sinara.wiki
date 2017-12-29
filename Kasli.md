@@ -2,8 +2,7 @@
 
 Kasli is low-cost FPGA carrier, capable of controlling at least 8 [Eurocard extension modules](EEM). It can act as either an ARTIQ master, or as a slave connected to the master via DRTIO.
 
-![Rendering](https://cloud.githubusercontent.com/assets/4325054/21063771/b011c2aa-be57-11e6-86c1-e225ac9ae2b8.png)
-(above) Mockup image. Image may not reflect latest specification (below).
+[![Kasli v1.0 top](images/Kasli_v1.0_top_small.jpg)](images/Kasli_v1.0_top.jpg)
 
 [Master thesis proposal talk](talks/pawel_kasli_mgr2.pdf) by Paweł.
 
