@@ -1,4 +1,4 @@
-Thermostat is a planned temperature controller EEM capable of driving both thermoelectric chillers (TECs) and resistive heaters. It will be based on a thorlabs MTD415T (or similar).
+Thermostat is a planned temperature controller EEM capable of driving both thermoelectric chillers (TECs) and resistive heaters. It will be based on a [MTD415T](https://www.thorlabs.com/thorproduct.cfm?partnumber=MTD415T).
 
 - **Channel count**: 2
 - **Control interface**: SPI over RJ45 (cs used to select between the two channels) or over an EEM connector. DIP switch selects between options.
