@@ -35,6 +35,7 @@
 [_Urukul_](Urukul): DDS  
 [_Clocker_](Clocker): Clock buffer  
 [_Stamper_](Stamper): TDC  
+[_Thermostat_](Thermostat): Temperature Controller  
 
 ## Support hardware
 
