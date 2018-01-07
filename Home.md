@@ -79,6 +79,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [_Mirny_](Mirny): microwave synthesiser
 * [_Clocker_](Clocker): clock buffer
 * [_Stamper_](Stamper): TDC
+* [_Thermostat_](Thermostat): Temperature Controller
 
 ## Support hardware
 
