@@ -28,24 +28,6 @@ This page contains hardware projects that haven't yet become professionally-desi
 - 12 GSPS SAWG RTM card for direct microwave synthesis for sc qubits ([issue #183](https://github.com/m-labs/sinara/issues/183))
 - Details [here](Blaster)
 
-# Temperature Controller
-
-- Non-real time
-- Eurocard size
-- Controlled via ethernet: RJ45 jack on front panel; microprocessor (same rust/smoltcp stack as IonPack?); simple, SCPI-like text-based interface
-- Same power connector/power supply as Kasli (connector on front panel)
-- Same EEPROM as EEMs for serial number, etc
-- Probably two channels
-- Target 1mK stability in standard lab conditions (this will require a sensor front-end with extremely good RFI/CM rejection)
-- Drive standard 10W Peltier or a power resistor
-- Low EMI (so can be in same rack as EEMs, and so peltier driver/cabling doesn't radiate noise)
-- Sensor probably a 10k thermistor
-- Decent screened connectors for peltier + sensors such as D9 (not screw terminals!)
-- Each channel should have two sensor inputs: 1 for feedback and 1 for diagnostics
-- Must be very robust (e.g. any combination of pins shorted together indefinitely without damage)
-- Firmware may support autotuning
-- Also provide an EEM interface to allow this to be controlled directly from Kasli?
-
 # Thermometer: Temperature Logger
 
 - Non-real time (?)
