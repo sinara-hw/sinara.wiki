@@ -1,6 +1,6 @@
-List of MicroTCA chassis for use with Sinara hardware. Work in progress...
+# µTCA chassis options for Sayma and Metlino
 
-## Full 19" chassis with LLRF, up to 12 Sayma, 1 Metlino
+## Full 19" (9 U, 84 HP) chassis, with LLRF, up to 12 Sayma, 1 Metlino
 
 Everything needed for up to 12 Sayma AMC+RTM, and Metlino+eRTM15. With LLRF backplane for clock distribution.
 
@@ -8,7 +8,7 @@ All from NAT:
 
 | qty | NAT PN | description | comment |
 | --- | ------------- | :-------------: | :-------------: |
-| 1 | NATIVE-R9  | Rack | This is the only rack which currently supports a RF backplane. RF BPs are planned for more racks in future (work not funded/started yet). |
+| 1 | [NATIVE-R9](http://www.nateurope.com/manuals/native_r9_man_hw.pdf) | Rack | This is the only rack which currently supports a RF backplane. RF BPs are planned for more racks in future (work not funded/started yet). |
 | 1 | NAT-PM-AC1000 | 1kW PSU | Cheaper, lower power-rating PSUs are also available, with similar specs. However, the price difference isn't that great. |
 | 1 | NATIVE-LLRF | RF BP | Optionally used to distribute clocks. |
 | 1 | NAT-MCH-Base12-GbE | MCH | It is mechanical support for Metlino, it also delivers power. It regulates temperature inside the crate, enables power supplies and manages power distribution. Includes a 12 port GbE switch for Port 0. Some day we will make our own, simplified version. |
@@ -23,7 +23,7 @@ Where N <= 12 is the number of Saymas to be supported.
 12 NAMC-MS-FP1D come for free with the rack.
 
 
-## Small chassis for 6 Sayma, 1 Metlino
+## Small (5 U, 42 HP) chassis, up to 6 Sayma, 1 Metlino
 
 No redundant power supplies. Only one MCH (but Sayma does not support more anyway). Currently no LLRF backplane available. Clock needs to be fed via SMA connector to each Sayma RTM.
 
@@ -40,20 +40,20 @@ No redundant power supplies. Only one MCH (but Sayma does not support more anywa
 
 Where N <= 6 is the number of Saymas to be supported.
 
-## Miscellaneous parts
+## Sinara components for both chassis
 
-* 1 Ethernet cable CAT5e Metlino to building
-* 1 Baikal (only when using the LLRF backplane clock distribution: eRTM15 clock fan-out)
-* 1 Mordovia (MCH tongue 2 replacement) (WUT)
-* 1 Metlino (MCH tongue 3 and 4)
-* 1 Metlino front panel (replaces NAT-MCH-FP1D)
-* N Sayma AMC
-* N Sayma RTM
-* 4N Allaki
+| qty | Sinara component | description |
+| --- | --- | --- |
+| 1 | Baikal | eRTM15 clock fan-out, only when using the LLRF backplane clock distribution in NATIVE-R9 |
+| 1 | Mordovia | MCH tongue 2 interposer |
+| 1 | Metlino | MCH tongue 3 and 4 |
+| 1 | Metlino front panel | replaces NAT-MCH-FP1D |
+| N | Sayma AMC | |
+| N | Sayma RTM | |
+| 4N | Allaki/BaseMod | Sayma AMC analog frontend, 2 channels |
 
 
-
-## Single-unit uTCA.4 chassis
+# Single-unit uTCA.4 chassis
 
 Compact, low-cost rack for a single AMC + RTM, connected to an external MCH via DRTIO.
 Brief specification:
