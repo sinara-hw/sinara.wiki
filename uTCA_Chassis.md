@@ -12,7 +12,7 @@ All from NAT:
 | 1 | NAT-PM-AC1000 | 1kW PSU | Cheaper, lower power-rating PSUs are also available, with similar specs. However, the price difference isn't that great. |
 | 1 | NATIVE-LLRF | RF BP | Optionally used to distribute clocks. |
 | 1 | NAT-MCH-Base12-GbE | MCH | It is mechanical support for Metlino, it also delivers power. It regulates temperature inside the crate, enables power supplies and manages power distribution. Includes a 12 port GbE switch for Port 0. Some day we will make our own, simplified version. |
-| 1 | NAT-MCH-FP1D (NAT-MCH-FP1D if unavailable) | Double width full-size front-panel for NAT-MCH-Base12-GbE | |
+| 1 | NAT-MCH-FP0D | Double width full-size front-panel for NAT-MCH-Base12-GbE | |
 | 4 | NAMC-Filler FS-FP1D | Double-width full-size (6 HP, PM/MCH) filler + panel | Needed for proper air flow in the rack. Empty crate needs 6 of them (4 PM + 2 MCH) With one PM and MCH we need 4 |
 | 5 | NAMC-Filler FS-RP1D | Double-width full-size (6 HP, rear PM/MCH/eRTM15) filler + panel | 5 in our case assuming that we we only use one eRTM15 |
 | 12 - N | NAMC-Filler MS-FP1D | Single-width full-size (4 HP, AMC) filler + panel | 12 needed for an empty rack |
@@ -32,7 +32,7 @@ No redundant power supplies. Only one MCH (but Sayma does not support more anywa
 | 1 | [NATIVE-R5](http://www.nateurope.com/manuals/native_r5_man_hw.pdf) | Rack |
 | 1 | NAT-PM-AC600 | 600 W PSU |
 | 1 | NAT-MCH-Base12-GbE | MCH |
-| 1 | NAT-MCH-FP1D (NAT-MCH-FP0D if unavailable) | MCH Panel |
+| 1 | NAT-MCH-FP0D | MCH Panel |
 | 1 | NAMC-Filler FS-FP1D | Filler |
 | 2 | NAMC-Filler FS-RP1D | Filler |
 | 6 - N | NAMC-Filler MS-FP1D | Filler |
