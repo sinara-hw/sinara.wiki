@@ -40,6 +40,7 @@
 ## Support hardware
 
 [Booster](Booster): RF Power Amplifier   
+[_SATA-SFP_](SATA-SFP): adapter
 
 ## Misc
 [Planned hardware](PlannedHardware)  
