@@ -1,4 +1,5 @@
 Discussion of EEM v2 is in [Issue 323](https://github.com/m-labs/sinara/issues/323). 
+Discussion of adapter for testing with Kasli is in [Issue 351](https://github.com/m-labs/sinara/issues/351)
 
 # Backplane
 
