@@ -40,7 +40,12 @@
 ## Support hardware
 
 [Booster](Booster): RF Power Amplifier   
-[_SATA-SFP_](SATA-SFP): adapter
+
+## Adapters and breakout
+
+* [SATA to SFP](SATA-SFP)  
+* [BNC to IDC](BNC-IDC)  
+* [HD68 to IDC](HD68-IDC)  
 
 ## Misc
 [Planned hardware](PlannedHardware)  
