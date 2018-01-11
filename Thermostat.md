@@ -1,4 +1,4 @@
-Thermostat is a planned 2-channel temperature controller EEM based on the Thorlabs [MTD415T](https://www.thorlabs.com/thorproduct.cfm?partnumber=MTD415T), capable of driving 6W into a TEC or resistive heater.
+Thermostat is a planned 2-channel temperature controller EEM based on the Thorlabs [MTD415T](https://www.thorlabs.com/thorproduct.cfm?partnumber=MTD415T), capable of driving 6W into a TEC or resistive heater. Discussion of this EEM is [here](https://github.com/m-labs/sinara/issues/461). 
 
 # Overview
 - **Channel count**: 2
