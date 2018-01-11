@@ -43,9 +43,9 @@
 
 ## Adapters and breakout
 
-* [SATA to SFP](SATA-SFP)  
-* [BNC to IDC](BNC-IDC)  
-* [HD68 to IDC](HD68-IDC)  
+[SATA to SFP](SATA-SFP)  
+[BNC to IDC](BNC-IDC)  
+[HD68 to IDC](HD68-IDC)  
 
 ## Misc
 [Planned hardware](PlannedHardware)  
