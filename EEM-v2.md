@@ -1,1 +1,1 @@
-Discussion of EEM v2 is in [https://github.com/m-labs/sinara/issues/323](Issue 323).
+Discussion of EEM v2 is in [Issue 323](https://github.com/m-labs/sinara/issues/323). 
