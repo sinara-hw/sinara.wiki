@@ -9,7 +9,7 @@ Thermostat is a planned 2-channel temperature controller EEM based on the Thorla
 - **Power supply**: +12V DC (?A max) supplied either by a front-panel barrel connector or via EEM connector.
 
 # Comments
-- LVDS Interface selection between RJ45 and EEM connector based on presence of 3V3 MP on the EEM connector; if this is present we use the EEM connector, otherwise we use the RJ45 connect.
+- For the LVDS interface, just or the Tx lines from the Rj45 and EEM connectors.
 - Idea is to keep this board as simple as possible, simply consists of: the thorlabs IC; a 5V SMPS; LVDS interface; and, the connectors. Same form factor as the DIO EEMs.
 - 1 LED per channel to indicate if the temperature is in range (connects to the STATUS pin of the Thorlabs IC). Also, have a single power LED.
 - 0R resistors on the thorlabs IC enable pins to allow them to be disabled for debugging purposes.
