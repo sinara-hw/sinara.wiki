@@ -13,3 +13,4 @@ Thermostat is a planned 2-channel temperature controller EEM based on the Thorla
 - Idea is to keep this board as simple as possible, simply consists of: the thorlabs IC; a 5V SMPS; LVDS interface; and, the connectors. Same form factor as the DIO EEMs.
 - 1 LED per channel to indicate if the temperature is in range (connects to the STATUS pin of the Thorlabs IC). Also, have a single power LED.
 - 0R resistors on the thorlabs IC enable pins to allow them to be disabled for debugging purposes.
+- Add header/tespoints for standard UART to USB interface (useful for testing). Should be 4-pin with GND, 5V, Tx, Rx
