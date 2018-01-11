@@ -87,6 +87,12 @@ Other supporting hardware, not requiring real-time control from the ARTIQ master
 
 * [Booster](Booster): RF Power Amplifier
 
+## Adapters and breakout
+
+* [SFP to Sata](SFP2Sata)
+* [BNC to IDC](BNC2IDC)
+* [HD68 to IDC](HD682IDC)
+
 ## Misc
 
 A list of hardware projects that haven't yet become professionally-designed parts of Sinara can be found [here](PlannedHardware). These projects range from ideas waiting for further specification/funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
