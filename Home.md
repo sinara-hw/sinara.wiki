@@ -89,7 +89,7 @@ Other supporting hardware, not requiring real-time control from the ARTIQ master
 
 ## Adapters and breakout
 
-* [SFP to Sata](SFP-Sata)
+* [SATA to SFP](SATA-SFP)
 * [BNC to IDC](BNC-IDC)
 * [HD68 to IDC](HD68-IDC)
 
