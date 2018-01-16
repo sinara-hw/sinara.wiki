@@ -67,6 +67,9 @@ Metlino utilises 1.8V FPGA bank supply, while Kasli utilises 2.5V supply.
 
 Each EEM peripheral has an EEPROM on its I2C bus for identification.
 
+Digikey has those as assemblies [M3DDA-3018J-ND](https://www.digikey.com/short/q8bhz2).
+The use of the strain relief is debatable. It increases assembly height beyond 4HP.
+
 ## EEM Connector Protocol
 
 Multiple digital IO protocols are supported for the LVDS lines on each EEM Connector.
