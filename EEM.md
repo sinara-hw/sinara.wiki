@@ -63,7 +63,7 @@ Each EEM peripheral has an EEPROM on its I2C bus for identification.
 Digikey has those 30 pin IDC ribbons as assemblies [M3DDA-3018J-ND](https://www.digikey.com/short/q8bhz2).
 The use of the strain relief is debatable. It increases assembly height beyond 4HP.
 
-Standard open 3U DIN crates ("Baugruppenträger") [Fischer 10025291](https://www.reichelt.de/Baugruppentraeger/BGT-384-180/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=33986&SEARCH=%252A&START=0&OFFSET=100&) work well. As do small cases like [PROMA 133061 10"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-10/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50437&SEARCH=proma&START=0&OFFSET=100&) or [PROMA 133063 19"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-10/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50437&SEARCH=proma&START=0&OFFSET=100&)
+Standard open 3U DIN crates ("Baugruppenträger") [Fischer 10025291](https://www.reichelt.de/Baugruppentraeger/BGT-384-180/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=33986&SEARCH=%252A&START=0&OFFSET=100&) work well. As do small cases like [PROMA 133061 10"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-10/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50437&SEARCH=proma&START=0&OFFSET=100&) or [PROMA 133063 19"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-19/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50439&SEARCH=proma&START=0&OFFSET=100&)
 
 ## EEM Connector Protocol
 
