@@ -1,4 +1,4 @@
-# Eurocard Extension Modules
+# Eurocard Extension Modules (v1.0)
 
 Eurocard Extension Module (EEM) is a Sinara standard for low-cost, low-bandwidth peripherals that are controlled by ARTIQ DRTIO.
 
@@ -7,12 +7,6 @@ EEM peripherals are supplied with power and a digital interface (ARTIQ DRTIO) fr
 # Small system example
 ![EEM-DIO-crate](images/EEM_crate_DIO.jpg)
 ![EEM-DIO-crate](images/EEM_crate_DIO_angle.jpg)
-
-# EEM Mechanical
-
-EEM peripheral PCBs are  
-- 100 mm tall
-- up to 160 mm long
 
 # EEM Carriers
 
@@ -42,7 +36,6 @@ Connector pinout:
 | LDVS_6    | LVDS, bi-directional | 17 (P), 18 (N) | | MOSI1 |
 | LDVS_7    | LVDS, bi-directional | 20 (P), 21 (N) | |MISO1 |
 | LDVS_8    | LVDS, bi-directional | 23 (P), 24 (N) | | CS1 | 
-
 
 | | odd | even | |
 | ---: | ---: | :--- | :--- |
@@ -86,21 +79,30 @@ See [ARTIQ #823](https://github.com/m-labs/artiq/issues/823) for the bitstream a
 The old idea of having a restricted set of protocols that could be chosen at
 runtime (see [issue #164](https://github.com/m-labs/sinara/issues/164) for discussion) has been abandoned.
 
+# EEM Mechanical
+
+EEM peripheral PCBs are  
+- 100 mm tall
+- up to 160 mm long
+- card pitch is 12 HP ("wide") or 4 HP ("narrow"). 
+
 # EEM Chassis/Enclosures
-EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19'' rack. If in a rack,
-- pitch is 12 HP ("wide") or 4 HP ("narrow"). 
+EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19" rack. Here's a system that meets criteria in [Issue 188](https://github.com/m-labs/sinara/issues/188). 
 
-Suitable enclosures:
-* Standard frame enclosures [like this one](http://schroff.pentair.com/en/schroff/plug-in-units---frame-type---kits/3074457345616861429)
-* <https://www.amazon.com/1455N-Silver-Aluminum-Sized-Guide/dp/B004RIKZ6A>
-* <http://pixustechnologies.com/products/custom-chassis-solutions-4/instrumentation-cases/versatile-series/>
-* <http://uk.farnell.com/vero/114-52008l/case-eurocard-3u-6hp/dp/1277439>
-* <http://www.srs-products.co.uk/netcase.htm>
-* <http://uk.rs-online.com/web/p/rack-panels/1866766/>
+| Descriptor | Manufacturer | Cost | P/N | Qty |Extended |
+|------------|--------------|------|-----|-----|------|
+| fan tray [1]| Tripp Lite | [$130/ea](https://www.amazon.com/Enclosure-Cabinet-Cooling-High-Performance-SRFAN1U/dp/B016A4CP3E) | SRFAN1U | 1 | Rack Enclosure Server Cabinet 1U Cooling Fan Tray 3 120V |
+| rack | Vector Electronics [0] | [$225/ea](http://www.vectorelect.com) | CCA72-84-01 | 1 | pre-assembled 3U rack |
+| card guides | Vector Electronics [0] | [$19/ea](http://www.gerberelec.com/) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
+| 1U blanks | Rosewill | [$15/ea](https://www.amazon.com/Rosewill-Horizontal-Vented-Cabinet-RSA-1UPA003/dp/B06XCHJY7J) | RSA-1UPA003 | 2 | 1U 19 Inch Horizontal Metal Blank Panel with Vented slots | 
 
-Suitable racks:
-* [small](http://schroff.pentair.com/en/schroff/Ratiopac-PRO/3074457345616862510)
-* [large 19 inch](http://schroff.pentair.com/en/schroff/Products/3074457345616862554)
+[0] may be ordered direct from Vector
+- 11115 Vanowen Street; North Hollywood, CA  91605
+- www.vectorelect.com
+- 800-423-5659 
+[1] An EEM standing upright can safely dissipate about 5 W through natural convection. Boards dissipating significantly more will likely need forced air flow.
+
+![image](https://user-images.githubusercontent.com/20543958/35064653-c50fa6ac-fb98-11e7-8256-8fc71b982f8e.png)
 
 # EEM Front Panels
 
@@ -148,10 +150,6 @@ Suitable racks:
   * At the very bottom of the panel (just right of the bottom left panel retaining screw, independent of the width of the panel) place the revision number as `vX.Y` where `X` and `Y` are major and minor version numbers.
 
 
-# Thermal/Power
 
-A 10x16 cm board, standing upright can safely dissipate about 5 W through natural convection. Boards dissipating significantly more will likely need forced air flow.
-
-A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum of all boards can draw up to 5A (limited by the barrel connector).
 
 
