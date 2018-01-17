@@ -88,8 +88,11 @@ EEM peripheral PCBs are
 - up to 160 mm long
 - card pitch is 12 HP ("wide") or 4 HP ("narrow"). 
 
-An EEM standing upright can safely dissipate about 5 W through natural convection. Boards dissipating significantly more will likely need forced air flow.
+# Thermal/Power
 
+A 10x16 cm board, standing upright can safely dissipate about 5 W through natural convection. Boards dissipating significantly more will likely need forced air flow.
+ 
+A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum of all boards can draw up to 5A (limited by the barrel connector).
 
 # EEM Chassis/Enclosures
 EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19" rack. Here's a system that meets criteria in [Issue 188](https://github.com/m-labs/sinara/issues/188). 
