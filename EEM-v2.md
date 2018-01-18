@@ -1,5 +1,9 @@
-Discussion of EEM v2 is in [Issue 323](https://github.com/m-labs/sinara/issues/323). 
-Discussion of adapter for testing with Kasli is in [Issue 351](https://github.com/m-labs/sinara/issues/351)
+- Discussion of EEM v2 is in [Issue 323](https://github.com/m-labs/sinara/issues/323). 
+
+- Discussion of adapter for testing with Kasli is in [Issue 351](https://github.com/m-labs/sinara/issues/351).
+
+- Discussion of putting active electronics on EEM backplane is is [Issue 233](https://github.com/m-labs/sinara/issues/233)
+
 
 # Backplane
 
