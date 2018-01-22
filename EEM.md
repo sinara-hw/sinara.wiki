@@ -115,52 +115,6 @@ EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19" ra
 - 800-423-5659 
 
 
-# EEM Front Panels
-
-* Refer to the various standards.
-* Use proper mounting hardware: supply and mount all parts (screws, handles, washers, angles, panels), handles of correct width, correct PCB angle brackets, sunk/pan head screws were mandated, use correct type and length of screws.
-* Panels are 3U high and multiples of 4HP wide and designed and viewed in that orientation (panel retaining screws are at the bottom and at the top).
-* Ensure that the panel extraction handle does not interfere with a cable/connector or LEDs and that it does not impede ergonomics of mounting/unmounting.
-* The reference panel for all aspects of size, type, orientation, and position of font, label, logo is [**Urukul**](https://github.com/m-labs/sinara/blob/master/ARTIQ_ALTIUM/PANELS/Project%20Outputs%20for%20PANELS/PANELS.PDF). Use the mono-space font from Altium PCBs. Use font size, line thickness as in the reference design.
-* Material
-  * Panel material should be hard aluminum of 2.5 mm thickness.
-  * Panels coloring should be black ink on silver (plain transparent anodized Aluminum).
-  * Edges don't need to be anodized.
-  * Markings printed and cut on foil on anodized Aluminum are acceptable for prototyping rounds. Otherwise use properly milled and ink-filled processes.
-  * Make sure that borders around cutouts (e.g. 4xRJ45) are minimum width to provide mechanical stability.
-* Connector Cutouts
-  * Enable the use of isolating washers for SMA connectors by sizing the cutout correctly.
-  * Use isolated BNC connectors where possible.
-  * Use sufficient length SMA connectors. Account for plastic washers on both
-    sides of the panel. Verify panel position.
-  * Use through-hole angle-mounted SMA connectors.
-  * Ensure that the mounting hardware of the connectors (washers, screws) does not overlap with text on the panel.
-  * Supply all mounting hardware.
-  * Ensure that the mechanical stresses (during mounting or operation) are handled by the panel and not by the PCB.
-  * When assembling, tighten the screws on the angle brackets **after** tightening the screws on the connectors.
-* Logo
-  * Put the ARTIQ logo on the front panel. Don't outline it. Use properly filled plotting. Use the same position and size as for the reference panel.
-  * Place the ARTIQ logo on the front panel at the same location in the top left independent of the width of the panel. Place it between the retaining screw of the panel and the sunk attachment screw of the PCB angle bracket.
-  * No logos (no company logos or names) other than the ARTIQ logo or the yet-to-be-designed Sinara logo.
-* Board name, description
-  * Place a label with the board name (`Urukul`) and a minimal description (`4x 1GS/s DDS`) right below the upper PCB angle bracket sunk mounting screw. Center it horizontally on the panel. Use proper English capitalization: `Urukul 4x 1GS/s DDS`.
-* Channels
-  * Channels are numbered starting from zero.
-  * First channel should be at the top left, second channel top right, etc:
-    Row-major with the origin at the top left.
-  * Call the channels `IOx`, `INx`, `OUTx` or `RFx` where `x` is the channel number.
-  * Place direction, status, fault, termination etc indicators as close to the channel connector as possible.
-  * Put a box around the channel and its indicators if the association is not immediately obvious.
-  * Put a box around channel groups (e.g. I/O direction for groups of four)
-* Labels
-  * Label all indicators, connectors. Use `UPPER CASE`.
-  * Place labels below the item they refer to where possible
-  * Place board status indicators at the bottom of the panel just above the
-    handle.
-* Revision
-  * At the very bottom of the panel (just right of the bottom left panel retaining screw, independent of the width of the panel) place the revision number as `vX.Y` where `X` and `Y` are major and minor version numbers.
-
-
 
 
 
