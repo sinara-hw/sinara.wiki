@@ -2,7 +2,7 @@
 
 Eurocard Extension Module (EEM) is a Sinara standard for low-cost, low-bandwidth peripherals that are controlled by ARTIQ DRTIO.
 
-EEM peripherals are supplied with power and a digital interface (ARTIQ DRTIO) from an [EEM Carrier](#eem-carriers), such as [Kasli](Kasli), via ribbon cables using the [EEM Connector](#eem-connectors) interface. A future revision of [EEM v2](EEM-v2) may include backplane. 
+EEM peripherals are supplied with power and a digital interface (ARTIQ DRTIO) from an [EEM Carrier](#eem-carriers), such as [Kasli](Kasli), via ribbon cables using the [EEM Connector](#eem-connectors) interface. A future revision of [EEM v2](EEM-v2) may include backplane.
 
 # Small system example
 ![EEM-DIO-crate](images/EEM_crate_DIO.jpg)
@@ -35,7 +35,7 @@ Connector pinout:
 | LDVS_5    | LVDS, bi-directional | 14 (P), 15 (N) | CS1 | SCLK1 |
 | LDVS_6    | LVDS, bi-directional | 17 (P), 18 (N) | | MOSI1 |
 | LDVS_7    | LVDS, bi-directional | 20 (P), 21 (N) | |MISO1 |
-| LDVS_8    | LVDS, bi-directional | 23 (P), 24 (N) | | CS1 | 
+| LDVS_8    | LVDS, bi-directional | 23 (P), 24 (N) | | CS1 |
 
 | | odd | even | |
 | ---: | ---: | :--- | :--- |
@@ -63,13 +63,6 @@ Each EEM peripheral has an EEPROM on its I2C bus for identification.
 Digikey has those 30 pin IDC ribbons as assemblies [M3DDA-3018J-ND](https://www.digikey.com/short/q8bhz2).
 The use of the strain relief is debatable. It increases assembly height beyond 4HP.
 
-Standard open 3U DIN crates ("Baugruppenträger") [Fischer 10025291](https://www.reichelt.de/Baugruppentraeger/BGT-384-180/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=33986&SEARCH=%252A&START=0&OFFSET=100&) work well. As do small cases like [PROMA 133061 10"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-10/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50437&SEARCH=proma&START=0&OFFSET=100&) or [PROMA 133063 19"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-19/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50439&SEARCH=proma&START=0&OFFSET=100&)
-
-[Mean Well GSM90B12-P1M
-](https://www.digikey.de/short/q85v94) are some decent power supplies that. They are floating (IEC 320-C8 cord), "medical", and on the lower side in terms of ripple.
-
-[Sanken HWB](https://www.digikey.de/short/q85vrz) are some "enclosed" chassis-mount modules that have extremely low ripple for an SMPS.
-
 ## EEM Connector Protocol
 
 Multiple digital IO protocols are supported for the LVDS lines on each EEM Connector.
@@ -88,33 +81,39 @@ runtime (see [issue #164](https://github.com/m-labs/sinara/issues/164) for discu
 
 # EEM Mechanical
 
-EEM peripheral PCBs are  
+EEM peripheral PCBs are
+
 - 100 mm tall
 - up to 160 mm long
-- card pitch is 12 HP ("wide") or 4 HP ("narrow"). 
+- card pitch is 12 HP ("wide") or 4 HP ("narrow").
 
 # Thermal/Power
 
 A 10x16 cm board, standing upright can safely dissipate about 5 W through natural convection. Boards dissipating significantly more will likely need forced air flow.
- 
+
 A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum of all boards can draw up to 5A (limited by the barrel connector).
 
+[Mean Well GSM90B12-P1M
+](https://www.digikey.de/short/q85v94) are some decent power supplies. They are floating (IEC 320-C8 cord with the narrow Euro plug, doubly insulated Class II devices), "medical", and on the lower side in terms of ripple.
+
+[Sanken HWB](https://www.digikey.de/short/q85vrz) are some "enclosed" chassis-mount modules that have extremely low ripple for an SMPS and high efficiency.
+
 # EEM Chassis/Enclosures
-EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19" rack. Here's a system that meets criteria in [Issue 188](https://github.com/m-labs/sinara/issues/188). 
+
+EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19" rack.
+
+Standard open 3U DIN sub-racks/crates ("Baugruppenträger") [Fischer 10025291](https://www.reichelt.de/Baugruppentraeger/BGT-384-180/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=33986&SEARCH=%252A&START=0&OFFSET=100&) work well. As do small cases like [PROMA 133061 10"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-10/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50437&SEARCH=proma&START=0&OFFSET=100&) or [PROMA 133063 19"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-19/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50439&SEARCH=proma&START=0&OFFSET=100&)
+
+Joe's system ([Issue 188](https://github.com/m-labs/sinara/issues/188)):
 
 | Descriptor | Manufacturer | Cost | P/N | Qty |Extended |
 |------------|--------------|------|-----|-----|------|
 | fan tray [1]| Tripp Lite | [$130/ea](https://www.amazon.com/Enclosure-Cabinet-Cooling-High-Performance-SRFAN1U/dp/B016A4CP3E) | SRFAN1U | 1 | Rack Enclosure Server Cabinet 1U Cooling Fan Tray 3 120V |
 | rack | Vector Electronics [0] | [$225/ea](http://www.vectorelect.com) | CCA72-84-01 | 1 | pre-assembled 3U rack |
 | card guides | Vector Electronics [0] | [$19/ea](http://www.gerberelec.com/) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
-| 1U blanks | Rosewill | [$15/ea](https://www.amazon.com/Rosewill-Horizontal-Vented-Cabinet-RSA-1UPA003/dp/B06XCHJY7J) | RSA-1UPA003 | 2 | 1U 19 Inch Horizontal Metal Blank Panel with Vented slots | 
+| 1U blanks | Rosewill | [$15/ea](https://www.amazon.com/Rosewill-Horizontal-Vented-Cabinet-RSA-1UPA003/dp/B06XCHJY7J) | RSA-1UPA003 | 2 | 1U 19 Inch Horizontal Metal Blank Panel with Vented slots |
 
 [0] may be ordered direct from Vector
 - 11115 Vanowen Street; North Hollywood, CA  91605
 - www.vectorelect.com
-- 800-423-5659 
-
-
-
-
-
+- 800-423-5659
