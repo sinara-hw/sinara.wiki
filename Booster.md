@@ -57,3 +57,17 @@ Feature/0xFFFF0000/01*004 e", serial="377533563436"
 * In **Upgrade or Verify Action** click **Choose** and select firmware update file
 * Click **Yes** in dialog box
 * Wait for operation to complete, then remove jumper and reboot device
+
+## SCPI Network commands
+
+* **CHANnel:ENABle <mask>** - enable power for selected channel (channel mask is binary representation for each channel eg. 00000011 = 3 enables channel 0 and 1)
+* **CHANnel:DISABle <mask>** - disable power for selected channel (channel mask is binary representation for each channel eg. 00000011 = 3 enables channel 0 and 1)
+* **CHANnel:START <mask>** - enable input switch for selected channel (channel mask is binary representation for each channel eg. 00000011 = 3 enables channel 0 and 1)
+* **CHANnel:STOP <mask>** - disable input switch for selected channel (channel mask is binary representation for each channel eg. 00000011 = 3 enables channel 0 and 1)
+* **CHANnel:STATus?** - return status code for each channel (bit mask)
+> enabled = 1  
+> switch enabled = 2  
+> channel alert = 4  
+> channel overvoltage = 8  
+* **CHANnel:MEASure:VOLTage?** - return RF power measurements for each channel (16 values = 2 per channel)
+* **CHANnel:MEASure:CURRent?** - return channel power measurements for negative voltage, 8V and 29V (24 values = 3 per channel)
