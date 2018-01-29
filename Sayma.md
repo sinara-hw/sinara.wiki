@@ -70,3 +70,4 @@ Module Management Controller is  [Open MCC](https://github.com/lnls-dig/openMMC)
 Sayma_AMC and Sayma_RTM have several RF debug ports. Use low-profile 90-deg adapters for debugging in chassis. 
 * __U.FL__: U.FL to  SMA adapter like the L-COM CA-UFLSBQC20. 
 * __SMP__: SMP to SMA adapter like CentricRF C574-086-12. 
+* __clock__: 1.2 GHz differential clock LVPECL
