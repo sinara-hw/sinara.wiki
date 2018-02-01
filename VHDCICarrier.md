@@ -6,11 +6,11 @@ This carrier is an adapter to allow 8 [EEM](https://github.com/m-labs/sinara/wik
 
 ## ARTIQ PCBs with VHDCI 
 
-* __KC705__ and __[FMC-DIO-32CHLVDSA](https://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki)__ plus a VHDCI cable (no integrated termination).
+* __KC705__ and __[FMC-DIO-32ch-LVDS-a](https://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki)__ plus a VHDCI cable (no integrated termination).
 
-* __[PCB_Metlino](Metlino)__ serves as the ARTIQ Core Device in uTCA crates. Metlino has a pair of VHDCI connectors on its front panel that are driven directly by the Metlino FPGA (low latency). The VHDCI Carrier permits breakout of Metlino IO for use EMM peripherals.  
+* __[PCB_Metlino](Metlino)__ serves as the ARTIQ Core Device in uTCA crates. Metlino has a pair of VHDCI connectors on its front panel that are driven directly by the Metlino FPGA (low latency).
 
-* __[PCB_Sayma_AMC](Sayma)__ has an LPC FMC connector. There exist FMC-VHDCI adapters such as [AMC-FMC carrier](http://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki/Wiki).
+* __[PCB_Sayma_AMC](Sayma)__ has an LPC FMC connector and can control four EEMs via FMC-DIO-32ch-LVDS-a, a VHDCI cable and VHDCI-Carrier.
 
 ## VHDCI Carrier Specification
 
