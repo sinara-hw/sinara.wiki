@@ -10,6 +10,10 @@ Sayma AMC
 Sayma RTM
 ![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma_RTM_rev1.0_front.jpg)
 
+Sayma RTM with AFE and clock modules:
+![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma%20rtm%20top%20with%20moodules.PNG)
+
+
 ## Features
 
 * May be used in a uTCA rack or stand-alone operation with fibre-based DRTIO link
