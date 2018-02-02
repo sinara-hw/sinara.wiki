@@ -5,10 +5,10 @@ Sayma is a smart arbitrary waveform generator, providing 8 channels of 1.2 GSPS 
 The design files are located in [ARTIQ_EE/PCB_Sayma_AMC](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_AMC) and [ARTIQ_EE/PCB_Sayma_RTM](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_RTM) and, the AMC schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_AMC.pdf) and the RTM schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_RTM.pdf).
 The PCBs are double width, mid height AMC module. 
 Sayma AMC
-![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma%20top.PNG)
+![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma_AMC_rev1.0_front.jpg)
 
 Sayma RTM
-![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma%20rtm%20top%20with%20moodules.PNG)
+![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma_RTM_rev1.0_front.jpg)
 
 ## Features
 
