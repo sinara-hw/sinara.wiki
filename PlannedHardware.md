@@ -72,7 +72,8 @@ This page contains hardware projects that haven't yet become professionally-desi
 - Based on https://github.com/JQIamo/hv-piezo-driver and https://arxiv.org/abs/1609.03607
 - 0-250V output in present design, higher voltages with minor modification.
 - < 100uV RMS (1 Hz - 100kHz)
-- high-bandwidth unity gain analog input (+/- 10V about DC operating value, > 1MHz BW unloaded; 100kHz into 1uF load)
+- All digital, no external analog input
+- Sensible output current limit to avoid excessive power dissipation (means this design will have limited BW when driving large signals into large capacitive loads). 
 
 Possible improvements:
 - Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane. Probably remove all of this and just provide an ethernet interface.
