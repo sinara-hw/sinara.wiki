@@ -68,7 +68,7 @@ This page contains hardware projects that haven't yet become professionally-desi
 # Pylon: HV piezo driver
 
 - Intended use-cases: ?
-- **Should this be an EEM to provide real-time control**?
+- **Should this be an EEM to provide real-time control**? No. Let's make it ethernet and PoE. 4 outputs on 4HP.
 - Based on https://github.com/JQIamo/hv-piezo-driver and https://arxiv.org/abs/1609.03607
 - 0-250V output in present design, higher voltages with minor modification.
 - < 100uV RMS (1 Hz - 100kHz)
