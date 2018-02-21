@@ -4,6 +4,16 @@ Mirny is a low-cost PLL/VCO-based microwave frequency synthesiser, designed for 
 
 Like the [Urukul DDS Synthesiser](Urukul) but with a VCO/PLL as the synthesizer and options for frequency double/tripler.
 
+
+There are a couple of things that make Mirny different from Urukul:
+
+* Frequency changes are not agile or have high timing resolution.
+* RF switch changes or attenuator changes still benefit from high timing resolution through the EEM connector.
+* The output frequency range should be much wider (up to 15 GHz) but doesn't need to be that wide-band.
+* There are a couple designs that use the usual ADI/HMC any-frequency synthesizers. On the analog side, they simply solder different frontends that extend the frequency range to what's needed (doubling of tripling the typical 30-6000 MHz range). And those designs work well.
+* The analog microwave PCBs for doubling and tripling, amplification, switching are more expensive and can be designed separately. They usually use castellation to connect them. And they have some simple means (2 pins pulled up/down by the frontend) of identifying the analog frontend PCB type.
+* If at all possible, we should also think about running this without an EEM connection. Ethernet (maybe with POE). Or have a way to extend just the I2C tree from Kasli and 12V without occupying more EEM slots.
+
 Status: idea. not funded.
 
 ## Specification
