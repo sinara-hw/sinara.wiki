@@ -2,12 +2,10 @@
 
 Grabber is a Camera Link extension module.
 
-The design of the hardware is complete, specification of the gateware is
-continuing.
+Funded. The design of the hardware is complete, specification of the gateware is
+continuing. Lead is with Christian's Hannover/PTB group.
 
-Lead is with Christian's Hannover/PTB group.
-
-Time frame estimate is January 2018.
+Time frame estimate is May 2018.
 
 ## Board drawing
 ![Grabber](https://github.com/m-labs/sinara/blob/master/Drawings/CamLink.PNG)
