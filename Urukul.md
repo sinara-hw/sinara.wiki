@@ -47,7 +47,7 @@ output amplitude control.
 * Harmonics: at 6 dBm: -40 dB, -54 dB; at 10.5 dBm: -34 dB, -28 dB
 
 ### Noise/Stability
-* Phase noise/stability:
+* Phase noise/stability (100 MHz ref in, 1 GHz DDS PLL, 81 MHz output):
   * 0.1 Hz: -85 dBc/Hz
   * 1 Hz: -95 dBc/Hz
   * 10 Hz: -107 dBc/Hz
