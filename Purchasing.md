@@ -13,6 +13,15 @@ You can now buy the following boards (fully populated and tested, complete with 
 - BNC_DIO
 - SMA_DIO
 - RJ45_DIO
+- Kasli
+- Urukul 9910
+- Urukul 9912
+- Clocker
+- Zotino
+- Sampler
+- SATA to SFP (media converter)
+- BNC to IDC adapter
+- HD68 to IDC adapter
 
 Note that all hardware is currently in the v2 prototype stage, so (hopefully minor) changes are expected for the final revision. Changes are tracked on the Sinara GitHub project.
 
