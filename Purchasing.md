@@ -25,4 +25,4 @@ You can now buy the following boards (fully populated and tested, complete with 
 
 Note that all hardware is currently in the v2 prototype stage, so (hopefully minor) changes are expected for the final revision. Changes are tracked on the Sinara GitHub project.
 
-Currently, the supplier is TechnoSystem, who accept PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. In future, there will be an online webshop to make purchasing easier. Lead time is currently around 3 weeks, but should get quicker when everyone’s back from their August holidays.
+Currently, the supplier is TechnoSystem, who accept PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. In future, there will be an online webshop to make purchasing easier (coming soon). Lead time depends on board type, some are kept on stock, some are produced in batches on request. 
