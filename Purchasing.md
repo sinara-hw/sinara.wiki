@@ -27,4 +27,4 @@ Note that all hardware is currently in the v2 prototype stage, so (hopefully min
 
 For bare boards, the supplier is TechnoSystem, who accept PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. Lead time depends on board type, some are kept on stock, some are produced in batches on request. 
 
-Buying bare boards requires assembly and willingness to understand, configure, and build ARTIQ (compile FPGA bitstreams, firmware, flash the boards, etc.). Those who want a pre-assembled chassis and more than community support need to contact sales at m-labs.hk.
+Buying bare boards requires assembly and willingness to understand, configure, and build ARTIQ (compile FPGA bitstreams, firmware, flash the boards, etc.). Those who want a pre-assembled chassis and more than community support need to contact sales at m-labs.hk to get a quote. Payment by bank transfer, credit card, or bitcoin.
