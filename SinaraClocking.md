@@ -5,7 +5,7 @@
 - For an OCXO we could go for Morion MV272M
 - [Picking the right DAC for a digital PLL](https://www.ohwr.org/documents/496)
 - [Transceiver stability/noise](https://www.ohwr.org/documents/528)
-  - SFPs don't contribute noticeable noise, even with a few km of optical fibre (although, note that wr servos the total fibre path length out at a rate of 1Hz).
+  - SFPs/optical fibre don't contribute noticeable noise, (although, note that wr servos the total fibre path length out at a rate of 1Hz): ``the stability at Tau=1...10s is below 1E-13 for both fiber length (3 meters and 10 km). This is a very good stability performance that is better than an  H-Maser  clock.``
   - Gives recommended transceiver settings.
 
 # Time distribution in Sinara
