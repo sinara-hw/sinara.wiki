@@ -7,7 +7,8 @@
 - [Transceiver stability/noise](https://www.ohwr.org/documents/528)
   - SFPs/optical fibre don't contribute noticeable noise, (although, note that wr servos the total fibre path length out at a rate of 1Hz): ``the stability at Tau=1...10s is below 1E-13 for both fiber length (3 meters and 10 km). This is a very good stability performance that is better than an  H-Maser  clock.``
   - Gives recommended transceiver settings.
-
+  - ``Newer FPGAs have also the feature to redirect the recovered clock directly to the output pins without  using  the  internal  clock  distribution,  but  an investigation is  needed  to  assess  the  performance.``
+ 
 # Time distribution in Sinara
 
 Based on:
