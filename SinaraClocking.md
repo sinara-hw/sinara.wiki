@@ -1,8 +1,10 @@
 # Notes on wr
 
+[WR Low Jitter](https://www.ohwr.org/projects/wr-low-jitter/wiki/wiki) is a great resource:
 - [TCVCXOs](https://www.ohwr.org/projects/wr-low-jitter/wiki/phase-noise-and-adev-of-the-wr-switch-using-different-tcvcxos)
 - For an OCXO we could go for Morion MV272M
 - [Picking the right DAC for a digital PLL](https://www.ohwr.org/documents/496)
+- [Transceiver stability/noise](https://www.ohwr.org/documents/528)
 
 # Time distribution in Sinara
 
