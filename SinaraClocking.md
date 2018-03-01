@@ -1,3 +1,7 @@
+# Notes on wr
+
+- [TCVCXOs](https://www.ohwr.org/projects/wr-low-jitter/wiki/phase-noise-and-adev-of-the-wr-switch-using-different-tcvcxos)
+
 # Time distribution in Sinara
 
 Based on:
