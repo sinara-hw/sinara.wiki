@@ -8,6 +8,7 @@
   - SFPs/optical fibre don't contribute noticeable noise, (although, note that wr servos the total fibre path length out at a rate of 1Hz): ``the stability at Tau=1...10s is below 1E-13 for both fiber length (3 meters and 10 km). This is a very good stability performance that is better than an  H-Maser  clock.``
   - Gives recommended transceiver settings.
   - ``Newer FPGAs have also the feature to redirect the recovered clock directly to the output pins without  using  the  internal  clock  distribution,  but  an investigation is  needed  to  assess  the  performance.``
+  - Transceiver noise not as good as a H-maser, but still looks really good. Need to read the note more carefully, but looks the Gtx recovered clock is about -105dBc/Hz at 1Hz offset (figure 3.11) a FS725 rubidium standard is about -105dBc/Hz at 1Hz offset, -135dBc/Hz at 10Hz offset. 
  
 # Time distribution in Sinara
 
