@@ -1,6 +1,7 @@
 # Notes on wr
 
 - [TCVCXOs](https://www.ohwr.org/projects/wr-low-jitter/wiki/phase-noise-and-adev-of-the-wr-switch-using-different-tcvcxos)
+- [Picking the right DAC for a digital PLL](https://www.ohwr.org/documents/496)
 
 # Time distribution in Sinara
 
