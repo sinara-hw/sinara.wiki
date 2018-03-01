@@ -6,7 +6,7 @@
 - [Picking the right DAC for a digital PLL](https://www.ohwr.org/documents/496)
 - [Transceiver stability/noise](https://www.ohwr.org/documents/528)
   - SFPs don't contribute noticeable noise, even with a few km of optical fibre (although, note that wr servos the total fibre path length out at a rate of 1Hz).
-  - 
+  - Gives recommended transceiver settings.
 
 # Time distribution in Sinara
 
