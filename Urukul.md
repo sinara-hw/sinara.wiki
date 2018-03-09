@@ -1,4 +1,4 @@
-#  Urukul DDS extension
+# Urukul 4 channel GS/s DDS EEM
 
 [![Urukul-AD9912 v1.0 top](images/Urukul-AD9912_v1.0_top_small.jpg)](images/Urukul-AD9912_v1.0_top.jpg)
 [![Urukul-AD9910 v1.0 top](images/Urukul-AD9910_v1.0_top_small.jpg)](images/Urukul-AD9910_v1.0_top.jpg)
@@ -77,7 +77,6 @@ output amplitude control.
 * Air flow: > 50cm/s (from thermal simulation,
   [#321](https://github.com/m-labs/sinara/issues/321#issuecomment-331705477)), TBD
 * Power consumption: 7 W (AD9910)/6.5 W (AD9912) with 1 GHz PLL, 4x400 MHz, 10.5 dBm, 52 C DDS temperature sitting on bench
-
 
 ### Front panel
 

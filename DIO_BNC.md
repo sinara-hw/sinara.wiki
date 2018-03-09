@@ -1,9 +1,18 @@
-Extension module supplying 8 digital IOs via front-panel BNCs. The IOs are divided into two banks of 4, with per-bank ground isolation. The direction (input/output) and termination (high-Z/50R) is selectable on a per-channel basis via I2C or on-board switches. Outputs can supply 5V into 25Ohm, and can tolerate an indefinite short-circuit to ground.
-Features:
-- selectable 50Ohm termination with LED indicators
-- min pulse width 3ns, 
-- max 150MHz toggle rate with 50% duty cycle
+# DIO_BNC 8 channel isolated digital input/output EEM
+
+Extension module (EEM) supplying 8 digital IOs via front-panel BNCs.
+
+- Occupies one EEM port
+- Two banks of four channels each
+- Each bank with individual ground isolation
+- Per-bank switchable direction via on-board switches or I2C
+- Per-channel switchable 50 Ohm termination with LED indicators
+- Output channels can supply >2V into 50 Ohm loads
+- Output channel impedance: 50 Ohm
+- Short circuit tolerance: infinite
+- Minimum pulse width: 3ns
+- Max 150 MHz toggle rate with 50% duty cycle
 - IO direction switched in groups of 4 channels
-- panel width: 8HP
+- Panel width: 8HP
 
 ![DIO_BNC](images/DIO_BNC.jpg)
