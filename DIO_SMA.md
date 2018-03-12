@@ -6,4 +6,4 @@ Features:
 - IO direction switched in groups of 4 channels
 - panel width: 4HP
 
-[![DIO SMA v1.2 top](images/DIO_SMA_v1.2_top_small.jpg)](images/DIO_SMA_v1.2_top_small.jpg)
+[![DIO SMA v1.1 top](images/DIO_SMA_v1.1_top_small.jpg)](images/DIO_SMA_v1.1_top_small.jpg)
