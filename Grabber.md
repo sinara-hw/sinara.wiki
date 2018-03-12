@@ -8,7 +8,7 @@ continuing. Lead is with Christian's Hannover/PTB group.
 Time frame estimate is May 2018.
 
 ## Board drawing
-![Grabber](https://github.com/m-labs/sinara/blob/master/Drawings/CamLink.PNG)
+[![Grabber v1.0 top](images/Grabber_v1.0_top_small.jpg)](images/Grabber_v1.0_top_small.jpg)
 
 ## Specification
 
