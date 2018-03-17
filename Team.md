@@ -50,8 +50,8 @@ __Warsaw Technosystem__
     ```
     TechnoSystem Labs 
     Wojciech Niedźwiedź
-    Podole 13
-    24-200 Bełżyce, Polska
+    Okulickiego 7/9
+    05-500 Piaseczno, Polska
     ```
 - business manager, Agata Zmorczyńska,  azmorczynska ((at)) technosystem.com.pl
 - engineer, Wojciech Niedźwiedź, wniedzwiedz ((at)) technosystem.com.pl
