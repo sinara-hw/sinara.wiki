@@ -1,3 +1,6 @@
+Recent repository and board documentation was moved to https://github.com/sinara-foundation/Zotino/wiki
+This wiki is not foreseen for update.
+
 Zotino is a  32-channel, 16-bit DAC EEM with an update rate of 1MSPS (divided between the channels). It was designed for low noise and good stability.
 
 Artiq docs/drivers link will be added once they are written!
