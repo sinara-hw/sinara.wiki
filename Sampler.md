@@ -1,3 +1,6 @@
+**New revision of the module and updated documentation are available here:**
+https://github.com/sinara-foundation/Sampler/wiki
+
 Sampler is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS (all channels simultaneously). It has low-noise differential front end with a digitally programmable gain, providing full-scale input ranges between +-10mV (G=1000) and +-10V (G=1).
 
 [![Sampler v2.0 top](images/Sampler_v2.0_top_small.jpg)](images/Sampler_v2.0_top_small.jpg)
