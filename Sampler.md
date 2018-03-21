@@ -106,10 +106,10 @@ Input level | to 0.1% (us) | to 1 LSB (us)
 
 gain | LSB RMS | µV RMS | nV/rtHz
 --- | --- | --- | ---
-  1 | 0.3 | 105.0 | 234.7
- 10 | 0.4 | 14.3 | 32.1
-100 | 1.7 | 6.4 | 14.4
-1000 | 9.7 | 3.7 | 8.3
+  1 | 1.3 | 420 | TBD
+ 10 | 1.4 | 44 | TBD
+100 | 3.6 | 11 | TBD
+1000 | 14.3 | 4.4 | TBD
 
 ## Channel-channel cross-talk
 
