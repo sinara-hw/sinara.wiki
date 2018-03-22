@@ -40,6 +40,7 @@
 ## Support hardware
 
 [Booster](Booster): RF Power Amplifier   
+[SFP](SFP): recommended components
 
 ## Adapters and breakout
 
