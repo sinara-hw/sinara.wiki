@@ -54,7 +54,11 @@ Front panel connections:
 
 ## Standalone
 
-* [SFP components](https://github.com/m-labs/sinara/wiki/SFP)
+* 1000BASE SFP module for Ethernet connection. One of the following:
+  * 1000BASE-BX-U and 1000BASE-BX-D and LC-LC fiber and SFP slot in upstream switch port
+  * 1000BASE-T GBIC, RJ45 and RJ45 connection (or another GBIC plus SFP slot) in upstream switch
+  * Direct attach cable (twinax), and SFP slot in upstream switch
+  * Pair of 1000BASE-LX modules plus LC-LC duplex fiber and SFP slot in switch
 * Ethernet switch if not already present
 * 12V Power supply, >=5A, with barrel connector, 5.5 mm OD, 2.5 mm ID, can be locking
 * Several 30 pin IDC cables to connect EEM modules
