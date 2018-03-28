@@ -14,7 +14,7 @@ Here, a single mode optical fiber is used for bi-directional communication using
 
 ## Other configurations
 A variety of other SFP components also work with Sayma hardware. 
-- 1000BASE-T GBIC, RJ45 and RJ45 connection (or another GBIC plus SFP slot) in upstream switch
+- 1000BASE-T twisted-pair copper GBIC: core device -- SFP-GB-GE-T --- RJ45 copper --- SFP-GB-GE-T --- switch (eg sf.com p/n 34976)
 - Direct attach cable (twinax), and SFP slot in upstream switch
 - Pair of 1000BASE-LX modules plus LC-LC duplex fiber and SFP slot in switch
 
