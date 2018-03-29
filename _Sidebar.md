@@ -47,6 +47,7 @@
 [SATA to SFP](SATA-SFP)  
 [BNC to IDC](BNC-IDC)  
 [HD68 to IDC](HD68-IDC)  
+[BP Adapter](BP-adapter-(DIN-41-612-to-4x-IDC---MMCX---power-jack))
 
 ## Misc
 [Planned hardware](PlannedHardware)  
