@@ -18,3 +18,5 @@ A variety of other SFP components also work with Sayma hardware.
 - Direct attach cable (twinax), and SFP slot in upstream switch
 - Pair of 1000BASE-LX modules plus LC-LC duplex fiber and SFP slot in switch
 
+## Parts that do not work
+- SFP-GE-T 10/100/1000BASE-T SFP
