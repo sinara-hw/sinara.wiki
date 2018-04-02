@@ -61,3 +61,9 @@ Sayma RTM with AFE and clock modules:
 * FAT_PIPE2 (FABRICE): not used
 * FMC:
   * LA: FMC DIO32: TTL IO
+
+-### Debug Tools	
+-Sayma_AMC and Sayma_RTM have several RF debug ports. Use low-profile 90-deg adapters for debugging in chassis. 	
+-* __U.FL__: U.FL to  SMA adapter like the L-COM CA-UFLSBQC20. 	
+-* __SMP__: SMP to SMA adapter like CentricRF C574-086-12. 	
+-* __clock__: 1.2 GHz differential clock LVPECL; use 180 deg power splitter from eg MiniCircuits
