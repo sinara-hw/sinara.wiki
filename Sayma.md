@@ -62,6 +62,17 @@ Sayma RTM with AFE and clock modules:
 * FMC:
   * LA: FMC DIO32: TTL IO
 
+### Front Panel LEDs
+Front of board components: SMA USB/button SMA SFP SFP SMA FMC
+LEDs lie under SFPs:
+- LD3: user defined "SFP2"
+- LD6: red if MMC is in error state (set by MMC)
+- LD20: LINK_UP (set by MAX24287) 
+- LD18: MII1_MODE
+- LD2: user defined "SFP2"
+- LD5: user defined "SFP1"
+- LD19: user defined
+
 ### Debug Tools	
 
 Sayma_AMC and Sayma_RTM have several RF debug ports. Use low-profile 90-deg adapters for debugging in chassis. 	
