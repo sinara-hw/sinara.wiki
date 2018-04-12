@@ -63,8 +63,8 @@ Sayma RTM with AFE and clock modules:
   * LA: FMC DIO32: TTL IO
 
 ### Front Panel LEDs
-Front of board components: SMA USB/button SMA SFP SFP SMA FMC
-LEDs lie under SFPs:
+Front of board components: SMA USB/button SMA SFP SFP SMA FMC. Several 
+LEDs lie under SFPs (left to right). 
 - LD3: user defined "SFP2"
 - LD6: red if MMC is in error state (set by MMC)
 - LD20: LINK_UP (set by MAX24287) 
