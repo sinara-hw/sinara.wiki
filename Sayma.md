@@ -79,3 +79,15 @@ Sayma_AMC and Sayma_RTM have several RF debug ports. Use low-profile 90-deg adap
 * __U.FL__: U.FL to  SMA adapter like the L-COM CA-UFLSBQC20. 	
 * __SMP__: SMP to SMA adapter like CentricRF C574-086-12. 	
 * __clock__: 1.2 GHz differential clock LVPECL; use 180 deg power splitter from eg MiniCircuits
+
+### Flashing MMC
+You need to install FlashMagic and connect USB to Sayma, then:
+
+1. Select proper CPU and interface
+2. Select all flash blocks for erase along with CodeRd Prot
+3. Select update file
+4. Enable verify after programming, then click start
+
+![](https://user-images.githubusercontent.com/11598020/38621736-c32fa116-3da1-11e8-9725-d01b5da09adb.png)
+
+
