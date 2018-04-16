@@ -90,4 +90,13 @@ You need to install FlashMagic and connect USB to Sayma, then:
 
 ![](https://user-images.githubusercontent.com/11598020/38621736-c32fa116-3da1-11e8-9725-d01b5da09adb.png)
 
+## MMC Terminal
+The fourth serial interface exposed by Sayma over USB is MMC Console. How to use it is discussed [here](https://github.com/sinara-hw/sinara/issues/358#issuecomment-380463815) and [here](https://github.com/sinara-hw/sinara/issues/521#issuecomment-371195293). The MMC terminal works in FlashMagic and Terminalbpp, both on Windows. 
+
+- 115200 8N1
+- no hardware handshaking (CTS, RTS disabled)
+
+Note that this does not work under Linux without making a board modification. See [link](https://github.com/sinara-hw/sinara/issues/542). 
+
+
 
