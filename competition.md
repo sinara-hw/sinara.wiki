@@ -1,0 +1,39 @@
+
+Software control infrastructure for (quantum) science. 
+
+|Name              | Origin           | Link                             | Comment |
+|-----             |----              |-----                             | ------  |
+|HFGui             | NIST Ion Storage, 2002-2014|                                   |         |
+| Aluminizer       | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)    |
+|Labber            |2015      |[labber.org](http://labber.org/) |
+|QITKAT            | Oak Ridge | [DOI](http://spie.org/Publications/Journal/10.1117/1.OE.53.8.086103?SSO=1) | Software-defined quantum communication systems |
+| Maunzer | 2008? Duke| Peter Maunz | | |
+| ARTIQ | M-Labs, NIST Boulder, 2013 | [github](https://github.com/m-labs/artiq)| | 
+|ZIO| | | A software framework for Linux device drivers aimed at supporting controls and data acquisition hardware. ZIO supports sub-nanosecond timestamps, block-oriented input and output and transport of meta-data with the data samples.| 
+| LabScript | | [labscriptsuite.org](http://labscriptsuite.org/) [DOI](https://aip.scitation.org/doi/10.1063/1.4817213) | |
+|LabRad | UCSB | | Markus Ansmann thesis|
+|LabRad Berkeley | Berkeley | [link](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/wiki) | | 
+
+
+
+Control system hardware (and related) for quantum information experiment.
+
+|Name              | Origin | Link                                      | Comment |
+|-----             |----      |-----                                      |  ----       |
+|Quantum Labber    |2018      |[quantum.labber.org](http://quantum.labber.org/) | |
+| quTAU | | [qutau](http://www.qutools.com/quTAU/) | 8 channel, 81 ps TDC | 
+|StelarIP| | 4dsp.com | tool for combining gateware IP developed by 4dsp.com |
+|Swabian Instruments| | [swabianinstruments.com](http://swabianinstruments.com)|time-tagging system|
+|                   |Blake Johnson BBN| [arXiv paper](https://arxiv.org/abs/1704.08314) | | 
+| Sinara            |2015 NIST Boulder, ARL | [github](https://github.com/sinara-hw) | open source hardware for ARTIQ| 
+| LiquidLab | | [liquidinstruments.com](https://liquidinstruments.com)|2 of 500 MS/s 12-bit ADCs
+2 of 1 GS/s 16-bit DACs|
+|OASIS | CERN | | White Rabbit enabled distributed osciloscope |
+|Houke | Princeton | [arxiv](https://arxiv.org/pdf/1703.00942.pdf) | |
+|LabRAD hardware| UCSB| [DOI](https://arxiv.org/abs/1507.03122) | |
+|Easy Phi| | [link](http://easy-phi.unige.ch) | no activity on github since 2014 |
+
+
+
+
+
