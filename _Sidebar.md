@@ -51,3 +51,4 @@
 
 ## Misc
 [Planned hardware](PlannedHardware)  
+[Other Quantum Control Systems](competition)
