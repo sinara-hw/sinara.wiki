@@ -7,7 +7,7 @@ Software control infrastructure for (quantum) science.
 | Aluminizer       | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)    |
 |Labber            |2015      |[labber.org](http://labber.org/) |
 |QITKAT            | Oak Ridge | [DOI](http://spie.org/Publications/Journal/10.1117/1.OE.53.8.086103?SSO=1) | Software-defined quantum communication systems |
-| Ion Control | Sandia, 2016 | Peter Maunz | https://github.com/pyIonControl/IonControl | |
+| Ion Control | Sandia, 2016 | [github](https://github.com/pyIonControl/IonControl) | Peter Maunz's Software.  Also used by Monroe lab at UMD and Kim lab at Duke |
 | ARTIQ | M-Labs, NIST Boulder, 2013 | [github](https://github.com/m-labs/artiq)| | 
 |ZIO| | | A software framework for Linux device drivers aimed at supporting controls and data acquisition hardware. ZIO supports sub-nanosecond timestamps, block-oriented input and output and transport of meta-data with the data samples.| 
 | LabScript | | [labscriptsuite.org](http://labscriptsuite.org/) [DOI](https://aip.scitation.org/doi/10.1063/1.4817213) | |
@@ -32,7 +32,6 @@ Control system hardware (and related) for quantum information experiment.
 |Houke | Princeton | [arxiv](https://arxiv.org/pdf/1703.00942.pdf) | |
 |LabRAD hardware| UCSB| [DOI](https://arxiv.org/abs/1507.03122) | |
 |Easy Phi| | [link](http://easy-phi.unige.ch) | no activity on github since 2014 |
-
 
 
 
