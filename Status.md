@@ -27,3 +27,4 @@
 | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto delivered | -- | no production foreseen |
 | [Grabber](Grabber) | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | Smoke tests done | Mar 2018 | production |
 | SATA-SFP | media converter | prototypes arrived, tested | Mar 2018 | production |
+| [Shuttler](https://github.com/m-labs/sinara/wiki/Shuttler) | 100-400 MSPS high precision DAC on AMC | not funded | -- | initial design |
