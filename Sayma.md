@@ -80,6 +80,16 @@ Sayma_AMC and Sayma_RTM have several RF debug ports. Use low-profile 90-deg adap
 * __SMP__: SMP to SMA adapter like CentricRF C574-086-12. 	
 * __clock__: 1.2 GHz differential clock LVPECL; use 180 deg power splitter from eg MiniCircuits
 
+## MMC Related
+
+### Building OpenMMC Firmware For Sayma
+```
+mmc-firmware/build$ cmake .. -DBOARD=sayma -DBOARD_RTM=sayma -DTARGET_CONTROLLER=LPC1776 -DCMAKE_BUILD_TYPE=Release -DBENCH_TEST=true
+mmc-firmware/build/out$ make clean
+mmc-firmware/build/out$ make full_binary
+mmc-firmware/build/out$ objcopy -I binary openMMC_full.bin -O ihex openMMC_full.hex
+```
+
 ### Flashing MMC
 You need to install FlashMagic and connect USB to Sayma, then:
 
