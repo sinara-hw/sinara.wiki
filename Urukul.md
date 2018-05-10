@@ -153,6 +153,10 @@ functionality.
 
 Its implementation and functionality are documented in the [CPLD source code](https://github.com/m-labs/urukul/blob/master/urukul.py).
 
+## EEM IO
+
+Urukul operates from one or two EEM connectors. In standard SPI mode, the complete Urukul functionality can be accessed using only that interface. Standard SPI mode only needs the second EEM connector to interface with high resolution RF switching and synchronization signals. NU-Servo mode always requires two EEM connectors.Details are documented in the [CPLD source code](https://github.com/m-labs/urukul/blob/master/urukul.py).
+
 ## [Sampler](Sampler) to [Urukul](Urukul) servo
 
 Urukul can be integrated with Sampler to form a multi-channel, multi-profile
