@@ -3,14 +3,14 @@ Software control infrastructure for (quantum) science
 
 Known to be in use on ion trap experiemnts.
 
-|Name              | Origin           | Link                             | Comment |
-|-----             |----              |-----                             | ------  |
+|Name              | Origin                     | Link                             | Comment |
+|-----             |----                        |-----                             | ------  |
 |ARTIQ             | M-Labs, NIST Boulder, 2013 | [github](https://github.com/m-labs/artiq)| | 
-|HFGui             | NIST Ion Storage, 2002-2014|                                   |         |
+|HFGui             | NIST Ion Storage, 2002     |                                   |         |
 |Aluminizer        | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)    |
-| Ion Control | Sandia, 2016 | [github](https://github.com/pyIonControl) | Written by Peter Maunz.  Also used by Monroe lab at UMD and Kim lab at Duke |
-|M-ACTION | ETH Zurich | [Mentioned in this paper](https://arxiv.org/abs/1705.02771) | |
-|LabRad Berkeley | Berkeley | [link](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/wiki) | | 
+| Ion Control      | Sandia, 2016               | [github](https://github.com/pyIonControl) | Written by Peter Maunz.  Also used by Monroe lab at UMD and Kim lab at Duke |
+|M-ACTION          | ETH Zurich                 | [Mentioned in this paper](https://arxiv.org/abs/1705.02771) | |
+|LabRad Berkeley   | Berkeley                   | [link](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/wiki) | | 
 |TRiCS (Trapped Ion Control System) | Innsbruck | Mentioned briefly in [this thesis](http://www.diva-portal.org/smash/get/diva2:1203307/FULLTEXT01.pdf) | Developed by in-house programmer in Blatt group.  Also used by Hennrich group in Stockholm.|
 
 Software control infrastructure for (quantum) science. 
