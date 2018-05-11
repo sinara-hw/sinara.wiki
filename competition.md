@@ -10,7 +10,7 @@ Known to be in use on ion trap experiemnts.
 |Aluminizer        | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)| Written by Till Rosenband.  Used in the ion clock lab at NIST and maintained there by David Leibrandt|
 | Ion Control      | Sandia, 2016               | [github](https://github.com/pyIonControl) | Written by Peter Maunz.  Also used by Monroe lab at UMD and Kim lab at Duke |
 |M-ACTION          | ETH Zurich                 | [Mentioned in this paper](https://arxiv.org/abs/1705.02771) | |
-|LabRad   | UCSB                   | [github](https://github.com/labrad/) [AMOLabRAD](https://github.com/AMOLabRAD/AMOLabRAD/wiki/)  [LabRAD Tools](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/)| Originally developed by the Martinis Lab at UCSB for superconducting experiments.  Modified by Haeffner Lab at Berkeley to run an ion trap. | 
+|LabRad   | UCSB                   | [github](https://github.com/labrad/) [AMOLabRAD](https://github.com/AMOLabRAD/AMOLabRAD/wiki/)  [LabRAD Tools](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/)| Originally developed by the Martinis Lab at UCSB for superconducting experiments.  AMOLabRAD and LabRAD tools are part of and effort by Haeffner Lab at Berkeley to use LabRAD in ion trap setups. | 
 |TRiCS (Trapped Ion Control System) | Innsbruck | Mentioned briefly in [this thesis](http://www.diva-portal.org/smash/get/diva2:1203307/FULLTEXT01.pdf) | Developed by in-house programmer in Blatt lab.  Also used by Hennrich lab in Stockholm.|
 
 Software control infrastructure for (quantum) science. 
