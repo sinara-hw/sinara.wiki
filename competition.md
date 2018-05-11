@@ -28,12 +28,12 @@ Control system hardware (and related) for quantum information experiment.
 
 |Name              | Origin | Link                                      | Comment |
 |-----             |----      |-----                                      |  ----       |
+| Sinara            |2015 NIST Boulder, ARL | [github](https://github.com/sinara-hw) | open source hardware for ARTIQ| 
 |Quantum Labber    |2018      |[quantum.labber.org](http://quantum.labber.org/) | |
 | quTAU | | [qutau](http://www.qutools.com/quTAU/) | 8 channel, 81 ps TDC | 
 |StelarIP| | 4dsp.com | tool for combining gateware IP developed by 4dsp.com |
 |Swabian Instruments| | [swabianinstruments.com](http://swabianinstruments.com)|time-tagging system|
 |                   |Blake Johnson BBN| [arXiv paper](https://arxiv.org/abs/1704.08314) | | 
-| Sinara            |2015 NIST Boulder, ARL | [github](https://github.com/sinara-hw) | open source hardware for ARTIQ| 
 | LiquidLab | | [liquidinstruments.com](https://liquidinstruments.com)|2 of 500 MS/s 12-bit ADCs
 2 of 1 GS/s 16-bit DACs|
 |OASIS | CERN | | White Rabbit enabled distributed osciloscope |
