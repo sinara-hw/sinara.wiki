@@ -1,19 +1,27 @@
 
+Software control infrastructure for (quantum) science
+
+Known to be in use on ion trap experiemnts.
+
+|Name              | Origin           | Link                             | Comment |
+|-----             |----              |-----                             | ------  |
+|ARTIQ             | M-Labs, NIST Boulder, 2013 | [github](https://github.com/m-labs/artiq)| | 
+|HFGui             | NIST Ion Storage, 2002-2014|                                   |         |
+|Aluminizer        | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)    |
+| Ion Control | Sandia, 2016 | [github](https://github.com/pyIonControl) | Written by Peter Maunz.  Also used by Monroe lab at UMD and Kim lab at Duke |
+|M-ACTION | ETH Zurich | [Mentioned in this paper](https://arxiv.org/abs/1705.02771) | |
+|LabRad Berkeley | Berkeley | [link](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/wiki) | | 
+|TRiCS (Trapped Ion Control System) | Innsbruck | Mentioned briefly in [this thesis](http://www.diva-portal.org/smash/get/diva2:1203307/FULLTEXT01.pdf) | Developed by in-house programmer in Blatt group.  Also used by Hennrich group in Stockholm.|
+
 Software control infrastructure for (quantum) science. 
 
 |Name              | Origin           | Link                             | Comment |
 |-----             |----              |-----                             | ------  |
-|HFGui             | NIST Ion Storage, 2002-2014|                                   |         |
-| Aluminizer       | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)    |
 |Labber            |2015      |[labber.org](http://labber.org/) |
 |QITKAT            | Oak Ridge | [DOI](http://spie.org/Publications/Journal/10.1117/1.OE.53.8.086103?SSO=1) | Software-defined quantum communication systems |
-| Ion Control | Sandia, 2016 | [github](https://github.com/pyIonControl) | Written by Peter Maunz.  Also used by Monroe lab at UMD and Kim lab at Duke |
-| ARTIQ | M-Labs, NIST Boulder, 2013 | [github](https://github.com/m-labs/artiq)| | 
 |ZIO| | | A software framework for Linux device drivers aimed at supporting controls and data acquisition hardware. ZIO supports sub-nanosecond timestamps, block-oriented input and output and transport of meta-data with the data samples.| 
 | LabScript | | [labscriptsuite.org](http://labscriptsuite.org/) [DOI](https://aip.scitation.org/doi/10.1063/1.4817213) | |
 |LabRad | UCSB | | Markus Ansmann thesis|
-|LabRad Berkeley | Berkeley | [link](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/wiki) | | 
-|M-ACTION | ETH Zurich | [Mentioned in this paper](https://arxiv.org/abs/1705.02771) | |
 
 
 Control system hardware (and related) for quantum information experiment.
@@ -33,5 +41,4 @@ Control system hardware (and related) for quantum information experiment.
 |LabRAD hardware| UCSB| [DOI](https://arxiv.org/abs/1507.03122) | |
 |Easy Phi| | [link](http://easy-phi.unige.ch) | no activity on github since 2014 |
 |M-ACTION Hardware| ETH Zurich | [Mentioned in this thesis](https://quantumoptics.at/images/publications/diploma/MichaelMeth_Kontrolle_Laserimpulse_QIV.pdf) | Developed in the Home Lab at ETH Zurich.  Being adopted by Blatt lab at Innsbruck. |
-
 
