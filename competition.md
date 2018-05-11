@@ -7,7 +7,7 @@ Known to be in use on ion trap experiemnts.
 |-----             |----                        |-----                             | ------  |
 |ARTIQ             | M-Labs, NIST Boulder, 2013 | [github](https://github.com/m-labs/artiq)| | 
 |HFGui             | NIST Ion Storage, 2002     |                                   |         |
-|Aluminizer        | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)| Written by Till Rosenband and maintained by David Leibrandt|
+|Aluminizer        | NIST Ion Storage, 2006     | [github](https://github.com/nist-ionstorage/ionizer)| Written by Till Rosenband.  Used on the ion clocks at NIST and maintained there by David Leibrandt|
 | Ion Control      | Sandia, 2016               | [github](https://github.com/pyIonControl) | Written by Peter Maunz.  Also used by Monroe lab at UMD and Kim lab at Duke |
 |M-ACTION          | ETH Zurich                 | [Mentioned in this paper](https://arxiv.org/abs/1705.02771) | |
 |LabRad   | Berkeley                   | [github](https://github.com/labrad/) [AMOLabRAD](https://github.com/AMOLabRAD/AMOLabRAD/wiki/)  [LabRAD Tools](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/)| Originally developed by the Martinis Lab at UCSB for superconducting experiments.  Modified by Haeffner Lab at Berkeley to run an ion trap. | 
