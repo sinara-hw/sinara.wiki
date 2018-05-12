@@ -12,7 +12,7 @@ Known to be in use on ion trap experiemnts.
 |M-ACTION          | ETH Zurich                 | [Mentioned in this paper](https://arxiv.org/abs/1705.02771) | |
 |LabRad   | UCSB                   | [github](https://github.com/labrad/) [AMOLabRAD](https://github.com/AMOLabRAD/AMOLabRAD/wiki/)  [LabRAD Tools](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/)| Originally developed by the Martinis Lab at UCSB for superconducting experiments.  AMOLabRAD and LabRAD tools are part of an effort by Haeffner Lab at Berkeley to use LabRAD in ion trap setups. | 
 |TRiCS (Trapped Ion Control System) | Innsbruck | Mentioned briefly in [this thesis](http://www.diva-portal.org/smash/get/diva2:1203307/FULLTEXT01.pdf) | Developed by in-house programmer in Blatt lab.  Also used by Hennrich lab in Stockholm.|
-|LabView          | National Instruments               |  | Pretty much the default option.|
+|LabView          | National Instruments               |  | Pretty much the current default option, with many ion trap groups using it.|
 
 Software control infrastructure for (quantum) science. 
 
