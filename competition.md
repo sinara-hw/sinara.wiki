@@ -1,7 +1,5 @@
 
-Software control infrastructure for (quantum) science
-
-Known to be in use on ion trap experiemnts.
+Software control infrastructure known to be in use on ion trap experiments:
 
 |Name              | Origin                     | Link                             | Comment |
 |-----             |----                        |-----                             | ------  |
@@ -14,7 +12,7 @@ Known to be in use on ion trap experiemnts.
 |TRiCS (Trapped Ion Control System) | Innsbruck | Mentioned briefly in [this thesis](http://www.diva-portal.org/smash/get/diva2:1203307/FULLTEXT01.pdf) | Developed by in-house programmer in Blatt lab.  Also used by Hennrich lab in Stockholm.|
 |LabView          | National Instruments               |  | Pretty much the current default option, with many ion trap groups using it.|
 
-Software control infrastructure for (quantum) science. 
+Other software control infrastructure for (quantum) science:
 
 |Name              | Origin           | Link                             | Comment |
 |-----             |----              |-----                             | ------  |
@@ -25,7 +23,7 @@ Software control infrastructure for (quantum) science.
 
 
 
-Control system hardware (and related) for quantum information experiment.
+Control system hardware (and related) for quantum information experiments.
 
 |Name              | Origin | Link                                      | Comment |
 |-----             |----      |-----                                      |  ----       |
