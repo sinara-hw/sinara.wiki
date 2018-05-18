@@ -1,22 +1,23 @@
-__[M-Labs](/m-labs), [QUARTIQ](/quartiq)__
+# [M-Labs](/m-labs), [QUARTIQ](/quartiq)
 
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
 email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 - Alexander Shafir, ashafir ((at)) gmail.com, [a-shafir](/a-shafir)
 
-__[NIST Boulder](/nist-ionstorage)__
+# [NIST Boulder](/nist-ionstorage)
 - physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
 - physicist, David Allcock, [dtcallcock](/dtcallcock)
 
-__UMD__
+# UMD
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
 - physicist (LogiQ), Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)
 - <s>physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)</s> has left UMD
 - physicist (BaYb), Marty Lichtman, lichtman ((at)) umd.edu, [TheCakeIsAPi](/TheCakeIsAPi) 
+- physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
 
-__ARL/UMD__
-- shipping: UPS or FedEx
+## shipping to UMD
+- shipping: UPS or FedEx (do not use DHL, the United States Postal Service or other carriers)
 ```
 PSC Receiving 
 University of Maryland  
@@ -24,10 +25,16 @@ University of Maryland
 College Park, MD 20742  
 (301) 405-5986
 ```
-- physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
-- physics graduate student, Arpit arpit23 ((atters)) terpmail.umd.edu, [arpitagrawal23](/arpitagrawal23)
+For packages from overseas to USA please also include the following in the waybill. 
+```
+Federal Tax Identification Number (TIN) for University of Maryland College Park: 52-6002033
+Contents of package: 
+- material: Printed circuit boards (PCB) for digital electronics. 
+- purpose: The PCBs are designed to control laboratory equipment such as diode lasers. The package does not contain lasers. 
+- country of origin: Poland (or Hong Kong)
+```
 
-__Warsaw WUT__
+# Warsaw WUT
 - team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  gkasprow
 - analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, sbouhabib 
 <s>- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
@@ -38,14 +45,14 @@ __Warsaw WUT__
 - embedded programming, Jakub Jarosinski
 - Schematics & PCB design, Tomasz Przywózki
 
-__Warsaw Creotech__
+# Warsaw Creotech
 - Team leader, Marcin Kiepiela, Marcin.Kiepiela ((at)) creotech.pl, mkiepiela
 - FPGA specialist, Marek Gumiński, Marek.Guminski ((at)) creotech.pl, mguminski
 - Procurement leader, Mariusz Mróz, Mariusz.Mroz ((at)) creotech.pl, mmroz88
 - FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk ((at)) creotech.pl, abyszuk
 - Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias ((at)) creotech.pl, km-cti
 
-__Warsaw Technosystem__
+# Warsaw Technosystem
 - shipping: use DHL, TNT, Fedex with tracking number 
     ```
     TechnoSystem Labs 
@@ -56,10 +63,10 @@ __Warsaw Technosystem__
 - business manager, Agata Zmorczyńska,  azmorczynska ((at)) technosystem.com.pl
 - engineer, Wojciech Niedźwiedź, wniedzwiedz ((at)) technosystem.com.pl
 
-__Oxford__
+# Oxford
 - physicist, Tom Harty, hartytp
 - physicist, Chris Ballance, cjbe
 - electrical engineer, Weida Zhang, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
 
-__Uni Hannover/PTB__
+# Uni Hannover/PTB
 - Team leader, Christian Ospelkaus, chanlists
