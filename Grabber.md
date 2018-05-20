@@ -1,4 +1,4 @@
-# Grabber camera link extension
+# Grabber camera frame grabber extension
 
 Grabber is a Camera frame grabber input module.
 
