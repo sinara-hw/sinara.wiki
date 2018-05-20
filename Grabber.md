@@ -1,6 +1,6 @@
 # Grabber camera link extension
 
-Grabber is a Camera Link extension module.
+Grabber is a Camera frame grabber input module.
 
 Funded. The design of the hardware is complete, specification of the gateware is
 continuing. Lead is with Christian's Hannover/PTB group.
