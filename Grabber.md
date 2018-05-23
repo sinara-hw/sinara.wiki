@@ -23,6 +23,8 @@ Target cameras are the typical scientific (EM)CCD cameras with CameraLink port, 
 See also Andor Technical Note [iXon Ultra Camera Link Output for Direct Data
 Access](http://www.andor.com/LearningPdf.aspx?id=133).
 
+Note: As of 5/23/2018 the 3-tap version of Andor iXon and Zuyla are discontinued. Only 10-tap is available. 10-tap CameraLink is not compatible with Grabber. 
+
 ## Overview
 
 [CameraLink](https://en.wikipedia.org/wiki/Camera_Link) is an output of digital cameras that emits the already digitized pixel data at high speed and low latency before and independent of it being transferred over USB or Ethernet.
