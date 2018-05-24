@@ -1,3 +1,7 @@
+This page is no more updated. Wiki was moved here: https://github.com/sinara-hw/Grabber/wiki
+
+
+
 # Grabber camera frame grabber extension
 
 Grabber is a Camera frame grabber input module.
