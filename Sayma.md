@@ -2,19 +2,25 @@
 
 Sayma is a smart arbitrary waveform generator, providing 8 channels of 1.2 GSPS 16-bit DACs (2.4 GHz DAC clock) and 125 MSPS 16-bit ADCs. It consists of an AMC, providing the high-speed digital logic, and a RTM, holding the data converters and analog components.
 
-The design files are located in [ARTIQ_EE/PCB_Sayma_AMC](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_AMC) and [ARTIQ_EE/PCB_Sayma_RTM](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_RTM) and, the AMC schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_AMC.pdf) and the RTM schematic is [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_RTM.pdf).
+
+|PCB | design files | schematics | manual |
+|----|--------------|------------|--------|
+|Sayma_AMC | [ARTIQ_EE/PCB_Sayma_AMC](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_AMC) | [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_AMC.pdf) | [link](https://github.com/m-labs/sinara/files/1770866/SaymaAMC.pdf) |
+|Sayma_RTM | [ARTIQ_EE/PCB_Sayma_RTM](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_RTM) | [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_RTM.pdf) | [link](https://github.com/m-labs/sinara/files/1708297/SaymaRTM.pdf) |
+
 The PCBs are double width, mid height AMC module. 
-Sayma AMC
+
+## Sayma AMC
 ![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma_AMC_rev1.0_front.jpg)
 
-Sayma RTM
+## Sayma RTM
 ![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma_RTM_rev1.0_front.jpg)
 
-Sayma RTM with AFE and clock modules:
+## Sayma RTM with AFE and clock modules:
 ![](https://github.com/m-labs/sinara/blob/master/Drawings/Sayma%20rtm%20top%20with%20moodules.PNG)
 
 
-## Features
+# Features
 
 * May be used in a uTCA rack or stand-alone operation with fibre-based DRTIO link
 * Analog input and output front-ends provided by plug-in [analog front-end modules](SaymaAFE) (eg BaseMod) for maximum flexibility.
