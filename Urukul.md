@@ -1,3 +1,5 @@
+This WIki is no longer supported. It was moved here: https://github.com/sinara-hw/Urukul/wiki
+
 # Urukul 4 channel GS/s DDS EEM
 
 [![Urukul-AD9912 v1.1 top](images/Urukul-AD9912_v1.1_top_small.jpg)](images/Urukul-AD9912_v1.1_top_small.jpg)
