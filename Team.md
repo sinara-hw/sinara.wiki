@@ -70,3 +70,7 @@ Contents of package:
 
 # Uni Hannover/PTB
 - Team leader, Christian Ospelkaus, chanlists
+
+# Duke
+- PI, Ken Brown, ken.brown ((at)) duke.edu
+- graduate student, Omid Khosravani, omid.khosravani  ((at)) duke.edu, @trxw
