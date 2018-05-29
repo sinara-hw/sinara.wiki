@@ -35,13 +35,13 @@ Contents of package:
 ```
 
 # Warsaw WUT
-- team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  gkasprow
-- analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, sbouhabib 
+- team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
+- analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
 <s>- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
-- project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, michallgaska 
-- documentation and schematic review, Filip Świtakowski, switakowski.filip ((at)) gmail.com, filipswit
-- Kasli schematic+layout, Pawel Kulik, P.P.Kulik((at))stud.elka.pw.edu.pl , marmeladapk 
-- RF PA , Tomasz Filipek, tfilipek((at))mion.elka.pw.edu.pl , thomasRF 
+- project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
+- documentation and schematic review, Filip Świtakowski, switakowski.filip ((at)) gmail.com, [filipswit](/filipswit)
+- Kasli schematic+layout, Pawel Kulik, P.P.Kulik((at))stud.elka.pw.edu.pl , [marmeladapk](/marmeladapk) 
+- RF PA , Tomasz Filipek, tfilipek((at))mion.elka.pw.edu.pl , [thomasRF](/thomasRF) 
 - embedded programming, Jakub Jarosinski
 - Schematics & PCB design, Tomasz Przywózki
 
@@ -73,4 +73,4 @@ Contents of package:
 
 # Duke
 - PI, Ken Brown, ken.brown ((at)) duke.edu
-- graduate student, Omid Khosravani, omid.khosravani  ((at)) duke.edu, @trxw
+- graduate student, Omid Khosravani, omid.khosravani  ((at)) duke.edu, [trxw](/trxw)
