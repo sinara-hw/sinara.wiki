@@ -28,10 +28,20 @@ College Park, MD 20742
 For packages from overseas to USA please also include the following in the waybill. 
 ```
 Federal Tax Identification Number (TIN) for University of Maryland College Park: 52-6002033
-Contents of package: 
-- material: Printed circuit boards (PCB) for digital electronics. 
+For each item in box list the following. 
+- part number
+- serial number (if available)
+- manufacturer name, city, country
+- description of part
+- description of end us of part
+- comment on potential hazards of part 
+### Sayma_AMC example
+- part number: Sayma_AMCv1.0
+- serial number: 392477_08
+- manufacturer: Technosystems, Warsaw, Poland
+- description: Printed circuit boards (PCB) for digital electronics. 
 - purpose: The PCBs are designed to control laboratory equipment such as diode lasers. The package does not contain lasers. 
-- country of origin: Poland (or Hong Kong)
+- hazards: none
 ```
 
 # Warsaw WUT
