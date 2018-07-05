@@ -25,16 +25,20 @@ University of Maryland
 College Park, MD 20742  
 (301) 405-5986
 ```
+If billing the University include an envelope inside box with the following.
+- Invoice
+- [GAD X-9](http://www.umaryland.edu/financialservices/forms/)
+
 For packages from overseas to USA please also include the following in the waybill. 
-```
-Federal Tax Identification Number (TIN) for University of Maryland College Park: 52-6002033
-For each item in box list the following. 
-- part number
-- serial number (if available)
-- manufacturer name, city, country
-- description of part
-- description of end us of part
-- comment on potential hazards of part 
+- Federal Tax Identification Number (TIN) for University of Maryland College Park: 52-6002033
+- For each item in box list the following. 
+    - part number
+    - serial number (if available)
+    - manufacturer name, city, country
+    - description of part
+    - description of end us of part
+    - comment on potential hazards of part 
+
 ### Sayma_AMC example
 - part number: Sayma_AMCv1.0
 - serial number: 392477_08
@@ -42,7 +46,7 @@ For each item in box list the following.
 - description: Printed circuit boards (PCB) for digital electronics. 
 - purpose: The PCBs are designed to control laboratory equipment such as diode lasers. The package does not contain lasers. 
 - hazards: none
-```
+
 
 # Warsaw WUT
 - team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
