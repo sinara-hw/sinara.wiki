@@ -1,3 +1,5 @@
+# The Wiki is no more updated. For up-to-date version go her: https://github.com/sinara-hw/VHDCI_Carrier/wiki/
+
 [![VHDCI-Carrier v1.1 top](images/VHDCI-Carrier_v1.1_top_small.jpg)](images/VHDCI-Carrier_v1.1_top.jpg)
 
 # VHDCI Carrier Overview 
