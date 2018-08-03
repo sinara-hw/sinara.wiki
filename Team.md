@@ -89,5 +89,5 @@ For packages from overseas to USA please also include the following in the waybi
 - PI, Ken Brown, ken.brown ((at)) duke.edu
 - graduate student, Omid Khosravani, omid.khosravani  ((at)) duke.edu, [trxw](/trxw)
 
-# Oregon
+# [Oregon](/OregonIons)
 - PI, David Allcock, dallcock ((at)) uoregon.edu, [dallcock](/dallcock)
