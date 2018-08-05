@@ -90,4 +90,4 @@ For packages from overseas to USA please also include the following in the waybi
 - graduate student, Omid Khosravani, omid.khosravani  ((at)) duke.edu, [trxw](/trxw)
 
 # [Oregon](/OregonIons)
-- PI, David Allcock, dallcock ((at)) uoregon.edu, [dallcock](/dallcock)
+- PI, David Allcock, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock)
