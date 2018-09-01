@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/Metlino/wiki for recent updates.
+
 # Metlino uTCA MCH
 
 Metlino is a microTCA carrier hub (MCH) optimized for use with Sinara hardware. It serves as the rack master, controlling uTCA periherals, such as the [Sayma AWG](Sayma), in real time by sending Artiq DRTIO commands over the rack backplane. It can also control additional Artiq peripherals via the SFP and VHDCI connectors on its front panel.
