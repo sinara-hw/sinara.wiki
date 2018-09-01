@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/Baikal for recent updates.
+
 # Baikal uTCA.4 RTM clock distribution module
 
 Baikal is a uTCA.4 clock distribution module for RTMs. It fills eRTM slot 15 (the
