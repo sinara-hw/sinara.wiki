@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/uTCA for recent updates.
+
 # Overview
 
 MicroTCA (uTCA) is Sinara's preferred form-factor for hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma) 2.4 GSPS smart arbitrary waveform generator (SAWG). 
