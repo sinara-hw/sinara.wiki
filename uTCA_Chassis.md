@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/uTCA_Chassis for recent updates.
+
 # µTCA chassis options for Sayma and Metlino
 
 ## Full 19" (9 U, 84 HP) chassis, with LLRF, up to 12 Sayma, 1 Metlino
