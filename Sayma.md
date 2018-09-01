@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/Sayma for recent updates.
+
 # Sayma Smart Arbitrary Waveform Generator 
 
 Sayma is a smart arbitrary waveform generator, providing 8 channels of 1.2 GSPS 16-bit DACs (2.4 GHz DAC clock) and 125 MSPS 16-bit ADCs. It consists of an AMC, providing the high-speed digital logic, and a RTM, holding the data converters and analog components.
@@ -113,6 +115,5 @@ The fourth serial interface exposed by Sayma over USB is MMC Console. How to use
 - no hardware handshaking (CTS, RTS disabled)
 
 Note that this does not work under Linux without making a board modification. See [link](https://github.com/sinara-hw/sinara/issues/542). 
-
 
 
