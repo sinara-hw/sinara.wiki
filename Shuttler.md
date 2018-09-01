@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/Shuttler for recent updates.
+
 Follow discussion in [Issue 253](https://github.com/m-labs/sinara/issues/253). 
 
 High-speed, precision multi-channel DAC. Used for e.g. fast shuttling/splitting of ion chains.
