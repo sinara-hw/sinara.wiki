@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/SFP for recent updates.
+
 Sinara Core Devices (Kasli, Sayma, Metlino) use SFP modules for several purposes.
 - Connection from Core Device to ARTIQ Master via Ethernet switch.
 - Synchronization of Core Devices via ARTIQ DRTIO
