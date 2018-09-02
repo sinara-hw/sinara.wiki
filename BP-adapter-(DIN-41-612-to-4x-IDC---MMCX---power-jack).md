@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/BP-adapter for recent updates.
+
 Backplane adapter for Kasli and VHDCI carrier.
 
 Power supplies are filtered, it's an alternative to front panel power jack. Clock signal may be terminated if MMCX connector is not placed (see schematics).
