@@ -1,3 +1,4 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/Status for recent updates.
 
 | Board name    | Board description | Board status/activity |  Execution date  | Next activity |
 | ------------- | ------------      | --------------        | --------------   | --------------|
