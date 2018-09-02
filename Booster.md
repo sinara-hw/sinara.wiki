@@ -1,5 +1,4 @@
-The project was moved here: https://github.com/sinara-foundation/Booster/wiki
-This page will not be updated.
+# This page is no longer updated. Please visit https://github.com/sinara-hw/Booster/wiki for recent updates.
 
 Booster is an eight channel RF power amplifier, providing up to 4W (1dB compression) between 40MHz and 500MHz. Mounted in a compact 2U thick 19'' chassis, it is optimised for low cost and low power consumption, while providing good RF performance. It provides full interlocking and logging via a flexible ethernet-based remote interface.
  
