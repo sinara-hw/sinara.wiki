@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/uTCAMisc for recent updates.
+
 # Overview
 
 Miscellaneous microTCA hardware, mainly test harnesses and adapters.
