@@ -1,4 +1,4 @@
-This WIki is no longer supported. It was moved here: https://github.com/sinara-hw/Urukul/wiki
+# This page is no longer updated. Please visit https://github.com/sinara-hw/Urukul/wiki for recent updates.
 
 # Urukul 4 channel GS/s DDS EEM
 
