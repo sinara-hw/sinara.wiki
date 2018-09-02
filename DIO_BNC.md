@@ -1,4 +1,4 @@
-# The project was moved here: https://github.com/sinara-hw/DIO_BNC/wiki/DIO_BNC
+# This page is no longer updated. Please visit https://github.com/sinara-hw/DIO_BNC/wiki/DIO_BNC for recent updates.
 
 # DIO_BNC 8 channel isolated digital input/output EEM
 
