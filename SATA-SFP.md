@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki for recent updates.
+
 SATA to SFP connector that can be assembled as straight or cross-over. Power is supplied via micro USB (+5 V). 
 
 LEDs:
