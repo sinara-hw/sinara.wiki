@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/SaymaAFE for recent updates.
+
 # RF Front-End Mezzanines
 
 Mezzanines providing analogue front-ends (AFEs) for the ADCs and DACs on Sayma. 
