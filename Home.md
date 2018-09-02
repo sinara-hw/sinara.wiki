@@ -1,4 +1,4 @@
-# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki for recent updates.
+# This wiki is no longer updated. Please visit the new wiki on the meta repository: https://github.com/sinara-hw/meta/wiki.
 
 Sinara is an open-source hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software. It is licensed under CERN OHL v1.2.
 
