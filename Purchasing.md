@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/Purchasing for recent updates.
+
 Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. We are working with a commercial partner to manufacture and stock the hardware for convenience.
 
 # Future production 
