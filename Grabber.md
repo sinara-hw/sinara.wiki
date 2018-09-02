@@ -1,6 +1,4 @@
-This page is no more updated. Wiki was moved here: https://github.com/sinara-hw/Grabber/wiki
-
-
+# This page is no longer updated. Please visit https://github.com/sinara-hw/Grabber/wiki for recent updates.
 
 # Grabber camera frame grabber extension
 
