@@ -1,3 +1,5 @@
+# This page is no longer updated. Please visit https://github.com/sinara-hw/meta/wiki/EEMBackplane for recent updates.
+
 - Discussion of EEM v2 is in [Issue 323](https://github.com/m-labs/sinara/issues/323). 
 
 - Discussion of adapter for testing with Kasli is in [Issue 351](https://github.com/m-labs/sinara/issues/351).
