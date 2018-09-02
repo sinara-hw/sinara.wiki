@@ -1,4 +1,5 @@
-# The repository and wiki were moved here: https://github.com/sinara-hw/Thermostat/wiki
+# This page is no longer updated. Please visit https://github.com/sinara-hw/Thermostat/wiki for recent updates.
+
 
 Thermostat is a planned 2-channel temperature controller EEM based on the Thorlabs [MTD415T](https://www.thorlabs.com/thorproduct.cfm?partnumber=MTD415T), capable of driving 6W into a TEC or resistive heater. Discussion of this EEM is [here](https://github.com/m-labs/sinara/issues/461). 
 
