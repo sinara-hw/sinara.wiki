@@ -1,5 +1,4 @@
-# **Project moved here: https://github.com/sinara-hw/Clocker/wiki**
-
+# This page is no longer updated. Please visit https://github.com/sinara-hw/Clocker/wiki for recent updates.
 
 # Low noise clock distribution module
 The module can be used to distribute low jitter clock signal among 3U boards
