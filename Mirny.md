@@ -1,3 +1,5 @@
+# This wiki is no longer updated. Please visit the new wiki on the meta repository: https://github.com/sinara-hw/mirny/wiki.
+
 # Mirny microwave synthesiser extension
 
 Mirny is a low-cost PLL/VCO-based microwave frequency synthesiser, designed for non-critical applications such as driving AOMs/EOMs.
