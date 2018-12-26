@@ -2,13 +2,13 @@ venue: google hangout
 
 people in conversation:
 
-Anna Kaminska
-Greg Kasprowicz
-Mikolaj Sowinski
-Pawel Kulik
-Robert Jordens
-Sebastien Bourdeauducq -- hangouts difficulty
-Joe Britton
+Anna Kaminska,
+Greg Kasprowicz,
+Mikolaj Sowinski,
+Pawel Kulik,
+Robert Jordens,
+Sebastien Bourdeauducq (hangouts difficulty),
+Joe Britton; 
 minutes: Anna
 
 MOM December 20, 2018
