@@ -8,7 +8,8 @@ Mikolaj Sowinski,
 Pawel Kulik,
 Robert Jordens,
 Sebastien Bourdeauducq (hangouts difficulty),
-Joe Britton; 
+Joe Britton
+
 minutes: Anna
 
 MOM December 20, 2018
