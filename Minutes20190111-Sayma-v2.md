@@ -52,7 +52,7 @@ Minutes: Paweł
 - Paper clock review: some kind of report would be useful after report for future reference.
 - Tom still needs more time to verify ADF4356 design and measurements. Next week there will be results.
 - Discussion about changes proposed by M-labs postponed.
-- RTM FPGA: -3 speedgrade needed if 35T, CTI needs final choice of the FPGA as soon as it's made to order it
+- RTM FPGA: -3 speedgrade needed, CTI needs final choice of the FPGA as soon as it's made to order it
 - We'll leave HMC830 in the clock tree with ADF as primary chip with ADCLK948 as mux between them.
 - RTM will have WR circuitry (same as AMC)
 - Tom will consolidate tests of WR and all current data that is scattered (code, diagrams, measurements) and post it.
