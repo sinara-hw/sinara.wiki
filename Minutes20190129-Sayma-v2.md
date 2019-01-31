@@ -1,7 +1,6 @@
 # Sayma v2 meeting number 5
 
-* Location: Google hangout "Sayma v2 (USE THIS!)"
-https://hangouts.google.com/group/tXta9BLHku5fY8cF3
+* Location: Google hangout 
 * Date and time: 2019-01-29 13:30 UTC, start 13:35
 * Time and date poll: https://doodle.com/poll/yfurd7bd5iwt5pae; closed
 * Chair: Paweł Kulik
