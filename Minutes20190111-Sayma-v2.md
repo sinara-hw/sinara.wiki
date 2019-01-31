@@ -2,8 +2,7 @@
 Agenda for Friday discussion. Name calls out who added item to agenda.
 
 Time: 2019-01-11 14:00 UTC
-Venue: google hangouts with title "Sayma v2 (USE THIS!)"
-https://hangouts.google.com/group/tXta9BLHku5fY8cF3
+Venue: google hangouts 
 
 1400-1405 MC: administrative start
 - Discuss minutes from last meeting, vote to accept/reject
