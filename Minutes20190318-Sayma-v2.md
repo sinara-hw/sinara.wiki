@@ -27,13 +27,13 @@ No objections to previous minutes:  https://github.com/sinara-hw/sinara/wiki/
 # 2 Stub ports
 
 What is status of Sayma AMC and RTM stub ports?
-Joe: AMC stub port is done. Is M-Labs ready to sign off on parts of AMC review they conducted?
-Robert: Sebastien handled this; ask him
-Joe: is RTM stub port finished? 
-RJ: RTM stub port is started but not finished
-Joe: Is there anything pending for stub port of RTM to be finished?
-RJ: Have to ask Sebastien
-NOTE: Sebastien had connectivity problems and could listen but not respond 
+- Joe: AMC stub port is done. Is M-Labs ready to sign off on parts of AMC review they conducted?
+- Robert: Sebastien handled this; ask him
+- Joe: is RTM stub port finished? 
+- RJ: RTM stub port is started but not finished
+- Joe: Is there anything pending for stub port of RTM to be finished?
+- RJ: Have to ask Sebastien
+- NOTE: Sebastien had connectivity problems and could listen but not respond 
 
 # 3 Review status for AMC and RTM
 
