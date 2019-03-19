@@ -1,6 +1,6 @@
 
 MC: Greg, Notes: Joe  
-Present: Greg, Joe, Tom (arrived late), Robert, Sebastien (missed most of meeting due to communication problems), Paweł, Anna, Nicholi (missed first 10 minutes due to communication problems)
+Present: Greg, Joe, Tom (arrived late), Robert, Sebastien (missed most of meeting due to communication problems), Paweł, Anna, Mikołaj (missed first 10 minutes due to communication problems)
 
 # Agenda
 0. Creotech contract grant date
@@ -16,7 +16,7 @@ Deadline for Creotech grant that funds labor on Sayma v2 expires May 1. JWB asks
 - Pawel: Some coding could be done in advance. But better to do with real hardware on hand. Duplication of effort is unpleasant. 
 - Greg: Documentation and schematics could be done in advance. For example clock schematics, SPI trees, transceiver routing.
 - Joe: Suggests building acceptance tests in advance HT3 .
-- Nicholi: "a lot" is already done for AMC, needs testing
+- Mikołaj: "a lot" is already done for AMC, needs testing
 - Joe: What is "a lot"? 
 - Anna: Let's continue discussion by email 
 
@@ -51,7 +51,7 @@ What is status of Sayma AMC and RTM stub ports?
 
 # 4. Schedule next meeting, MC and minutes
 
-- Next meeting: 2019-03-25, 15:00, MC: Nicholi, Minutes: Greg
+- Next meeting: 2019-03-25, 15:00, MC: Mikołaj, Minutes: Greg
 
 # 5. Review meeting quality
 
