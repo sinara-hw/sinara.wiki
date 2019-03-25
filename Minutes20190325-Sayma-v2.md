@@ -134,17 +134,23 @@ Pawel: one week for review, AMC - till Friday, one week for pcb, in the mentime 
 Greg: all boards before end of April?
 
 Pawel - all before 17 of April needs to be reviewed.
-Greg - the mest exp Saymas
-Je- concentrate on saymas only
-Greg - spending half of my time
-Rob - we cannot really put all on hold
-Ana - with other prijects ifts difficult, in april we have to prepare final report of grant. 
-Joe - find a way to help Greg
+
+Joe: please concentrate on saymas only
+
+Greg:  spending half of my time and this is the max I can do
+
+Robert:  we cannot really put all on hold
+
+Anna: with other projects it's difficult, in April we have to prepare the final report of grant. 
+
+Joe: find a way to help Greg
 
 
 # 6. Schedule next meeting
+
 next meeting in a week time
-Rob - minutes, Tom, MOS
+Rob: minutes, Tom: MOC
 
 # 7. Meeting quality
-Joe - great.
+
+Joe: great.
