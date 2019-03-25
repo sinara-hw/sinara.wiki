@@ -71,7 +71,7 @@ https://github.com/sinara-hw/Sayma_RTM/issues/68
 - Robert: M-Labs review of AMC is the stub port
 - Pawel: Tom and M-Labs, please give list of what was checked
 - Tom: Looked into lots of things, hard to put into a concise list.  
-- Robert: says M-Labs has signed off on AMC
+- Robert: finished his AMC/RTM review
 - Tom: says he has signed off on AMC. 
 - Joe: How long for Creotech to do review? 
 - Pawel: won't have time until the end of the week
