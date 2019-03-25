@@ -51,7 +51,7 @@ What is status of Sayma AMC and RTM stub ports?
 
 # 4. Schedule next meeting, MC and minutes
 
-- Next meeting: 2019-03-25, 15:00, MC: Mikołaj, Minutes: Greg
+- Next meeting: 2019-03-25, 14:00, MC: Mikołaj, Minutes: Greg
 
 # 5. Review meeting quality
 
