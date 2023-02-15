@@ -18,7 +18,7 @@
 ## Create and study BOM, powerlist and netlist
 
 - [ ] *Use as few different components as possible*. 
-  - [ ] A single BOM line is costing roughly 100-200 CHF (ordering, putting roll on machine etc.) and you will save time for yourself (checking BOM, ordering) and will also have less chances of mounting the wrong components.
+  - [ ] A single BOM line is costing roughly 100-200 $ (ordering, putting roll on machine etc.) and you will save time for yourself (checking BOM, ordering) and will also have less chances of mounting the wrong components.
   - [ ] *Print the BOM*, check the resistor values used and see if you can remove some values by putting them in parallel or series (or actually taking existing values that are as good). The same for capacitors (cf. "SVEC": 9 C-types, 16 R-types).
   - [ ] Check if high precision or high power components are used (e.g. 0.1% or 0.5W) are needed.
   - [ ] Avoid through-hole components as they should be manually mounted.
@@ -39,20 +39,26 @@
 - [ ] Check if LDOs have right capacitor values and types (ESR limitations)
 - [ ] Check global decoupling of power supplies (large cap at point of generation or entry).
 - [ ] Check protection circuits on the signals. Verify in detail where current flows through.
-- [ ] Check if signal levels are compatible between outputs and inputs (LVTTL etc.).
+- [ ] Check if signal levels are compatible between outputs and inputs (LVTTL etc.). 
+- [ ] Check for possible latchups - for example clock distribution chip supplied from 1.8V or 2.5V may get SPI bus controlled from 3.3V which may cause it's pre-mature death
 - [ ] Check for any crosses on wires (showing no connection) and check connectivity of crossing wires (a dot should show connected).
 - [ ] Check if there is a note about hard-wired settings of ICs (division/amplification factors, operating modes etc.).
 - [ ] Calculate output voltage of DC/DC converters using formulas from datasheet and check if corresponds with note on schematic.
 - [ ] Check if components are aligned to make the schematics look clear.
 - [ ] Check consistency of naming and numbering of schematic pages.
-- [ ] Check for testability: can all signals be tested on a production test system (e.g., without needing probes, calibration etc.).
+- [ ] Check for testability: can all signals/connections be tested on a production test system (e.g., without needing probes, calibration etc.).
 - [ ] Check if all pages have a hardware version number, and license information on them somewhere prominent.
 - [ ] Check if version or revision of a PCB can be accessed via gateware.
 - [ ] Check gigabit lines Rx/Tx directions between transceiver and connector. Some standards like PCIe connectors define it in different way than i.e. SFP or MTCA.
-- [ ] Check direction of other digital lines between CPU/FPGA and peripherials like RGMII. Note that some standards use unique naming convention, i.e. in REthernet PHY TX means input and RX means output while in MAC chip is opposite.
+- [ ] check if the Rx clock/data chip has external or internal termination
+- [ ] Check direction of other digital lines between CPU/FPGA and peripherals like RGMII. Note that some standards use unique naming convention, i.e. in REthernet PHY TX means input and RX means output while in MAC chip is the opposite.
 - [ ] Check placement of coupling capacitors on gigabit lines. Caps should be on TX side of the transmission line.
 - [ ] All gigabit lines to SFPs and FMCs should be DC-coupled.
 - [ ] Check if all LEDs have similar current (should be less than 5mA)
+- [ ] make sure there are no workings during ERC like off-grid net, single-net, duplicate net name, etc. They often cause serious issues.
+- [ ] make sure there is a power budget done saying about total power consumption from each power source
+- [ ] 
+
 
 ## FMC mezzanine cards
 
@@ -67,7 +73,7 @@
 
 ## Schematics conventions
 
-- [ ] Name power P3V3, M5V0, GND, AGND etc.
+- [ ] Name power P3V3, N5V0, GND, AGND etc.
 - [ ] Power symbol for positive supply should point up and those for negative supplies should point down.
 - [ ] Clock signals, add frequency in name (eg. CLK_100, CLK20_VCXO).
 - [ ] Negative signal names: suffix _N (e.g. PB_RESET_N), do not use over-line that disappears in text files.
@@ -75,10 +81,11 @@
 
 ## Documentation
 
-- [ ] Check that each schematics page has on the same place the "CERN Open Hardware Licence: Copyright mycompany 2016. This documentation describes Open Hardware ..."
+- [ ] Check that each schematics page has on the same place the "CERN Open Hardware Licence: Copyright mycompany 2016. This documentation describes Open Hardware ..." or other license.
   - [ ] This text can be found in the 'howto' file at "CERN OHL version 1.2".
-- [ ] Document all inputs and outputs on the schematics pages
+- [ ] Document all inputs and outputs on the schematics pages unless they are self-explanatory
   - [ ] voltage and current on external power connectors
-  - [ ] voltage level and input impedance on coax inputs
-  - [ ] voltage level and output impedance or drive level on outputs
+  - [ ] voltage/power level and input impedance on coax inputs
+  - [ ] voltage/power level and output impedance or drive level on outputs
   - [ ] make clear which connector type is used.
+  - [ ] make sure each sheet has the name, page number, author, company, total page number fields updated
