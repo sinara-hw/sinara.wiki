@@ -55,9 +55,8 @@
 - [ ] Check placement of coupling capacitors on gigabit lines. Caps should be on TX side of the transmission line.
 - [ ] All gigabit lines to SFPs and FMCs should be DC-coupled.
 - [ ] Check if all LEDs have similar current (should be less than 5mA)
-- [ ] make sure there are no workings during ERC like off-grid net, single-net, duplicate net name, etc. They often cause serious issues.
+- [ ] make sure there are no warnings during ERC like off-grid net, single-net, duplicate net name, etc. They often cause serious issues. All other workings should be marked as known or specific NoERC should be defined
 - [ ] make sure there is a power budget done saying about total power consumption from each power source
-- [ ] 
 
 
 ## FMC mezzanine cards
